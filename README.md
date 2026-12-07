@@ -1,10 +1,22 @@
 # Partdex
 
+[![Daily prices](https://github.com/LnzMigll14/partdex/actions/workflows/scrape.yml/badge.svg)](https://github.com/LnzMigll14/partdex/actions/workflows/scrape.yml)
+
 **Every part. Every price.**
 
 Partdex is a price tracker for PC parts in the Philippines. Search for an SSD, a RAM kit or a graphics card and see its price at every local shop side by side. The cheapest shop you can buy from today gets an orange tag, and every price keeps a daily history.
 
 It tracks SSDs, RAM and GPUs on purpose: they're the parts that AI data centers are buying up too, so their prices move the most.
+
+## Screenshots
+
+![Partdex home page: the "Every part. Every price." headline, the search bar, and a plate listing the part types, shops and last check time](docs/screenshots/home.png)
+
+![A part page for the Samsung 990 EVO Plus 1TB: the product photo, a spec plate, and the lowest price, ₱12,999 at Villman, on the orange tag](docs/screenshots/part.png)
+
+<img src="docs/screenshots/home-phone.png" width="300" alt="The home page on a phone">
+
+Screenshots use real prices from the Dec 4, 2026 check. The price history chart and the Deals page need a week of daily checks before they show anything, so they aren't pictured yet.
 
 ## How it works
 
