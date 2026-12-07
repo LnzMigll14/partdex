@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   Tokens. Names and values come from CLAUDE.md ("Design system").
+   Light ("LIGHTS ON") is the default; [data-lights="off"] swaps the neutrals.
+   --------------------------------------------------------------------------- */
+@theme {
+  --color-paper: #f3f3ef;
+  --color-plate: #ffffff;
+  --color-rack: #e4e4df;
+  --color-ink: #0a0a0a;
+  --color-ink-muted: #55554f;
+  --color-hair: #b9b9b1;
+  --color-nylon: #141414;
+  --color-on-nylon: #f3f3ef;
+  --color-tag: #ff5a00;
+  --color-on-tag: #0a0a0a;
+  /* Shop logos sit on a white sticker in both themes, so their own colors read. */
+  --color-sticker: #ffffff;
+  --color-on-sticker: #0a0a0a;
+
+  --font-display: "Archivo", system-ui, sans-serif;
+  --font-sans: "Archivo", system-ui, sans-serif;
+  --font-mono: "Martian Mono", ui-monospace, monospace;
+
+  --radius-sm: 3px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Signature motion: the lowest-price tag swings once from its hole.
+     Used as animate-swing (when it appears) and animate-swing-again (on row
+     hover; a second name so the hover restarts it). PriceTag wraps both in
+     motion-safe:, so nothing moves under prefers-reduced-motion. */
+  --animate-swing: swing 600ms var(--ease-out) both;
+  --animate-swing-again: swing-again 600ms var(--ease-out);
+
+  @keyframes swing {
+    0% { transform: rotate(-12deg); }
+    45% { transform: rotate(4deg); }
+    75% { transform: rotate(-1.5deg); }
+    100% { transform: rotate(0); }
+  }
+  @keyframes swing-again {
+    0% { transform: rotate(-12deg); }
+    45% { transform: rotate(4deg); }
+    75% { transform: rotate(-1.5deg); }
+    100% { transform: rotate(0); }
+  }
+
+  /* Deals: each drop's bar grows from the left once (motion-safe: only). */
+  --animate-grow: grow 600ms var(--ease-out) both;
+
+  @keyframes grow {
+    from { transform: scaleX(0); }
+  }
+}
+
+[data-lights="off"] {
+  --color-paper: #121212;
+  --color-plate: #1b1b1b;
+  --color-rack: #2a2a28;
+  --color-ink: #efefea;
+  --color-ink-muted: #a6a69e;
+  --color-hair: #4a4a45;
+  --color-nylon: #000000;
+  --color-on-nylon: #efefea;
+}
+
+/* ---------------------------------------------------------------------------
+   Base: defaults for plain HTML elements (page colors, links, focus ring).
+   Everything else is styled with Tailwind classes in the components;
+   the Stockroom's shared pieces live in src/components/ui/.
+   --------------------------------------------------------------------------- */
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    scrollbar-color: var(--color-ink) var(--color-rack);
+  }
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 24px;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* No paragraph ends on one lonely word (Chrome, Safari; others ignore it). */
+  p {
+    text-wrap: pretty;
+  }
+  a {
+    color: inherit;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 2px;
+  }
+  ::selection {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 3px;
+  }
+  input::placeholder {
+    color: var(--color-ink-muted);
+    opacity: 1;
+  }
+  input {
+    caret-color: var(--color-ink);
+  }
+}

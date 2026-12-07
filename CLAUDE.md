@@ -39,7 +39,7 @@ The browser never fetches shop sites directly, because CORS blocks it. All data 
 | Styling | Tailwind CSS v4 | Tokens mapped in `@theme` (see Design system) |
 | Routing | React Router | `/`, `/search`, `/part/:id`, `/deals` |
 | Search | Fuse.js | Fuzzy on names, exact on model numbers |
-| Charts | Recharts | Price history |
+| Charts | Hand-drawn SVG + `motion` | Price history (`HistoryChart`, lazy-loaded). Switched from Recharts on Dec 7, 2026 |
 | State | React state and hooks | Data is read-only; no Redux needed |
 | Scraper | Node 20+, built-in `fetch` | Shopify stores: `/products.json` |
 | HTML parsing | Cheerio | Only for shops that don't run on Shopify |
@@ -52,20 +52,24 @@ The browser never fetches shop sites directly, because CORS blocks it. All data 
 partdex/
 ├── CLAUDE.md
 ├── PLAN.md                  # phase checklist, kept up to date
-├── design/                  # static HTML/CSS screens (design phase)
+├── design/                  # design phase: canvas/ is current, the rest is the retired first look
 ├── scraper/
 │   ├── shops/               # one module per shop, same interface
+│   ├── categories/          # one module per part type: ssd, ram, gpu
+│   ├── history.js           # daily price history files
+│   ├── changes.js           # 7- and 30-day drops and rises for the Deals page
 │   ├── match.js             # matches the same product across shops
 │   ├── run.js               # runs all shops, writes data files
 │   └── utils/
 ├── data/
 │   ├── latest.json          # current prices
-│   ├── history/             # one file per product: [{ date, shopId, price }]
+│   ├── history/             # one file per product: [{ date, shopId, price, inStock }]
+│   ├── changes.json         # drops and rises vs 7 and 30 days ago (null until there's enough history)
 │   ├── matches.json         # manual matching overrides
 │   └── unmatched.json       # report of products that couldn't be matched
 ├── web/                     # Vite app
 │   └── src/
-│       ├── components/      # SearchBar, PartCard, PriceTable, PriceDelta…
+│       ├── components/      # SearchBar, PriceTag, PriceTable, PartRow, ShopLogo…
 │       ├── pages/           # Home, Search, Part, Deals
 │       ├── lib/             # data loading, formatting, search
 │       └── styles/          # tokens + Tailwind entry
@@ -75,13 +79,19 @@ partdex/
 ## Data model
 
 ```js
-/** @typedef {{ id: string, name: string, brand: string, category: string, modelNumber: string, specs: string[] }} Product */
-/** @typedef {{ productId: string, shopId: string, title: string, url: string, price: number, inStock: boolean, scrapedAt: string }} Listing */
-/** @typedef {{ date: string, shopId: string, price: number }} HistoryEntry */
+/** @typedef {'ssd'|'ram'|'gpu'} CategoryId */
+/** @typedef {{ id: string, name: string, brand: string, category: CategoryId, group: string|null, capacity: string, modelNumber: string, specs: string[], image: string|null }} Product */
+/** @typedef {{ productId: string|null, category: CategoryId, shopId: string, title: string, modelNumber: string|null, capacity: string|null, url: string, image: string|null, price: number, inStock: boolean, scrapedAt: string }} Listing */
+/** @typedef {{ date: string, shopId: string, price: number, inStock: boolean }} HistoryEntry */
 ```
 
 - `price` is a number in pesos (e.g. `5195`), never a formatted string.
 - Dates are ISO 8601. Display them in Manila time.
+- `image` is the product photo URL from the shop's own listing. The site shows it by URL (never re-hosted) and falls back to a plain plate when it's missing or fails to load.
+- History has one entry per shop per day, `date` as the Manila calendar date (`"2026-12-05"`). `inStock` is kept so price drops compare prices you could actually buy.
+- `modelNumber` and `capacity` are extracted by the scraper; `productId` stays `null` until matching fills it in. `capacity` depends on the part type: SSD size (`"1TB"`), RAM kit total (`"32GB"` for 2×16GB) or GPU memory (`"8GB"`).
+- `group` is the GPU chip (`"RTX 5060"`), so cards from different brands can be shown together; `null` for SSDs and RAM.
+- Each part type's rules (capacity, specs, name, group) live in one module in `scraper/categories/` (`ssd.js`, `ram.js`, `gpu.js`).
 
 ---
 
@@ -92,50 +102,52 @@ partdex/
 - Use a descriptive User-Agent, such as `PartdexBot/1.0 (+contact URL)`.
 - **Never** bypass logins, CAPTCHAs or bot protection.
 - If one shop fails, **log it and continue** with the others. Never fail the whole run.
-- Every shop module exports the same interface: `{ id, name, baseUrl, scrape(): Promise<Listing[]> }`.
+- Every shop module exports the same interface: `{ id, name, baseUrl, tracksStock, scrape({ knownImages }): Promise<Listing[]> }`. `knownImages` maps listing URLs to photos found on earlier days, so a shop never re-downloads a page just for its photo. `tracksStock: false` means the shop never shows stock (Villman), so the site says "Stock not listed" instead of "In stock".
 
 ## Product matching
 
 - Extract model numbers from titles with a regex (e.g. `SFYRS/1000G`, `MZ-V9P4T0BW`).
 - Normalize titles: lowercase, collapse spaces, strip symbols.
 - Anything that can't be matched confidently goes into `data/unmatched.json`. I fix those by hand in `matches.json`.
-- Start with **one category (SSDs) and three shops**, then expand.
+- Started with **one category (SSDs)**; Phase 5 adds **RAM and GPUs**. Each category has its own matching key (see Phase 5 in PLAN.md).
 
 ---
 
 ## Design system
 
-The look is a **hardware spec sheet**: dark, precise, on a grid, numbers in monospace. Engineered, not decorative.
+The look is a **stockroom**: every part hangs on the rack with its price tag on. A light cotton-white ground, black ink, label plates with screw dots, plain names in quotes, diagonal hazard stripes, and one orange zip tie on the lowest price. Industrial and plain-spoken, not techy.
+
+Where the look lives: the **Partdex Stockroom** canvas (https://claude.ai/artifact/6yzuaPxyJmHPd1rdx2SX6q, source in `design/canvas/project/`), `DESIGN.md`, and the "Partdex" design system artifact. The old dark "spec sheet" look (IBM Plex, signal green; `design/home.html`, `design/tokens.css`, `design/components.css`, `design/theme.js`) is **retired**: don't port from it.
 
 ### Principles
-1. **The number is the hero.** Prices and model numbers get the mono font, tabular figures and the most contrast.
-2. **One signal, one meaning.** Signal green ONLY marks the cheapest price. Never use it for buttons, links or decoration.
-3. **Lines, not shadows.** 1px hairlines. No shadows, gradients, glows or glassmorphism.
-4. **Honest data.** Show when every price was last checked. Say "Lowest price," never "Best deal."
-5. **Dense but calm.** Desktop-first, strict 16px grid.
+1. **The tag is the signal.** Safety orange appears in one place: the zip-tie tag behind the lowest in-stock price (plus the small tag on the logo). Never on buttons, links, focus rings, charts or decoration.
+2. **Name things literally.** Pages and sections carry their plain name in quotes: `"SSD PRICES"`, `"PRICE DROPS"`, `"SHOPS"`. The search page's title is the query itself: `"990"`. Toggles read `"ON"` / `"OFF"`. No eyebrow labels above headings.
+3. **Plates and stripes, not shadows.** Containers are label plates: 2px `ink` border, 4px radius, four screw dots. Hazard stripes (135°) separate zones. Light `hair` stripes mark anything unavailable (out of stock, not tracked yet). No shadows, gradients, glows or glass.
+4. **Honest data.** Show when every price was last checked. Say "Lowest price," never "Best deal." Show price rises as well as drops. Shops appear with their real logos, and the site credits the logos to their owners.
+5. **Calm, not cramped.** Desktop-first, but give rows room (about 72px table rows, 1px `ink` rules) and make one big move per section.
 
-### Colors (dark is the default)
+### Colors (light, "LIGHTS ON", is the default; "LIGHTS OFF" is dark)
 
-| Token | Dark | Light | Use |
+| Token | Light | Dark | Use |
 |---|---|---|---|
-| `bg` | `#0b0d0c` | `#f3f5f3` | Page background |
-| `surface` | `#121513` | `#ffffff` | Panels, cards, tables |
-| `surface-raised` | `#1a1e1b` | `#e9ece9` | Table headers, hover, chips |
-| `line` | `#252a26` | `#d6dbd7` | Decorative hairlines |
-| `line-strong` | `#5f6861` | `#8a938c` | Control borders (3:1) |
-| `ink` | `#e8ece9` | `#0b0d0c` | Main text |
-| `ink-muted` | `#8a938c` | `#5a625c` | Secondary text, model numbers, timestamps |
-| `signal` | `#3dff8a` | `#3dff8a` | Cheapest-price highlight fill, logo |
-| `on-signal` | `#06110a` | `#06110a` | Text on signal |
-| `drop` | `#3dff8a` | `#0a7a3e` | Price went down |
-| `rise` | `#ff9a4d` | `#b4530f` | Price went up |
-| `focus` | `#3dff8a` | `#0a7a3e` | Focus ring, 2px with 2px offset |
+| `paper` | `#f3f3ef` | `#121212` | Page background |
+| `plate` | `#ffffff` | `#1b1b1b` | Plates, tables, inputs |
+| `rack` | `#e4e4df` | `#2a2a28` | Table headers, row hover, pressed |
+| `ink` | `#0a0a0a` | `#efefea` | Text, borders, screw dots, primary buttons, focus ring |
+| `ink-muted` | `#55554f` | `#a6a69e` | Secondary text, model numbers, timestamps (4.5:1+) |
+| `hair` | `#b9b9b1` | `#4a4a45` | Out-of-stock stripes, chart gridlines (decorative only) |
+| `nylon` | `#141414` | `#000000` | "How it works" panel and footer |
+| `on-nylon` | `#f3f3ef` | `#efefea` | Text and stripes on `nylon` |
+| `tag` | `#ff5a00` | `#ff5a00` | Lowest-price zip tie fill, logo tag |
+| `on-tag` | `#0a0a0a` | `#0a0a0a` | Text on `tag` (6.3:1) |
+| `sticker` | `#ffffff` | `#ffffff` | White ground under shop logos and product photos, so their own colors read in both themes |
+| `on-sticker` | `#0a0a0a` | `#0a0a0a` | Text on `sticker` (a logo's fallback name) |
 
 **Rules**
-- Signal is a **highlighter**: a fill behind `on-signal` text. Never use it as text in light mode.
-- One signal highlight per card or table: the lowest **in-stock** price.
-- Price changes always show an arrow and a sign: `▼ ₱300 (−5.5%)`, `▲ ₱120 (+2.1%)`. Never color alone.
-- Out of stock: strikethrough price in `ink-muted` plus an `OUT OF STOCK` label. Never red.
+- One tag per part: the lowest **in-stock** price. Text on the tag is always `on-tag`. Orange is never text or a border.
+- Price changes show a drawn SVG triangle (down or up) or a bar (no change), plus a sign: `₱300 (−5.5%)`, `₱120 (+2.1%)`. Changes are `ink`; never green/red, never color alone.
+- Out of stock: struck-through price in `ink-muted` with an `OUT OF STOCK` label, on a `hair`-striped cell. Never red.
+- Focus: 3px `ink` outline with 3px offset, on every interactive element.
 
 ### Tailwind v4 setup (`web/src/styles/index.css`)
 
@@ -143,84 +155,92 @@ The look is a **hardware spec sheet**: dark, precise, on a grid, numbers in mono
 @import "tailwindcss";
 
 @theme {
-  --color-bg: #0b0d0c;
-  --color-surface: #121513;
-  --color-surface-raised: #1a1e1b;
-  --color-line: #252a26;
-  --color-line-strong: #5f6861;
-  --color-ink: #e8ece9;
-  --color-ink-muted: #8a938c;
-  --color-signal: #3dff8a;
-  --color-on-signal: #06110a;
-  --color-drop: #3dff8a;
-  --color-rise: #ff9a4d;
-  --color-focus: #3dff8a;
+  --color-paper: #f3f3ef;
+  --color-plate: #ffffff;
+  --color-rack: #e4e4df;
+  --color-ink: #0a0a0a;
+  --color-ink-muted: #55554f;
+  --color-hair: #b9b9b1;
+  --color-nylon: #141414;
+  --color-on-nylon: #f3f3ef;
+  --color-tag: #ff5a00;
+  --color-on-tag: #0a0a0a;
+  --color-sticker: #ffffff;
+  --color-on-sticker: #0a0a0a;
 
-  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --font-display: "Archivo", system-ui, sans-serif;
+  --font-sans: "Archivo", system-ui, sans-serif;
+  --font-mono: "Martian Mono", ui-monospace, monospace;
 
-  --radius-sm: 2px;
+  --radius-sm: 3px;
   --radius-md: 4px;
   --radius-lg: 8px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-[data-theme="light"] {
-  --color-bg: #f3f5f3;
-  --color-surface: #ffffff;
-  --color-surface-raised: #e9ece9;
-  --color-line: #d6dbd7;
-  --color-line-strong: #8a938c;
-  --color-ink: #0b0d0c;
-  --color-ink-muted: #5a625c;
-  --color-drop: #0a7a3e;
-  --color-rise: #b4530f;
-  --color-focus: #0a7a3e;
+[data-lights="off"] {
+  --color-paper: #121212;
+  --color-plate: #1b1b1b;
+  --color-rack: #2a2a28;
+  --color-ink: #efefea;
+  --color-ink-muted: #a6a69e;
+  --color-hair: #4a4a45;
+  --color-nylon: #000000;
+  --color-on-nylon: #efefea;
 }
 ```
 
-Use these as utilities: `bg-surface`, `text-ink-muted`, `border-line`, `bg-signal text-on-signal`, `rounded-md`, `font-mono`. **Don't use raw hex values or default Tailwind colors** (`gray-800`, `green-500`, etc.) in components.
+Use these as utilities: `bg-paper`, `bg-plate`, `text-ink-muted`, `border-ink`, `bg-tag text-on-tag`, `font-mono`, `rounded-md`, `font-stretch-[62%]`. **Style with React components and Tailwind classes only; no hand-written CSS classes.** `index.css` holds just the `@theme` tokens, the LIGHTS OFF overrides, element defaults in `@layer base`, and the swing and grow keyframes. The world's shared pieces are React components in `web/src/components/ui/`, styled with Tailwind utilities (arbitrary values like `bg-[repeating-linear-gradient(...)]` for stripes): `Plate` (with `ScrewDots`), `Button` (sliding stripe on `::after`), `Display`, `Label`, `Num`, `Quoted`, `Wrap`, `HazardBand`, `HazardPanel`, `PartName`, `Spec`, `SegmentedControl`, `Chip`, `Checkbox`, `Board`, `Manifest`; plus `PriceTag`, `PriceDelta`, `PriceHistory` (lazy-loads `HistoryChart`), `MoveRow` and `DropsTeaser` in `components/`. Looks that aren't an element (out-of-stock `stripes`, `rowHover`) are class strings in `components/ui/styles.js`. Join classes with `cn()` from `web/src/lib/cn.js`. Write every Tailwind class out in full (never build one with `${}`), and use the `!` suffix (`leading-none!`) only when a page must override a component's own class. **Don't use raw hex values or default Tailwind colors** (`gray-800`, `orange-500`, etc.) in components.
 
 ### Typography
 
 Load the fonts in `index.html`:
 ```html
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap" rel="stylesheet">
 ```
 
 | Style | Font | Size / line height / weight | Use |
 |---|---|---|---|
-| display | Plex Sans | 56 / 58 / 600, −0.02em | Home headline only |
-| title | Plex Sans | 28 / 34 / 600 | Page titles |
-| heading | Plex Sans | 18 / 24 / 600 | Section and card titles |
-| body | Plex Sans | 15 / 22 / 400 | Default text |
-| small | Plex Sans | 13 / 18 / 400 | Secondary text |
-| label | Plex Mono | 11 / 16 / 500, uppercase, 0.08em | Labels, table headers |
-| price-xl | Plex Mono | 32 / 36 / 600 | Lowest price on the product page |
-| price | Plex Mono | 15 / 20 / 500 | Prices in tables and cards |
-| spec | Plex Mono | 12 / 16 / 400 | Model numbers, specs, timestamps |
+| display | Archivo, width 62% | 64–96 / 0.88 / 900, uppercase, in quotes | Page headline (one per page) |
+| section | Archivo, width 62% | 60 / 0.88 / 900, uppercase, in quotes | Section titles |
+| plate-title | Archivo, width 62% | 30–56 / 0.88–1 / 900, uppercase | Titles inside plates, shop names |
+| nav / button | Archivo, width 75% | 17–18 / 800, uppercase, 0.05em | Nav links, buttons |
+| lead | Archivo | 19 / 29 / 400 | Intro paragraph under a headline |
+| body | Archivo | 16 / 24 / 400 | Default text; part names 17 / 24 / 650 |
+| small | Archivo | 14 / 21 / 400 | Footer, helper text |
+| label | Martian Mono, width 87.5% | 11 / 16 / 500, uppercase, 0.06em | Labels, table headers, toggles |
+| price-xl | Martian Mono, width 87.5% | 38 / 700, on a 64px tag | Lowest price on the product page |
+| price | Martian Mono, width 87.5% | 15–17 / 600–700 | Prices in tables, rows, tags |
+| spec | Martian Mono, width 87.5% | 12 / 18 / 400, `ink-muted` | Model numbers, specs, timestamps |
 
-All prices use `tabular-nums` and are right-aligned in columns.
+All prices use `tabular-nums` and are right-aligned in table columns.
 
 ### Spacing and shape
-- Spacing: 4, 8, 12, 16, 24, 32, 48px. Card padding 16, panel padding 24, sections 32, page margins 48.
-- Radius: 2px for badges and highlights, 4px for controls and cards, 8px for large panels. **No pill shapes.**
-- Icons: Lucide, 16/20px, 1.5px stroke. **No emoji in the UI.**
-- Optional texture: a faint dot grid in `line` at a 24px pitch, only on the home hero and empty states.
+- Spacing: 4, 8, 12, 16, 24, 32, 48px inside components. Plate padding 24–32. Sections 56 below a hazard band, 88 between sections. Page margins clamp from 16 to 48px, content max 1280px.
+- Radius: 3px for chips, nav links and toggles; 4px for plates, buttons, inputs and tables; 8px only for large standalone panels. **No pill shapes.**
+- Hazard band: 22px tall, 135° stripes in 11px bands, 2px `ink` rules above and below.
+- Icons: Lucide-style inline SVG, 2–2.5px stroke, square caps, 14–22px. **No emoji and no Unicode glyphs as icons** (draw the triangles).
 
 ### Logo
-- **Mark:** a chip (square with 3 pins per side) in signal green, with a near-black downward triangle cut into the center.
-- **Wordmark:** live text, `partdex` in lowercase Plex Mono 600 in `ink`, followed by a signal-green block cursor `▌`. Lockup: mark, 8px gap, wordmark.
+- **Lockup:** `"PARTDEX"` in Archivo 900 at width 62%, uppercase, inside a label plate with screw dots, with a small `tag`-orange zip tie hanging off its top-right corner on a thin `ink` string. Live text, not an image.
+- **Shop logos** (changed Dec 4, 2026): each shop appears with its **real logo**, shown as-is in its own colors, sitting on a `plate` cell so it reads on both themes. Logos identify a shop; they are not a signal, so they're the one exception to the orange rule. Never recolor or redraw them, and credit them in the footer ("Shop logos belong to their owners. Partdex isn't affiliated with any shop."). Logo files are downloaded once from each shop's own site into `web/public/logos/`. The old Partdex-made DB / VM / GX marks are retired.
 
-### Motion (follow the Emil Kowalski skill)
-- 150–200ms, ease-out, no bounce. Hover and press feedback on cards, rows and buttons.
-- Fade results in when they appear. A short highlight flash when a price changes.
-- Always respect `prefers-reduced-motion`.
+### Motion
+- Hover and press: 160–180ms, `--ease-out`, no bounce. Rows tint to `rack`; buttons get a hazard stripe that slides in from the right edge; press nudges 1px down.
+- **Signature:** the lowest-price tag swings once from its hole (600ms) when it appears, staggered by row, and again when its row is hovered.
+- Always respect `prefers-reduced-motion`: no swing, no stripe slide.
 
 ### Components
-- **SearchBar**: 48px tall, mono `>` prompt (signal on dark, drop on light), mono input, a `/` shortcut chip. `/` focuses it, `Esc` clears it.
-- **PartCard**: category label, name, model + specs (mono, muted), and a footer with the lowest price on a signal highlight, "Lowest at {shop} · {n} shops", and a PriceDelta.
-- **PriceTable**: columns SHOP / STOCK / PRICE / UPDATED. Cheapest in-stock row first, highlighted, with a `LOWEST` tag. Out-of-stock rows at the bottom.
-- **PriceDelta**: small mono badge, ▼ drop / ▲ rise / — no change.
+- **SearchBar**: a 64–70px plate with a search icon, mono input and an `ink` "SEARCH" button. `/` focuses it, `Esc` clears it.
+- **PriceTag**: the orange zip tie (clipped point, punched hole) holding the lowest in-stock price. Sizes 30 / 42 / 64px.
+- **PriceTable**: columns SHOP / STOCK / PRICE / UPDATED, each shop with its ShopLogo. Cheapest in-stock row first with the tag; out-of-stock rows at the bottom on stripes.
+- **PartRow**: a search result plate: name, model + specs, 7-day PriceDelta, and one cell per shop (tag on the lowest).
+- **PriceDelta**: mono text with a drawn triangle or bar and a sign. `aria-label` like "Price down 300 pesos, 5.5 percent".
+- **ShopLogo**: the shop's real logo on a white `sticker` with a 1px `ink` border, `height` prop, `alt` = shop name (empty when the name is written next to it).
+- **PartImage**: the listing's product photo on a white `sticker` with a 2px `ink` border, `object-fit: contain`, lazy-loaded, with a plain plate fallback.
+- **LightsToggle**: `"LIGHTS"` with a two-button `"ON"` / `"OFF"` segment (`aria-pressed`), sets `data-lights`.
+- **PriceHistory** (`HistoryChart`, SVG + `motion`): step lines per shop, all `ink`, told apart by line style (solid 3px for the current lowest, dashed, dotted) with a legend, a crosshair tooltip and a table view.
 
 ---
 
@@ -231,6 +251,7 @@ All prices use `tabular-nums` and are right-aligned in columns.
 - Prices: `₱5,195`. No space, comma thousands, no decimals unless the shop lists centavos. Never "PHP."
 - Time: relative for recent ("Updated 2 hours ago"), dates for history ("Dec 4, 2026").
 - No hype: ❌ "🔥 MEGA DEAL!!!" ✅ "Lowest at Datablitz. ₱300 cheaper than last week."
+- Quoted caps are for names (pages, sections, toggles), not for sentences or prices.
 
 ## Accessibility
 
@@ -245,12 +266,13 @@ All prices use `tabular-nums` and are right-aligned in columns.
 Stop for my review at the end of each phase, and keep `PLAN.md` checked off.
 
 - [ ] **Phase 0: Research.** Check candidate shops (Datablitz, PCWorx, PC Express, DynaQuest and 2–3 more): their robots.txt, whether they run on Shopify (`/products.json`) and what their terms say. Report in a table and recommend the 3 easiest.
-- [ ] **Design.** Static HTML/CSS screens in `/design`: Home, Search results, Product page, Deals, plus mobile Home and Product. Taste skill first, Impeccable audit last. Stop after Home for review.
+- [ ] **Design.** Redesigned Dec 4, 2026 as the "Stockroom" look on the Partdex Stockroom canvas (`design/canvas/`): Home, Search results, Product, Deals, Shops, plus logo and shop marks. Built with Impeccable. Still open: dedicated mobile screens and a full Impeccable audit.
 - [ ] **Phase 1: First scraper.** One shop, SSDs only, writing `data/latest.json`. Run it and show sample output.
 - [ ] **Phase 2: More shops and matching.** Add the other two shops, matching logic and `unmatched.json`.
-- [ ] **Phase 3: Frontend.** Vite app, Tailwind tokens, SearchBar, results grid and Product page with PriceTable. Port the components from `/design`.
+- [ ] **Phase 3: Frontend.** Vite app, Tailwind tokens, SearchBar, results list and Product page with PriceTable. Port the components from the Stockroom canvas (`design/canvas/project/`), with real shop logos and product photos.
 - [ ] **Phase 4: Automation.** GitHub Action plus daily history files.
-- [ ] **Phase 5: Polish.** Recharts price history, Deals page, mobile layouts, Impeccable audit, portfolio README.
+- [x] **Phase 5: RAM and GPUs.** The parts hit hardest by AI data-center demand. RAM first (kit model numbers match cleanly), then GPUs (each brand's card is its own part, grouped by chip like "RTX 5060"). Scraper, matching and site become category-aware.
+- [ ] **Phase 6: Polish.** Price history chart, Deals page (drops *and* rises), mobile layouts, Impeccable audit, portfolio README.
 - [ ] **Later:** price-drop email alerts (Supabase plus an email service), PC build planner.
 
 ## Conventions

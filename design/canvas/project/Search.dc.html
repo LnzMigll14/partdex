@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Partdex: Search results</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.px{--paper:#f3f3ef;--plate:#fff;--rack:#e4e4df;--ink:#0a0a0a;--ink-muted:#55554f;--hair:#b9b9b1;--nylon:#141414;--on-nylon:#f3f3ef;--tag:#ff5a00;--on-tag:#0a0a0a;--d:"Archivo",sans-serif;--m:"Martian Mono",ui-monospace,monospace;--dot:radial-gradient(circle,var(--ink) 1.6px,#0000 2.2px);--dotp:radial-gradient(circle,var(--paper) 1.6px,#0000 2.2px);--haz:repeating-linear-gradient(135deg,var(--ink) 0 11px,var(--paper) 11px 22px);background:var(--paper);color:var(--ink);font-family:var(--d);font-size:16px;line-height:24px;-webkit-font-smoothing:antialiased;scrollbar-color:var(--ink) var(--rack)}
+.px[data-lights="off"]{--paper:#121212;--plate:#1b1b1b;--rack:#2a2a28;--ink:#efefea;--ink-muted:#a6a69e;--hair:#4a4a45;--nylon:#000;--on-nylon:#efefea}
+.px a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}.px ::selection{background:var(--ink);color:var(--paper)}.px :focus-visible{outline:3px solid var(--ink);outline-offset:3px}.px input::placeholder{color:var(--ink-muted);opacity:1}.px .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.px .wrap{max-width:1280px;margin:0 auto;padding-left:clamp(16px,4vw,48px);padding-right:clamp(16px,4vw,48px);box-sizing:content-box}.px .q::before,.px .q::after{content:'"'}
+.px .dsp{font-family:var(--d);font-stretch:62%;font-weight:900;text-transform:uppercase;line-height:.88;letter-spacing:-.005em}.px .lbl{font-family:var(--m);font-stretch:87.5%;font-size:11px;line-height:16px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}.px .num{font-family:var(--m);font-stretch:87.5%;font-weight:600;font-variant-numeric:tabular-nums}
+.px .plate{background-color:var(--plate);border:2px solid var(--ink);border-radius:4px;background-image:var(--dot),var(--dot),var(--dot),var(--dot);background-size:6px 6px;background-repeat:no-repeat;background-position:5px 5px,calc(100% - 5px) 5px,5px calc(100% - 5px),calc(100% - 5px) calc(100% - 5px)}
+.px .btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 40px 0 22px;box-sizing:border-box;border:2px solid var(--ink);border-radius:4px;background-color:var(--ink);color:var(--paper);background-image:var(--dotp),var(--dotp),var(--dotp),var(--dotp);background-size:6px 6px;background-repeat:no-repeat;background-position:5px 5px,calc(100% - 5px) 5px,5px calc(100% - 5px),calc(100% - 5px) calc(100% - 5px);font-family:var(--d);font-stretch:75%;font-weight:800;font-size:18px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform 160ms cubic-bezier(.22,1,.36,1)}
+.px .btn::after{content:"";position:absolute;top:0;right:0;bottom:0;width:0;background:repeating-linear-gradient(135deg,currentColor 0 4px,#0000 4px 10px);transition:width 180ms cubic-bezier(.22,1,.36,1)}.px .btn:hover::after{width:26px}.px .btn:active{transform:translateY(1px)}.px .btn2{background-color:var(--plate);color:var(--ink);background-image:var(--dot),var(--dot),var(--dot),var(--dot)}
+.px .tag{display:inline-flex;align-items:center;height:30px;padding:0 10px 0 22px;box-sizing:border-box;background:var(--tag);color:var(--on-tag);font-family:var(--m);font-stretch:87.5%;font-size:15px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;clip-path:polygon(9px 0,100% 0,100% 100%,9px 100%,0 50%);-webkit-mask:radial-gradient(circle 3px at 13px 50%,#0000 96%,#000);mask:radial-gradient(circle 3px at 13px 50%,#0000 96%,#000);transform-origin:13px 50%}
+@media (prefers-reduced-motion:no-preference){.px .swing{animation:swing 600ms cubic-bezier(.22,1,.36,1) both}.px .row:hover .tag{animation:swing2 600ms cubic-bezier(.22,1,.36,1)}}@keyframes swing{0%{transform:rotate(-12deg)}45%{transform:rotate(4deg)}75%{transform:rotate(-1.5deg)}100%{transform:rotate(0)}}@keyframes swing2{0%{transform:rotate(-12deg)}45%{transform:rotate(4deg)}75%{transform:rotate(-1.5deg)}100%{transform:rotate(0)}}
+.px .oos{background:repeating-linear-gradient(135deg,var(--hair) 0 2px,#0000 2px 9px)}.px .oosl{display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px;padding:2px 6px;background:var(--plate);border-radius:2px}.px .oosl s{color:var(--ink-muted)}
+.px .pn{display:block;font-weight:650;font-size:17px;line-height:24px;text-decoration:none}.px a.pn:hover,.px .row:hover .pn{text-decoration:underline}.px .mdl{display:block;margin-top:2px;font-family:var(--m);font-stretch:87.5%;font-size:12px;line-height:18px;color:var(--ink-muted)}.px .dlt{display:inline-flex;align-items:center;gap:6px;font-family:var(--m);font-stretch:87.5%;font-size:13px;font-weight:600;white-space:nowrap}
+.px .nav a{display:inline-flex;align-items:center;height:44px;padding:0 12px;border-radius:3px;font-stretch:75%;font-weight:800;font-size:17px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none}.px .nav a:hover{background:var(--rack)}.px .nav a[aria-current]{background:var(--ink);color:var(--paper)}
+.px .seg{height:44px;min-width:60px;padding:0 12px;border:0;background:transparent;color:var(--ink);font-family:var(--m);font-stretch:87.5%;font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}.px .seg[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.px .seg:hover{background:var(--rack)}.px .seg[aria-pressed="true"]:hover{background:var(--ink)}.px .segs .seg+.seg{border-left:2px solid var(--ink)}
+.px .field:focus-within{outline:3px solid var(--ink);outline-offset:3px}.px .row{transition:background-color 160ms cubic-bezier(.22,1,.36,1)}.px .row:hover{background-color:var(--rack)}.px .fnav a{text-decoration:none}.px .fnav a:hover{text-decoration:underline}
+.px .ck{display:flex;align-items:center;gap:12px;min-height:44px;font-size:16px;cursor:pointer}.px .ck input{width:20px;height:20px;margin:0;accent-color:var(--ink)}.px .off{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:0 10px;border-radius:3px;background:repeating-linear-gradient(135deg,var(--hair) 0 2px,#0000 2px 9px);color:var(--ink-muted)}.px .off>span{background:var(--plate);padding:0 4px}
+.px .offer+.offer{border-left:1px solid var(--ink)}@media (max-width:720px){.px .offers{grid-template-columns:minmax(0,1fr)!important}.px .offer+.offer{border-left:0;border-top:1px solid var(--ink)}}
+</style>
+</helmet>
+<div class="px" data-lights="{{lights}}" style="min-height: 100vh">
+
+<header style="background: var(--plate); border-bottom: 2px solid var(--ink)">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; padding-top: 14px; padding-bottom: 14px">
+<a href="Main.dc.html" aria-label="Partdex home" style="display: inline-flex; align-items: center; text-decoration: none">
+<span class="plate dsp q" style="display: inline-flex; align-items: center; height: 46px; padding: 0 18px; font-size: 30px; line-height: 1">PARTDEX</span>
+<svg width="26" height="38" viewBox="0 0 26 38" aria-hidden="true" style="flex: none; margin: -16px 0 0 -6px"><path d="M1 4c6-2 10 0 13 5" fill="none" stroke-width="1.5" style="stroke: var(--ink)"></path><path transform="rotate(-14 14 6)" fill-rule="evenodd" d="M8 11 14 6l6 5v23H8zM14 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6z" style="fill: var(--tag)"></path></svg>
+</a>
+<nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px">
+<a class="q" href="Search.dc.html" aria-current="page">Search</a>
+<a class="q" href="Deals.dc.html">Deals</a>
+<a class="q" href="Shops.dc.html">Shops</a>
+</nav>
+<div role="group" aria-label="Lights" style="margin-left: auto; display: flex; align-items: center; gap: 10px">
+<span class="lbl q" aria-hidden="true">Lights</span>
+<span class="segs" style="display: inline-flex; border: 2px solid var(--ink); border-radius: 4px; overflow: hidden">
+<button class="seg q" type="button" aria-pressed="{{onPressed}}" onClick="{{lightsOn}}">ON</button>
+<button class="seg q" type="button" aria-pressed="{{offPressed}}" onClick="{{lightsOff}}">OFF</button>
+</span>
+</div>
+</div>
+</header>
+<div style="border-bottom: 1px solid var(--ink)">
+<div class="wrap lbl" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding-top: 10px; padding-bottom: 10px; color: var(--ink-muted)"><span>Sample data · Checked Dec 4, 2026, 6:00 AM Manila</span><span>Next check Dec 5, 6:00 AM · 3 shops · 11 SSDs</span></div>
+</div>
+
+<main class="wrap" style="padding-top: 40px; padding-bottom: 96px">
+<form role="search" onSubmit="{{noSubmit}}" style="max-width: 900px">
+<label for="q" class="lbl" style="display: block; margin-bottom: 8px; color: var(--ink-muted)">Search by part name or model number</label>
+<div class="plate field" style="display: flex; align-items: center; gap: 14px; height: 64px; padding: 0 20px 0 24px; box-sizing: border-box">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true" style="flex: none"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-5-5"></path></svg>
+<input id="q" type="search" autocomplete="off" spellcheck="false" value="{{query}}" onChange="{{setQuery}}" onKeyDown="{{clearOnEsc}}" placeholder="990 PRO, SN7100, SNV3S/1000G" style="flex: 1; min-width: 0; padding: 0; border: 0; outline: none; background: transparent; color: var(--ink); font-family: var(--m); font-stretch: 87.5%; font-size: 17px">
+</div>
+</form>
+
+<div style="margin-top: 48px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px">
+<div style="min-width: 0">
+<h1 class="dsp" style="margin: 0; font-size: clamp(56px, 7vw, 88px); overflow-wrap: anywhere"><span class="q">{{title}}</span></h1>
+<p aria-live="polite" style="margin: 14px 0 0; color: var(--ink-muted)">{{countText}}</p>
+</div>
+<div role="group" aria-label="Sort results" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<span class="lbl" aria-hidden="true">Sort</span>
+<span class="segs" style="display: inline-flex; flex-wrap: wrap; border: 2px solid var(--ink); border-radius: 4px; overflow: hidden; background: var(--plate)">
+<sc-for list="{{sorts}}" as="s" hint-placeholder-count="3"><button class="seg q" type="button" aria-pressed="{{s.on}}" onClick="{{s.pick}}">{{s.label}}</button></sc-for>
+</span>
+</div>
+</div>
+
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px">
+<aside class="plate" aria-labelledby="filter-t" style="flex: 1 1 240px; padding: 24px 24px 20px">
+<h2 id="filter-t" class="dsp q" style="margin: 0 0 18px; font-size: 32px">Filter</h2>
+<fieldset style="margin: 0; padding: 0 0 16px; border: 0; border-bottom: 2px dashed var(--ink)">
+<legend class="lbl" style="padding: 0; margin-bottom: 4px; color: var(--ink-muted)">Part type</legend>
+<label class="ck"><input type="checkbox" checked disabled>SSD</label>
+<div class="off"><span>GPU, CPU, RAM</span><span class="lbl">Not tracked yet</span></div>
+</fieldset>
+<fieldset style="margin: 0; padding: 16px 0; border: 0; border-bottom: 2px dashed var(--ink)">
+<legend class="lbl" style="padding: 16px 0 4px; color: var(--ink-muted)">Interface</legend>
+<label class="ck"><input type="checkbox" checked="{{nvme}}" onChange="{{toggleNvme}}">M.2 NVMe</label>
+<label class="ck"><input type="checkbox" checked="{{sata}}" onChange="{{toggleSata}}">2.5" SATA</label>
+</fieldset>
+<div style="padding-top: 16px; display: flex; flex-direction: column; gap: 10px">
+<span class="lbl" style="color: var(--ink-muted)">Shops checked</span>
+<sc-for list="{{shops}}" as="s" hint-placeholder-count="3"><span style="display: flex; align-items: center; gap: 12px"><dc-import name="ShopMark" shop="{{s.id}}" size="28" hint-size="28px,28px"></dc-import>{{s.name}}</span></sc-for>
+</div>
+</aside>
+
+<div style="flex: 999 1 640px; min-width: 0">
+<sc-if value="{{hasResults}}" hint-placeholder-val="{{true}}">
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 16px">
+<sc-for list="{{results}}" as="r" hint-placeholder-count="5">
+<li class="plate row" style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 22px 26px">
+<div style="flex: 1 1 260px; min-width: 0"><a class="pn" href="Product.dc.html" style="font-size: 19px; line-height: 26px">{{r.name}}</a><span class="mdl">{{r.model}} · {{r.spec}}</span><span class="dlt" style="margin-top: 10px" aria-label="{{r.aria}}"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="{{r.arrow}}" style="fill: currentColor"></path></svg>{{r.delta}} in 7 days</span></div>
+<ul class="offers" aria-label="Prices by shop" style="flex: 2 1 420px; min-width: 0; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr))">
+<sc-for list="{{r.cells}}" as="c" hint-placeholder-count="3">
+<li class="offer {{c.cls}}" style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 6px 14px">
+<span class="lbl" style="display: inline-flex; align-items: center; gap: 8px; background: var(--plate); padding-right: 4px"><dc-import name="ShopMark" shop="{{c.id}}" size="20" hint-size="20px,20px"></dc-import>{{c.shop}}</span>
+<sc-if value="{{c.lowest}}" hint-placeholder-val="{{false}}"><span class="tag swing" style="animation-delay: {{c.delay}}">{{c.price}}<span class="sr">, lowest in-stock price</span></span></sc-if>
+<sc-if value="{{c.plain}}" hint-placeholder-val="{{true}}"><span class="num" style="display: inline-flex; align-items: center; height: 30px; font-size: 16px">{{c.price}}</span></sc-if>
+<sc-if value="{{c.out}}" hint-placeholder-val="{{false}}"><span class="oosl"><s class="num" style="font-size: 14px">{{c.price}}</s><span class="lbl">Out of stock</span></span></sc-if>
+<sc-if value="{{c.none}}" hint-placeholder-val="{{false}}"><span class="lbl" style="display: inline-flex; align-items: center; height: 30px; color: var(--ink-muted)">Not listed</span></sc-if>
+</li>
+</sc-for>
+</ul>
+</li>
+</sc-for>
+</ul>
+</sc-if>
+<sc-if value="{{noResults}}" hint-placeholder-val="{{false}}">
+<div class="plate" style="display: flex; overflow: hidden; min-height: 260px">
+<div style="flex: 1; padding: 36px 32px; display: flex; flex-direction: column; gap: 14px">
+<h2 class="dsp q" style="margin: 0; font-size: 48px">Nothing on the shelf</h2>
+<p style="margin: 0; max-width: 46ch">Wala pa. No tracked SSD matches that search. Check the model number, try a shorter name like "990" or "NV3", or turn the interface filters back on.</p>
+<button class="btn btn2" type="button" onClick="{{reset}}" style="align-self: flex-start; margin-top: 8px">Clear search</button>
+</div>
+<div aria-hidden="true" style="flex: 0 0 88px; background: var(--haz); border-left: 2px solid var(--ink)"></div>
+</div>
+</sc-if>
+</div>
+</div>
+</main>
+
+<footer style="background: var(--nylon); color: var(--on-nylon)">
+<div aria-hidden="true" style="height: 22px; background: repeating-linear-gradient(135deg, var(--on-nylon) 0 11px, var(--nylon) 11px 22px)"></div>
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; padding-top: 28px; padding-bottom: 44px">
+<p style="margin: 0; max-width: 64ch; font-size: 14px; line-height: 21px">Partdex doesn't sell anything. Prices are checked once a day, so confirm the price at the shop before you buy. Shop marks are drawn by Partdex, not the shops' own logos.</p>
+<nav class="fnav lbl" aria-label="Footer" style="display: flex; gap: 24px"><a class="q" href="Search.dc.html">Search</a><a class="q" href="Deals.dc.html">Deals</a><a class="q" href="Shops.dc.html">Shops</a></nav>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"lights":{"editor":"enum","options":["on","off"],"default":"on"},"$preview":{"width":1440,"height":1420}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { lights: null, query: '990', sort: 'price', nvme: true, sata: true };
+  }
+  renderVals() {
+    const { query, sort, nvme, sata } = this.state;
+    const lights = this.state.lights ?? this.props.lights ?? 'on';
+    const peso = (n) => '₱' + n.toLocaleString('en-US');
+    const ARROW = { down: 'M3 6h18l-9 13z', up: 'M3 18h18L12 5z', flat: 'M4 10.5h16v3H4z' };
+    const shops = [{ id: 'db', name: 'Datablitz' }, { id: 'vm', name: 'Villman' }, { id: 'gx', name: 'Game Xtreme' }];
+    // [name, model, spec, offers per shop as [price, inStock] or null, 7-day change: [dir, pesos, percent]]
+    const catalog = [
+      ['Samsung 990 EVO Plus 1TB', 'MZ-V9S1T0BW', 'M.2 NVMe, PCIe 4.0', [[14995, true], [15480, true], null], ['down', 500, 3.2]],
+      ['Samsung 990 EVO Plus 2TB', 'MZ-V9S2T0BW', 'M.2 NVMe, PCIe 4.0', [[24995, true], [25450, true], [24780, true]], ['down', 470, 1.9]],
+      ['Samsung 990 PRO 1TB', 'MZ-V9P1T0BW', 'M.2 NVMe, PCIe 4.0', [[17995, true], [18250, false], [17890, true]], ['flat', 0, 0]],
+      ['Samsung 990 PRO 2TB', 'MZ-V9P2T0BW', 'M.2 NVMe, PCIe 4.0', [[36995, true], [35750, true], [36590, true]], ['down', 840, 2.3]],
+      ['Samsung 990 PRO 4TB', 'MZ-V9P4T0BW', 'M.2 NVMe, PCIe 4.0', [[64995, false], [63900, true], null], ['up', 900, 1.4]],
+      ['WD Black SN7100 1TB', 'WDS100T4X0E', 'M.2 NVMe, PCIe 4.0', [[11450, false], [11990, true], [11780, true]], ['up', 330, 2.9]],
+      ['Kingston NV3 1TB', 'SNV3S/1000G', 'M.2 NVMe, PCIe 4.0', [[10995, true], [10850, true], [11200, true]], ['flat', 0, 0]],
+      ['Crucial P310 1TB', 'CT1000P310SSD8', 'M.2 NVMe, PCIe 4.0', [[10450, true], null, [10690, true]], ['down', 300, 2.8]],
+      ['ADATA Legend 860 1TB', 'SLEG-860-1000GCS', 'M.2 NVMe, PCIe 4.0', [[12995, true], [12680, true], [12750, true]], ['up', 120, 1.0]],
+      ['Samsung 870 EVO 1TB', 'MZ-77E1T0BW', '2.5" SATA', [[9995, true], [9650, true], [9450, false]], ['flat', 0, 0]],
+      ['ADATA SU650 512GB', 'ASU650SS-512GT-R', '2.5" SATA', [null, [4350, true], [4295, true]], ['down', 155, 3.5]]
+    ];
+    const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+    const q = norm(query);
+    const dropRank = ([dir, , pct]) => (dir === 'down' ? -pct : dir === 'flat' ? 0 : pct);
+    const items = catalog
+      .filter(([name, model, spec]) => (q === '' || norm(name + model).includes(q)) && (spec.includes('NVMe') ? nvme : sata))
+      .map(([name, model, spec, offers, change]) => ({ name, model, spec, offers, change, low: Math.min(...offers.filter((o) => o && o[1]).map((o) => o[0])) }));
+    if (sort === 'price') items.sort((a, b) => a.low - b.low);
+    if (sort === 'drop') items.sort((a, b) => dropRank(a.change) - dropRank(b.change));
+    if (sort === 'name') items.sort((a, b) => a.name.localeCompare(b.name));
+    const results = items.map(({ name, model, spec, offers, change, low }, i) => {
+      const [dir, amt, pct] = change;
+      const cells = offers.map((o, s) => {
+        const base = { id: shops[s].id, shop: shops[s].name };
+        if (!o) return { ...base, none: true, cls: '' };
+        const [price, stock] = o;
+        const lowest = stock && price === low;
+        return { ...base, price: peso(price), lowest, plain: stock && !lowest, out: !stock, cls: stock ? '' : 'oos', delay: (200 + i * 70) + 'ms' };
+      });
+      const flat = dir === 'flat';
+      return {
+        name, model, spec, cells, arrow: ARROW[dir],
+        delta: flat ? 'No change' : peso(amt) + ' (' + (dir === 'down' ? '−' : '+') + pct.toFixed(1) + '%)',
+        aria: flat ? 'No price change in 7 days' : 'Price ' + dir + ' ' + amt + ' pesos, ' + pct.toFixed(1) + ' percent, in 7 days'
+      };
+    });
+    const sorts = [['price', 'Lowest price'], ['drop', 'Biggest drop'], ['name', 'Name']].map(([id, label]) => ({ label, on: sort === id, pick: () => this.setState({ sort: id }) }));
+    const n = results.length;
+    return {
+      lights,
+      onPressed: lights === 'on',
+      offPressed: lights === 'off',
+      lightsOn: () => this.setState({ lights: 'on' }),
+      lightsOff: () => this.setState({ lights: 'off' }),
+      query,
+      setQuery: (e) => this.setState({ query: e.target.value }),
+      clearOnEsc: (e) => { if (e.key === 'Escape') this.setState({ query: '' }); },
+      noSubmit: (e) => e.preventDefault(),
+      reset: () => this.setState({ query: '', nvme: true, sata: true }),
+      title: query.trim() === '' ? 'All SSDs' : query.trim(),
+      countText: n === 0 ? 'No SSDs match.' : n + (n === 1 ? ' SSD matches' : ' SSDs match') + ', lowest in-stock price tagged on each.',
+      sorts,
+      nvme,
+      sata,
+      toggleNvme: () => this.setState({ nvme: !nvme }),
+      toggleSata: () => this.setState({ sata: !sata }),
+      shops,
+      results,
+      hasResults: n > 0,
+      noResults: n === 0
+    };
+  }
+}
+</script>
+</body>
+</html>

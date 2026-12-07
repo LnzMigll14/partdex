@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Partdex logo and shop marks</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.px{--paper:#f3f3ef;--plate:#fff;--rack:#e4e4df;--ink:#0a0a0a;--ink-muted:#55554f;--hair:#b9b9b1;--tag:#ff5a00;--on-tag:#0a0a0a;--d:"Archivo",sans-serif;--m:"Martian Mono",ui-monospace,monospace;--dot:radial-gradient(circle,var(--ink) 1.6px,#0000 2.2px);background:var(--paper);color:var(--ink);font-family:var(--d);font-size:16px;line-height:24px;-webkit-font-smoothing:antialiased}
+.px .inv{--paper:#141414;--plate:#1b1b1b;--ink:#efefea;--ink-muted:#a6a69e;--dot:radial-gradient(circle,#efefea 1.6px,#0000 2.2px);background:#141414;color:#efefea}
+.px .q::before,.px .q::after{content:'"'}.px .dsp{font-family:var(--d);font-stretch:62%;font-weight:900;text-transform:uppercase;line-height:.88}.px .lbl{font-family:var(--m);font-stretch:87.5%;font-size:11px;line-height:16px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.px .plate{background-color:var(--plate);border:2px solid var(--ink);border-radius:4px;background-image:var(--dot),var(--dot),var(--dot),var(--dot);background-size:6px 6px;background-repeat:no-repeat;background-position:5px 5px,calc(100% - 5px) 5px,5px calc(100% - 5px),calc(100% - 5px) calc(100% - 5px)}
+.px .tag{display:inline-flex;align-items:center;height:42px;padding:0 14px 0 30px;box-sizing:border-box;background:var(--tag);color:var(--on-tag);font-family:var(--m);font-stretch:87.5%;font-size:22px;font-weight:700;white-space:nowrap;clip-path:polygon(12px 0,100% 0,100% 100%,12px 100%,0 50%);-webkit-mask:radial-gradient(circle 4px at 18px 50%,#0000 96%,#000);mask:radial-gradient(circle 4px at 18px 50%,#0000 96%,#000)}
+</style>
+</helmet>
+<div class="px" style="width: 1440px; height: 700px; box-sizing: border-box; padding: 64px 72px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; align-items: stretch; gap: 32px">
+<div style="flex: 1; display: flex; flex-direction: column; gap: 20px">
+<h1 class="lbl" style="margin: 0; color: var(--ink-muted)">Partdex logo</h1>
+<div style="display: flex; align-items: center; gap: 48px">
+<span style="display: inline-flex; align-items: center">
+<span class="plate dsp q" style="display: inline-flex; align-items: center; height: 104px; padding: 0 36px; font-size: 76px; line-height: 1">PARTDEX</span>
+<svg width="58" height="86" viewBox="0 0 26 38" aria-hidden="true" style="flex: none; margin: -36px 0 0 -14px"><path d="M1 4c6-2 10 0 13 5" fill="none" stroke-width="1.5" style="stroke: var(--ink)"></path><path transform="rotate(-14 14 6)" fill-rule="evenodd" d="M8 11 14 6l6 5v23H8zM14 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6z" style="fill: var(--tag)"></path></svg>
+</span>
+<span class="inv" style="display: inline-flex; align-items: center; padding: 28px 40px; border-radius: 8px">
+<span class="plate dsp q" style="display: inline-flex; align-items: center; height: 46px; padding: 0 18px; font-size: 30px; line-height: 1">PARTDEX</span>
+<svg width="26" height="38" viewBox="0 0 26 38" aria-hidden="true" style="flex: none; margin: -16px 0 0 -6px"><path d="M1 4c6-2 10 0 13 5" fill="none" stroke-width="1.5" style="stroke: var(--ink)"></path><path transform="rotate(-14 14 6)" fill-rule="evenodd" d="M8 11 14 6l6 5v23H8zM14 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6z" style="fill: var(--tag)"></path></svg>
+</span>
+</div>
+<p style="margin: 0; max-width: 60ch; color: var(--ink-muted)">A label plate with screw dots, the name in quotes, and the orange zip tie that marks the lowest price everywhere else on the site.</p>
+</div>
+<div style="flex: 0 0 300px; display: flex; flex-direction: column; justify-content: flex-end; gap: 14px; padding-left: 32px; border-left: 2px dashed var(--ink)">
+<span class="lbl" style="color: var(--ink-muted)">The only orange on the site</span>
+<span class="tag" style="align-self: flex-start">₱35,750</span>
+<p style="margin: 0; font-size: 15px; line-height: 22px">Lowest price that's in stock. One tag per part.</p>
+</div>
+</div>
+
+<div style="border-top: 2px solid var(--ink); padding-top: 36px; display: flex; flex-direction: column; gap: 28px">
+<h2 class="lbl" style="margin: 0; color: var(--ink-muted)">Shop marks, drawn by Partdex. Not the shops' own logos.</h2>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px">
+<sc-for list="{{marks}}" as="k" hint-placeholder-count="3">
+<div style="display: flex; align-items: center; gap: 28px">
+<dc-import name="ShopMark" shop="{{k.id}}" size="168" hint-size="168px,168px"></dc-import>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span class="dsp q" style="font-size: 44px">{{k.name}}</span>
+<span class="lbl">{{k.code}}</span>
+<span style="font-size: 15px; line-height: 22px; color: var(--ink-muted)">{{k.how}}</span>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":700}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      marks: [
+        { id: 'db', name: 'Datablitz', code: 'DB-01', how: 'Solid plate, underscored code.' },
+        { id: 'vm', name: 'Villman', code: 'VM-02', how: 'Open plate, screw dots.' },
+        { id: 'gx', name: 'Game Xtreme', code: 'GX-03', how: 'Solid plate, hazard corner.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

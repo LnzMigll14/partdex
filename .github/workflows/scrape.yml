@@ -1,0 +1,55 @@
+# Runs the scraper every morning and commits the new prices.
+# The commit triggers the host (Vercel / Netlify / Cloudflare Pages) to rebuild the site.
+
+name: Daily prices
+
+on:
+  schedule:
+    - cron: "0 22 * * *" # 22:00 UTC = 6:00 AM Manila (CLAUDE.md)
+  workflow_dispatch: # "Run workflow" button in the Actions tab, for a manual run
+
+permissions:
+  contents: write # needed to push the data commit
+
+concurrency:
+  group: daily-prices # never two runs at once
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20 # a normal run takes ~4 minutes (Villman is slow: 1.5s between ~100 pages)
+
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v5
+
+      - name: Set up Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: scraper/package-lock.json
+
+      - name: Install scraper dependencies
+        run: npm ci
+        working-directory: scraper
+
+      - name: Scrape shops and match products
+        # run.js exits with an error only if every shop failed, which stops here
+        # instead of committing an empty price list.
+        run: node scraper/run.js
+        env:
+          PARTDEX_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
+
+      - name: Commit new prices
+        run: |
+          git config user.name "partdex-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "No price changes today."
+            exit 0
+          fi
+          git commit -m "Update prices for $(TZ=Asia/Manila date +%Y-%m-%d)"
+          git push

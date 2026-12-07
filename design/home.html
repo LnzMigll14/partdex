@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Partdex · Every part. Every price.</title>
+  <meta name="description" content="Compare PC part prices across Philippine shops, side by side. Checked every morning.">
+
+  <!-- Apply the saved theme before paint so there's no flash -->
+  <script>
+    try {
+      var saved = localStorage.getItem("partdex-theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (error) {}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="components.css">
+
+  <style>
+    /* ---------- Home layout (page-specific) ---------- */
+
+    .page {
+      max-width: var(--page-max);
+      margin: 0 auto;
+      padding: 0 var(--space-12);
+    }
+
+    /* Hero: the only place the dot grid appears */
+    .hero {
+      border-bottom: 1px solid var(--color-line);
+      background-image: radial-gradient(circle, var(--color-line) 1px, transparent 1.5px);
+      background-size: var(--dot-pitch) var(--dot-pitch);
+      background-position: calc(var(--dot-pitch) / 2) calc(var(--dot-pitch) / 2);
+    }
+
+    .hero__grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: var(--space-6);
+      row-gap: var(--space-8);
+      align-items: end;
+      padding-top: var(--space-12);
+      padding-bottom: var(--space-12);
+    }
+
+    .hero__copy {
+      grid-column: 1 / span 7;
+    }
+
+    .hero__sub {
+      max-width: 52ch;
+      margin-top: var(--space-4);
+      color: var(--color-ink-muted);
+    }
+
+    .hero__search {
+      max-width: 640px;
+      margin-top: var(--space-8);
+    }
+
+    .hero__try {
+      margin-top: var(--space-3);
+    }
+
+    .hero__try-label {
+      margin-right: var(--space-1);
+      color: var(--color-ink-muted);
+    }
+
+    /* Title block: bordered cells, like the corner of a drawing sheet */
+    .title-block {
+      grid-column: 8 / -1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border: 1px solid var(--color-line-strong);
+      border-radius: var(--radius-sm);
+      background: var(--color-surface);
+      overflow: hidden;
+    }
+
+    .title-block__cell {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-1);
+      padding: var(--space-3) var(--space-4);
+      border-bottom: 1px solid var(--color-line);
+    }
+
+    .title-block__cell:nth-child(odd) {
+      border-right: 1px solid var(--color-line);
+    }
+
+    .title-block__cell:nth-last-child(-n + 2) {
+      border-bottom: 0;
+    }
+
+    .title-block dt {
+      color: var(--color-ink-muted);
+    }
+
+    .title-block dd {
+      font-family: var(--font-mono);
+      font-size: var(--text-price);
+      line-height: var(--leading-price);
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Sections */
+    .section {
+      padding-top: var(--space-8);
+    }
+
+    .section + .section {
+      padding-top: var(--space-12);
+    }
+
+    .section__head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-2) var(--space-6);
+      margin-bottom: var(--space-4);
+    }
+
+    .section__head .tag {
+      margin-left: var(--space-2);
+    }
+
+    .section__note {
+      margin-top: var(--space-1);
+      color: var(--color-ink-muted);
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-2) var(--space-6);
+      color: var(--color-ink-muted);
+    }
+
+    .legend__item {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+    }
+
+    .legend__swatch {
+      width: 20px;
+      height: 12px;
+      border-radius: var(--radius-sm);
+      background: var(--color-signal);
+    }
+
+    [data-theme="light"] .legend__swatch {
+      outline: 1px solid var(--color-drop);
+      outline-offset: -1px;
+    }
+
+    .scroll-cue {
+      display: none;
+      margin-top: var(--space-1);
+    }
+
+    .matrix-footer {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: var(--space-4);
+      padding: var(--space-3) var(--space-4);
+      border-top: 1px solid var(--color-line);
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    .text-link {
+      display: inline-flex;
+      white-space: nowrap;
+      align-items: center;
+      gap: var(--space-1);
+      font-size: var(--text-small);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .text-link:hover {
+      text-decoration: underline;
+    }
+
+    .text-link svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-4);
+    }
+
+    /* How it works: three ruled columns of plain text */
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--color-line);
+    }
+
+    .facts__item {
+      padding: var(--space-4) var(--space-6) 0 0;
+    }
+
+    .facts__item + .facts__item {
+      padding-left: var(--space-6);
+      border-left: 1px solid var(--color-line);
+    }
+
+    .facts dt {
+      font-weight: 600;
+    }
+
+    .facts dd {
+      max-width: 42ch;
+      margin-top: var(--space-2);
+      color: var(--color-ink-muted);
+    }
+
+    .site-footer {
+      margin-top: var(--space-12);
+      border-top: 1px solid var(--color-line);
+    }
+
+    .site-footer__inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: var(--space-4) var(--space-8);
+      padding-top: var(--space-6);
+      padding-bottom: var(--space-12);
+    }
+
+    .site-footer p {
+      max-width: 60ch;
+      margin-top: var(--space-3);
+      color: var(--color-ink-muted);
+    }
+
+    .site-footer nav {
+      display: flex;
+      gap: var(--space-6);
+    }
+
+    .site-footer nav a {
+      color: var(--color-ink-muted);
+      text-decoration: none;
+    }
+
+    .site-footer nav a:hover {
+      color: var(--color-ink);
+      text-decoration: underline;
+    }
+
+    /* ---------- Narrower screens (full mobile Home comes later) ---------- */
+
+    @media (max-width: 1100px) {
+      .hero__copy,
+      .title-block {
+        grid-column: 1 / -1;
+      }
+
+      .title-block {
+        max-width: 640px;
+      }
+
+      .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 720px) {
+      .page,
+      .site-header__inner {
+        padding-left: var(--space-4);
+        padding-right: var(--space-4);
+      }
+
+      .site-header__inner {
+        gap: var(--space-4);
+      }
+
+      .site-nav,
+      .title-block,
+      .hero__try .chip:nth-of-type(4) {
+        display: none;
+      }
+
+      .scroll-cue {
+        display: block;
+      }
+
+      /* Keep the part name in view while the shop columns scroll */
+      .matrix .col-part {
+        position: sticky;
+        left: 0;
+        z-index: 1;
+        width: auto;
+        min-width: 168px;
+        max-width: 168px;
+        background: var(--color-surface);
+      }
+
+      .matrix thead .col-part,
+      .matrix tbody tr:hover .col-part {
+        background: var(--color-surface-raised);
+      }
+
+      .part-cell__name {
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+
+      .part-cell__spec {
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+      }
+
+      .hero__grid {
+        padding-top: var(--space-8);
+        padding-bottom: var(--space-8);
+      }
+
+      .t-display {
+        font-size: 40px;
+        line-height: 44px;
+      }
+
+      .search-bar .kbd {
+        display: none;
+      }
+
+      .card-grid,
+      .facts {
+        grid-template-columns: 1fr;
+      }
+
+      .facts__item,
+      .facts__item + .facts__item {
+        padding: var(--space-4) 0;
+        border-left: 0;
+      }
+
+      .facts__item + .facts__item {
+        border-top: 1px solid var(--color-line);
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- SiteHeader -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="logo" href="home.html" aria-label="Partdex home">
+        <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true">
+          <g class="chip">
+            <rect x="4" y="4" width="16" height="16" rx="1.5"/>
+            <rect x="7" y="1" width="2" height="3"/><rect x="11" y="1" width="2" height="3"/><rect x="15" y="1" width="2" height="3"/>
+            <rect x="7" y="20" width="2" height="3"/><rect x="11" y="20" width="2" height="3"/><rect x="15" y="20" width="2" height="3"/>
+            <rect x="1" y="7" width="3" height="2"/><rect x="1" y="11" width="3" height="2"/><rect x="1" y="15" width="3" height="2"/>
+            <rect x="20" y="7" width="3" height="2"/><rect x="20" y="11" width="3" height="2"/><rect x="20" y="15" width="3" height="2"/>
+          </g>
+          <path class="cut" d="M8 9h8l-4 6.5z"/>
+        </svg>
+        <span class="logo__word" aria-hidden="true">partdex<span class="logo__cursor"></span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main">
+        <a href="search.html">Search</a>
+        <a href="deals.html">Deals</a>
+      </nav>
+
+      <div class="site-header__end">
+        <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Switch to light theme">
+          <!-- Lucide: sun -->
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/>
+            <path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+          <!-- Lucide: moon -->
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero: headline, SearchBar, title block -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="page hero__grid">
+        <div class="hero__copy">
+          <h1 class="t-display" id="hero-title">Every part. Every price.</h1>
+          <p class="hero__sub">See what the same SSD costs at every tracked Philippine shop, side by side, with the lowest in-stock price marked.</p>
+
+          <form class="hero__search" action="search.html" method="get" role="search">
+            <label class="visually-hidden" for="q">Search parts by name or model number</label>
+            <div class="search-bar">
+              <span class="search-bar__prompt" aria-hidden="true">&gt;</span>
+              <input class="search-bar__input" id="q" name="q" type="search"
+                     placeholder="990 EVO Plus, SN7100, MZ-V9P2T0BW…"
+                     autocomplete="off" spellcheck="false" data-search-input>
+              <kbd class="kbd" aria-hidden="true">/</kbd>
+              <button class="search-bar__submit" type="submit">
+                Search
+                <!-- Lucide: arrow-right -->
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </form>
+
+          <div class="chip-row hero__try">
+            <span class="hero__try-label t-small" id="try-label">Try</span>
+            <a class="chip" href="search.html?q=990+EVO+Plus">990 EVO Plus</a>
+            <a class="chip" href="search.html?q=SN7100">SN7100</a>
+            <a class="chip" href="search.html?q=SNV3S%2F1000G">SNV3S/1000G</a>
+            <a class="chip" href="search.html?q=870+EVO">870 EVO</a>
+          </div>
+        </div>
+
+        <dl class="title-block" aria-label="Data coverage">
+          <div class="title-block__cell">
+            <dt class="t-label">Category</dt>
+            <dd>SSD</dd>
+          </div>
+          <div class="title-block__cell">
+            <dt class="t-label">Parts tracked</dt>
+            <dd>8</dd>
+          </div>
+          <div class="title-block__cell">
+            <dt class="t-label">Shops</dt>
+            <dd>3</dd>
+          </div>
+          <div class="title-block__cell">
+            <dt class="t-label">Data</dt>
+            <dd>Sample</dd>
+          </div>
+          <div class="title-block__cell">
+            <dt class="t-label">Last check</dt>
+            <dd>Dec 4, 6:00 AM</dd>
+          </div>
+          <div class="title-block__cell">
+            <dt class="t-label">Next check</dt>
+            <dd>Dec 5, 6:00 AM</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="page">
+      <!-- PriceMatrix -->
+      <section class="section" aria-labelledby="matrix-title">
+        <div class="section__head">
+          <div>
+            <h2 class="t-heading" id="matrix-title">SSD prices today <span class="tag t-label">Sample data</span></h2>
+            <p class="section__note t-small">Checked Dec 4, 2026, 6:00 AM Manila.</p>
+            <p class="scroll-cue t-spec muted">3 shops · scroll <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="width: 12px; height: 12px; vertical-align: -1px"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></p>
+          </div>
+          <div class="legend t-small">
+            <span class="legend__item"><span class="legend__swatch" aria-hidden="true"></span>Lowest in-stock price</span>
+            <span class="legend__item"><span class="stock-tag">Out of stock</span>prices aren't counted</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="matrix-scroll" tabindex="0" role="region" aria-labelledby="matrix-title">
+            <table class="matrix">
+              <caption class="visually-hidden">SSD prices by shop. The lowest in-stock price in each row is highlighted.</caption>
+              <thead>
+                <tr>
+                  <th class="col-part t-label" scope="col">Part</th>
+                  <th class="t-label" scope="col">Datablitz</th>
+                  <th class="t-label" scope="col">Villman</th>
+                  <th class="t-label" scope="col">Game Xtreme</th>
+                  <th class="col-change t-label" scope="col">Lowest, 7-day</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th class="col-part" scope="row">
+                    <span class="part-cell">
+                      <a class="part-cell__name" href="part.html">Samsung 990 EVO Plus 1TB</a>
+                      <span class="part-cell__spec t-spec">MZ-V9S1T0BW · M.2 NVMe · PCIe 4.0</span>
+                    </span>
+                  </th>
+                  <td class="t-price"><span class="hl hl--draw" style="--i: 0">₱14,995<span class="visually-hidden">, lowest in-stock price</span></span></td>
+                  <td class="t-price">₱15,480</td>
+                  <td class="t-price"><span class="stock-tag">Not listed</span></td>
+                  <td><span class="delta delta--drop" aria-label="Price down 500 pesos, 3.2 percent">▼ ₱500 (−3.2%)</span></td>
+                </tr>
+                <tr>
+                  <th class="col-part" scope="row">
+                    <span class="part-cell">
+                      <a class="part-cell__name" href="part.html">Samsung 990 PRO 2TB</a>
+                      <span class="part-cell__spec t-spec">MZ-V9P2T0BW · M.2 NVMe · PCIe 4.0</span>
+                    </span>
+                  </th>
+                  <td class="t-price">₱36,995</td>
+                  <td class="t-price"><span class="hl hl--draw" style="--i: 1">₱35,750<span class="visually-hidden">, lowest in-stock price</span></span></td>
+                  <td class="t-price">₱36,590</td>
+                  <td><span class="delta delta--drop" aria-label="Price down 840 pesos, 2.3 percent">▼ ₱840 (−2.3%)</span></td>
+                </tr>
+                <tr>
+                  <th class="col-part" scope="row">
+                    <span class="part-cell">
+                      <a class="part-cell__name" href="part.html">WD Black SN7100 1TB</a>
+                      <span class="part-cell__spec t-spec">WDS100T4X0E · M.2 NVMe · PCIe 4.0</span>
+                    </span>
+                  </th>
+                  <td class="t-price"><span class="price-out"><s>₱11,450</s><span class="stock-tag">Out of stock</span></span></td>
+                  <td class="t-price">₱11,990</td>
+                  <td class="t-price"><span class="hl hl--draw" style="--i: 2">₱11,780<span class="visually-hidden">, lowest in-stock price</span></span></td>
+                  <td><span class="delta delta--rise" aria-label="Price up 330 pesos, 2.9 percent">▲ ₱330 (+2.9%)</span></td>
+                </tr>
+                <tr>
+                  <th class="col-part" scope="row">
+                    <span class="part-cell">
+                      <a class="part-cell__name" href="part.html">Kingston NV3 1TB</a>
+                      <span class="part-cell__spec t-spec">SNV3S/1000G · M.2 NVMe · PCIe 4.0</span>
+                    </span>
+                  </th>
+                  <td class="t-price">₱10,995</td>
+                  <td class="t-price"><span class="hl hl--draw" style="--i: 3">₱10,850<span class="visually-hidden">, lowest in-stock price</span></span></td>
+                  <td class="t-price">₱11,200</td>
+                  <td><span class="delta delta--flat" aria-label="No price change">— No change</span></td>
+                </tr>
+                <tr>
+                  <th class="col-part" scope="row">
+                    <span class="part-cell">
+                      <a class="part-cell__name" href="part.html">Crucial P310 1TB</a>
+                      <span class="part-cell__spec t-spec">CT1000P310SSD8 · M.2 NVMe · PCIe 4.0</span>
+                    </span>
+                  </th>
+                  <td class="t-price"><span class="hl hl--draw" style="--i: 4">₱10,450<span class="visually-hidden">, lowest in-stock price</span></span></td>
+                  <td class="t-price"><span class="stock-tag">Not listed</span></td>
+                  <td class="t-price">₱10,690</td>
+                  <td><span class="delta delta--drop" aria-label="Price down 300 pesos, 2.8 percent">▼ ₱300 (−2.8%)</span></td>
+                </tr>
+                <tr>
+                  <th class="col-part" scope="row">
+                    <span class="part-cell">
+                      <a class="part-cell__name" href="part.html">ADATA Legend 860 1TB</a>
+                      <span class="part-cell__spec t-spec">SLEG-860-1000GCS · M.2 NVMe · PCIe 4.0</span>
+                    </span>
+                  </th>
+                  <td class="t-price">₱12,995</td>
+                  <td class="t-price"><span class="hl hl--draw" style="--i: 5">₱12,680<span class="visually-hidden">, lowest in-stock price</span></span></td>
+                  <td class="t-price">₱12,750</td>
+                  <td><span class="delta delta--rise" aria-label="Price up 120 pesos, 1.0 percent">▲ ₱120 (+1.0%)</span></td>
+                </tr>
+                <tr>
+                  <th class="col-part" scope="row">
+                    <span class="part-cell">
+                      <a class="part-cell__name" href="part.html">Samsung 870 EVO 1TB</a>
+                      <span class="part-cell__spec t-spec">MZ-77E1T0BW · 2.5" SATA</span>
+                    </span>
+                  </th>
+                  <td class="t-price">₱9,995</td>
+                  <td class="t-price"><span class="hl hl--draw" style="--i: 6">₱9,650<span class="visually-hidden">, lowest in-stock price</span></span></td>
+                  <td class="t-price"><span class="price-out"><s>₱9,450</s><span class="stock-tag">Out of stock</span></span></td>
+                  <td><span class="delta delta--flat" aria-label="No price change">— No change</span></td>
+                </tr>
+                <tr>
+                  <th class="col-part" scope="row">
+                    <span class="part-cell">
+                      <a class="part-cell__name" href="part.html">ADATA SU650 512GB</a>
+                      <span class="part-cell__spec t-spec">ASU650SS-512GT-R · 2.5" SATA</span>
+                    </span>
+                  </th>
+                  <td class="t-price"><span class="stock-tag">Not listed</span></td>
+                  <td class="t-price">₱4,350</td>
+                  <td class="t-price"><span class="hl hl--draw" style="--i: 7">₱4,295<span class="visually-hidden">, lowest in-stock price</span></span></td>
+                  <td><span class="delta delta--drop" aria-label="Price down 155 pesos, 3.5 percent">▼ ₱155 (−3.5%)</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="matrix-footer">
+            <a class="text-link" href="search.html?category=ssd">
+              All SSD prices
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Price drops: PartCards -->
+      <section class="section" aria-labelledby="drops-title">
+        <div class="section__head">
+          <div>
+            <h2 class="t-heading" id="drops-title">Price drops this week <span class="tag t-label">Sample data</span></h2>
+            <p class="section__note t-small">Bumaba ang presyo. Lowest price today vs. 7 days ago.</p>
+          </div>
+          <a class="text-link" href="deals.html">
+            All price drops
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="card-grid">
+          <article class="part-card">
+            <div>
+              <h3 class="part-card__name t-heading"><a href="part.html">Samsung 990 PRO 2TB</a></h3>
+              <p class="part-card__spec t-spec">SSD · MZ-V9P2T0BW · M.2 NVMe</p>
+            </div>
+            <div class="part-card__footer">
+              <span class="t-price"><span class="hl">₱35,750<span class="visually-hidden">, lowest in-stock price</span></span></span>
+              <span class="delta delta--drop" aria-label="Price down 840 pesos, 2.3 percent">▼ ₱840 (−2.3%)</span>
+              <span class="part-card__where t-small">Lowest at Villman · 3 shops</span>
+            </div>
+          </article>
+
+          <article class="part-card">
+            <div>
+              <h3 class="part-card__name t-heading"><a href="part.html">Samsung 990 EVO Plus 1TB</a></h3>
+              <p class="part-card__spec t-spec">SSD · MZ-V9S1T0BW · M.2 NVMe</p>
+            </div>
+            <div class="part-card__footer">
+              <span class="t-price"><span class="hl">₱14,995<span class="visually-hidden">, lowest in-stock price</span></span></span>
+              <span class="delta delta--drop" aria-label="Price down 500 pesos, 3.2 percent">▼ ₱500 (−3.2%)</span>
+              <span class="part-card__where t-small">Lowest at Datablitz · 2 shops</span>
+            </div>
+          </article>
+
+          <article class="part-card">
+            <div>
+              <h3 class="part-card__name t-heading"><a href="part.html">Crucial P310 1TB</a></h3>
+              <p class="part-card__spec t-spec">SSD · CT1000P310SSD8 · M.2 NVMe</p>
+            </div>
+            <div class="part-card__footer">
+              <span class="t-price"><span class="hl">₱10,450<span class="visually-hidden">, lowest in-stock price</span></span></span>
+              <span class="delta delta--drop" aria-label="Price down 300 pesos, 2.8 percent">▼ ₱300 (−2.8%)</span>
+              <span class="part-card__where t-small">Lowest at Datablitz · 2 shops</span>
+            </div>
+          </article>
+
+          <article class="part-card">
+            <div>
+              <h3 class="part-card__name t-heading"><a href="part.html">ADATA SU650 512GB</a></h3>
+              <p class="part-card__spec t-spec">SSD · ASU650SS-512GT-R · 2.5" SATA</p>
+            </div>
+            <div class="part-card__footer">
+              <span class="t-price"><span class="hl">₱4,295<span class="visually-hidden">, lowest in-stock price</span></span></span>
+              <span class="delta delta--drop" aria-label="Price down 155 pesos, 3.5 percent">▼ ₱155 (−3.5%)</span>
+              <span class="part-card__where t-small">Lowest at Game Xtreme · 2 shops</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- How the prices work -->
+      <section class="section" aria-labelledby="how-title">
+        <div class="section__head">
+          <h2 class="t-heading" id="how-title">How the prices work</h2>
+        </div>
+        <dl class="facts">
+          <div class="facts__item">
+            <dt>Checked once a day</dt>
+            <dd class="t-small">Every shop is checked at 6 AM Manila time. Prices can change at the shop after that, so every price says when it was checked.</dd>
+          </div>
+          <div class="facts__item">
+            <dt>Only shops that allow it</dt>
+            <dd class="t-small">A shop is added only if its robots.txt and terms allow automated checks. No logins, no workarounds.</dd>
+          </div>
+          <div class="facts__item">
+            <dt>Matched by model number</dt>
+            <dd class="t-small">Listings are grouped by model number, like <span class="t-spec nowrap">MZ-V9S1T0BW</span>, so you compare the exact same part. Anything unclear gets checked by hand.</dd>
+          </div>
+        </dl>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page site-footer__inner">
+      <div>
+        <a class="logo" href="home.html" aria-label="Partdex home">
+          <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true">
+            <g class="chip">
+              <rect x="4" y="4" width="16" height="16" rx="1.5"/>
+              <rect x="7" y="1" width="2" height="3"/><rect x="11" y="1" width="2" height="3"/><rect x="15" y="1" width="2" height="3"/>
+              <rect x="7" y="20" width="2" height="3"/><rect x="11" y="20" width="2" height="3"/><rect x="15" y="20" width="2" height="3"/>
+              <rect x="1" y="7" width="3" height="2"/><rect x="1" y="11" width="3" height="2"/><rect x="1" y="15" width="3" height="2"/>
+              <rect x="20" y="7" width="3" height="2"/><rect x="20" y="11" width="3" height="2"/><rect x="20" y="15" width="3" height="2"/>
+            </g>
+            <path class="cut" d="M8 9h8l-4 6.5z"/>
+          </svg>
+          <span class="logo__word" aria-hidden="true">partdex<span class="logo__cursor"></span></span>
+        </a>
+        <p class="t-small">Partdex doesn't sell anything. Prices are checked once a day, so confirm the price at the shop before you buy.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a class="t-small" href="search.html">Search</a>
+        <a class="t-small" href="deals.html">Deals</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="theme.js"></script>
+</body>
+</html>

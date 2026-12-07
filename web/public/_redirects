@@ -1,0 +1,4 @@
+# Netlify and Cloudflare Pages: serve the React app for every page address
+# (/part/..., /search?q=...), so React Router can show the right page.
+# Real files like /data/latest.json are served first and aren't affected.
+/*    /index.html   200

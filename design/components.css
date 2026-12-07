@@ -1,0 +1,701 @@
+/* ==========================================================================
+   Partdex components
+   --------------------------------------------------------------------------
+   Shared by every screen in /design. Each block maps to a future React
+   component (named in its heading). Uses only tokens from tokens.css.
+   ========================================================================== */
+
+/* ---------- Base ------------------------------------------------------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--color-bg);
+  scrollbar-color: var(--color-line-strong) var(--color-bg);
+  scrollbar-width: thin;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  caret-color: var(--color-prompt);
+  accent-color: var(--color-focus);
+}
+
+h1, h2, h3, p, dl, dd, figure {
+  margin: 0;
+}
+
+::selection {
+  background: var(--color-ink);
+  color: var(--color-bg);
+}
+
+a {
+  color: inherit;
+  text-decoration-color: var(--color-line-strong);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+/* Focus: 2px ring with 2px offset, 3:1 in both themes */
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-4);
+  top: -100px;
+  z-index: 10;
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-ink);
+  color: var(--color-bg);
+  border-radius: var(--radius-md);
+  font-size: var(--text-small);
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: var(--space-4);
+}
+
+/* ---------- Type styles ------------------------------------------------ */
+
+.t-display {
+  font-size: var(--text-display);
+  line-height: var(--leading-display);
+  font-weight: 600;
+  letter-spacing: var(--tracking-display);
+  text-wrap: balance;
+}
+
+.t-title {
+  font-size: var(--text-title);
+  line-height: var(--leading-title);
+  font-weight: 600;
+}
+
+.t-heading {
+  font-size: var(--text-heading);
+  line-height: var(--leading-heading);
+  font-weight: 600;
+}
+
+.t-small {
+  font-size: var(--text-small);
+  line-height: var(--leading-small);
+}
+
+.t-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  line-height: var(--leading-label);
+  font-weight: 500;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+.t-spec {
+  font-family: var(--font-mono);
+  font-size: var(--text-spec);
+  line-height: var(--leading-spec);
+  font-weight: 400;
+}
+
+.t-price {
+  font-family: var(--font-mono);
+  font-size: var(--text-price);
+  line-height: var(--leading-price);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.muted {
+  color: var(--color-ink-muted);
+}
+
+/* ---------- Logo ------------------------------------------------------- */
+/* Chip mark + live-text wordmark + signal block cursor. 8px gap.          */
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+.logo__mark {
+  width: 24px;
+  height: 24px;
+  flex: none;
+}
+
+.logo__mark .chip { fill: var(--color-signal); }
+.logo__mark .cut  { fill: var(--color-on-signal); }
+
+.logo__word {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: -0.01em;
+}
+
+/* The ▌ cursor is drawn as a fill so it obeys "signal is never text". */
+.logo__cursor {
+  display: inline-block;
+  width: 0.5em;
+  height: 1.05em;
+  margin-left: 2px;
+  background: var(--color-signal);
+}
+
+/* ---------- SiteHeader ------------------------------------------------- */
+
+.site-header {
+  border-bottom: 1px solid var(--color-line);
+  background: var(--color-bg);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  max-width: var(--page-max);
+  height: 64px;
+  margin: 0 auto;
+  padding: 0 var(--space-12);
+}
+
+.site-nav {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-md);
+  font-size: var(--text-small);
+  color: var(--color-ink-muted);
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--ease-out),
+              background-color var(--duration-fast) var(--ease-out);
+}
+
+.site-nav a:hover {
+  color: var(--color-ink);
+  background: var(--color-surface-raised);
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--color-ink);
+}
+
+.site-header__end {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-left: auto;
+}
+
+/* ---------- IconButton (ThemeToggle) ----------------------------------- */
+
+.icon-button {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-ink);
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-out),
+              transform var(--duration-fast) var(--ease-out);
+}
+
+.icon-button:hover {
+  background: var(--color-surface-raised);
+}
+
+.icon-button:active {
+  transform: scale(0.96);
+}
+
+.icon-button svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Show the icon for the theme you'd switch TO */
+.theme-toggle .icon-sun { display: block; }
+.theme-toggle .icon-moon { display: none; }
+[data-theme="light"] .theme-toggle .icon-sun { display: none; }
+[data-theme="light"] .theme-toggle .icon-moon { display: block; }
+
+/* ---------- Icons (Lucide, 1.5 stroke) --------------------------------- */
+
+.icon {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---------- Kbd -------------------------------------------------------- */
+
+.kbd {
+  display: inline-grid;
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 var(--space-1);
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: var(--text-spec);
+  line-height: 1;
+  color: var(--color-ink-muted);
+}
+
+/* ---------- SearchBar -------------------------------------------------- */
+/* 48px, mono ">" prompt, mono input, "/" chip. "/" focuses, Esc clears.  */
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  height: var(--control-height);
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  transition: border-color var(--duration-fast) var(--ease-out);
+}
+
+.search-bar:hover {
+  border-color: var(--color-ink-muted);
+}
+
+.search-bar:focus-within {
+  border-color: var(--color-ink-muted);
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.search-bar__prompt {
+  padding-left: var(--space-4);
+  padding-right: var(--space-3);
+  font-family: var(--font-mono);
+  font-size: var(--text-price);
+  font-weight: 600;
+  color: var(--color-prompt);
+  user-select: none;
+}
+
+.search-bar__input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-size: var(--text-price);
+  outline: none;
+}
+
+.search-bar__input::placeholder {
+  color: var(--color-ink-muted);
+  opacity: 1;
+}
+
+.search-bar__input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.search-bar .kbd {
+  margin: 0 var(--space-3);
+}
+
+/* Hide the "/" hint once the field is in use */
+.search-bar:focus-within .kbd {
+  visibility: hidden;
+}
+
+.search-bar__submit {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  align-self: stretch;
+  margin: 3px;
+  padding: 0 var(--space-4);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-ink);
+  color: var(--color-bg);
+  font-family: var(--font-sans);
+  font-size: var(--text-small);
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity var(--duration-fast) var(--ease-out),
+              transform var(--duration-fast) var(--ease-out);
+}
+
+.search-bar__submit:hover {
+  opacity: 0.88;
+}
+
+.search-bar__submit:active {
+  transform: scale(0.97);
+}
+
+.search-bar__submit svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* ---------- Chip (search suggestions) ---------------------------------- */
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 var(--space-2);
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-raised);
+  font-family: var(--font-mono);
+  font-size: var(--text-spec);
+  color: var(--color-ink);
+  text-decoration: none;
+  transition: border-color var(--duration-fast) var(--ease-out);
+}
+
+.chip:hover {
+  border-color: var(--color-ink-muted);
+}
+
+/* ---------- Highlight (lowest in-stock price) -------------------------- */
+/* The only use of signal green. Drawn as a fill behind on-signal text.   */
+
+.hl {
+  position: relative;
+  isolation: isolate;
+  display: inline-block;
+  padding: 2px 6px;
+  margin-right: -6px;
+  color: var(--color-on-signal);
+}
+
+.hl::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: var(--radius-sm);
+  background: var(--color-signal);
+  transform-origin: left center;
+}
+
+/* On white, #3dff8a alone is 1.3:1, so light mode adds a 1px ring in
+   drop green to keep the mark at 3:1. */
+[data-theme="light"] .hl::before {
+  outline: 1px solid var(--color-drop);
+  outline-offset: -1px;
+}
+
+/* Marker stroke: the fill draws in left to right once, rows staggered
+   via --i. */
+@media (prefers-reduced-motion: no-preference) {
+  .hl--draw {
+    /* text stays ink until the fill has landed, then flips in one step */
+    animation: hl-ink var(--duration-base) steps(1, end) both;
+    animation-delay: calc(240ms + var(--i, 0) * 45ms);
+  }
+
+  .hl--draw::before {
+    animation: hl-draw var(--duration-base) var(--ease-out) both;
+    animation-delay: inherit;
+  }
+}
+
+@keyframes hl-draw {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+@keyframes hl-ink {
+  from { color: var(--color-ink); }
+  to   { color: var(--color-on-signal); }
+}
+
+/* Short flash when a price changes (applied by JS later) */
+@media (prefers-reduced-motion: no-preference) {
+  .price-flash {
+    animation: price-flash var(--duration-slow) var(--ease-out) 2;
+  }
+}
+
+@keyframes price-flash {
+  50% { background: var(--color-surface-raised); }
+}
+
+/* ---------- PriceDelta ------------------------------------------------- */
+/* ▼ drop / ▲ rise / — no change. Always arrow + sign, never color alone. */
+
+.delta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 1px 6px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: var(--text-spec);
+  line-height: var(--leading-spec);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.delta--drop { color: var(--color-drop); }
+.delta--rise { color: var(--color-rise); }
+.delta--flat { color: var(--color-ink-muted); }
+
+/* ---------- Stock states ----------------------------------------------- */
+
+.price-out {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.price-out s {
+  color: var(--color-ink-muted);
+  text-decoration-thickness: 1px;
+}
+
+.stock-tag {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  line-height: 14px;
+  font-weight: 500;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+}
+
+
+/* ---------- Panel ------------------------------------------------------ */
+
+.panel {
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+/* ---------- PriceMatrix (Home) ----------------------------------------- */
+/* Rows are parts, columns are shops. One highlight per row.             */
+
+.matrix-scroll {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+}
+
+.matrix {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.matrix th,
+.matrix td {
+  padding: 0 var(--space-4);
+  border-bottom: 1px solid var(--color-line);
+  text-align: right;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.matrix thead th {
+  height: 40px;
+  background: var(--color-surface-raised);
+  color: var(--color-ink-muted);
+}
+
+.matrix tr > * + * {
+  border-left: 1px solid var(--color-line);
+}
+
+.matrix tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.matrix tbody td,
+.matrix tbody th {
+  height: 60px;
+}
+
+.matrix .col-part {
+  width: 34%;
+  text-align: left;
+  white-space: normal;
+}
+
+.matrix .col-change {
+  width: 1%;
+}
+
+.matrix tbody tr {
+  transition: background-color var(--duration-fast) var(--ease-out);
+}
+
+.matrix tbody tr:hover {
+  background: var(--color-surface-raised);
+}
+
+.part-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-2) 0;
+}
+
+.part-cell__name {
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.part-cell__name:hover {
+  text-decoration: underline;
+}
+
+.part-cell__spec {
+  color: var(--color-ink-muted);
+}
+
+/* ---------- PartCard --------------------------------------------------- */
+
+.part-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  transition: border-color var(--duration-fast) var(--ease-out),
+              background-color var(--duration-fast) var(--ease-out),
+              transform var(--duration-fast) var(--ease-out);
+}
+
+.part-card:hover {
+  border-color: var(--color-line-strong);
+}
+
+.part-card:active {
+  transform: scale(0.99);
+}
+
+.part-card:focus-within {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.part-card__name a {
+  text-decoration: none;
+  outline: none;
+}
+
+/* Whole card is the link's hit area */
+.part-card__name a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.part-card__spec {
+  margin-top: var(--space-1);
+  color: var(--color-ink-muted);
+}
+
+.part-card__footer {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  gap: var(--space-2) var(--space-3);
+  margin-top: auto;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-line);
+}
+
+.part-card__where {
+  grid-column: 1 / -1;
+  color: var(--color-ink-muted);
+}
+
+/* ---------- Motion: results fade in ------------------------------------ */
+
+@media (prefers-reduced-motion: no-preference) {
+  .fade-in {
+    animation: fade-in var(--duration-slow) var(--ease-out) both;
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ---------- Tag (sample data, LOWEST) ---------------------------------- */
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 6px;
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-sm);
+  color: var(--color-ink-muted);
+  vertical-align: middle;
+}

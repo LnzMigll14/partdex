@@ -1,0 +1,613 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T09:52:20.000Z",
+  "title": "Design System: Partdex",
+  "seededFrom": {
+    "seed": "74a77c615cfe990c",
+    "world": "textiles-weave-drape-fashion-industrial-quote-grammar",
+    "challenger": "Stockroom Quotes",
+    "chosen": "2026-12-04",
+    "replaced": "The earlier dark spec-sheet look (IBM Plex, signal green #3dff8a, design/tokens.css, design/components.css, design/home.html, design/theme.js). It had no catalog world and is retired."
+  },
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cotton Paper",
+        "canonical": "#f3f3ef",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--paper",
+        "theme": "lights-on"
+      },
+      "plate": {
+        "role": "neutral",
+        "displayName": "Plate White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--plate",
+        "theme": "lights-on"
+      },
+      "gray": {
+        "role": "neutral",
+        "displayName": "Bin Gray",
+        "canonical": "#e4e4df",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--gray",
+        "theme": "lights-on"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Nylon Ink",
+        "canonical": "#0a0a0a",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--ink",
+        "theme": "lights-on"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Stencil Gray",
+        "canonical": "#55554f",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--muted",
+        "theme": "lights-on"
+      },
+      "hair": {
+        "role": "neutral",
+        "displayName": "Hair",
+        "canonical": "#b9b9b1",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--hair",
+        "theme": "lights-on"
+      },
+      "nylon": {
+        "role": "neutral",
+        "displayName": "Nylon Band",
+        "canonical": "#141414",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--nylon",
+        "theme": "lights-on"
+      },
+      "on-nylon": {
+        "role": "neutral",
+        "displayName": "On Nylon",
+        "canonical": "#f3f3ef",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--on-nylon",
+        "theme": "lights-on"
+      },
+      "tag": {
+        "role": "primary",
+        "displayName": "Zip-Tie Orange",
+        "canonical": "#ff5a00",
+        "tonalRamp": [
+          "#3a1400",
+          "#6b2400",
+          "#a33600",
+          "#d94800",
+          "#ff5a00",
+          "#ff8a4d",
+          "#ffbb94",
+          "#ffe6d6"
+        ],
+        "cssVar": "--tag",
+        "theme": "lights-on"
+      },
+      "on-tag": {
+        "role": "neutral",
+        "displayName": "Tag Black",
+        "canonical": "#0a0a0a",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--on-tag",
+        "theme": "lights-on"
+      },
+      "paper-off": {
+        "role": "neutral",
+        "displayName": "Cotton Paper (Lights Off)",
+        "canonical": "#121212",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--paper",
+        "theme": "lights-off"
+      },
+      "plate-off": {
+        "role": "neutral",
+        "displayName": "Plate White (Lights Off)",
+        "canonical": "#1b1b1b",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--plate",
+        "theme": "lights-off"
+      },
+      "gray-off": {
+        "role": "neutral",
+        "displayName": "Bin Gray (Lights Off)",
+        "canonical": "#2a2a28",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--gray",
+        "theme": "lights-off"
+      },
+      "ink-off": {
+        "role": "neutral",
+        "displayName": "Nylon Ink (Lights Off)",
+        "canonical": "#efefea",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--ink",
+        "theme": "lights-off"
+      },
+      "muted-off": {
+        "role": "neutral",
+        "displayName": "Stencil Gray (Lights Off)",
+        "canonical": "#a6a69e",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--muted",
+        "theme": "lights-off"
+      },
+      "hair-off": {
+        "role": "neutral",
+        "displayName": "Hair (Lights Off)",
+        "canonical": "#4a4a45",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--hair",
+        "theme": "lights-off"
+      },
+      "nylon-off": {
+        "role": "neutral",
+        "displayName": "Nylon Band (Lights Off)",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--nylon",
+        "theme": "lights-off"
+      },
+      "on-nylon-off": {
+        "role": "neutral",
+        "displayName": "On Nylon (Lights Off)",
+        "canonical": "#efefea",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1f1f1d",
+          "#363633",
+          "#55554f",
+          "#7f7f78",
+          "#b9b9b1",
+          "#e4e4df",
+          "#f3f3ef"
+        ],
+        "cssVar": "--on-nylon",
+        "theme": "lights-off"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "One quoted page headline per page. Archivo width 62%, uppercase."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Quoted section names (60px). Deal-card names 52px, shop names 56px."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Quoted sub-zone names (30-32px)."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Buttons (18px) and main nav (17px). Archivo width 75%, uppercase."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default reading text."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero and page intro paragraphs, 54-62ch."
+      },
+      "part-name": {
+        "displayName": "Part Name",
+        "purpose": "Linked part names; 19px in search results. Underline on hover."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Table headers, form labels, status strip, stock states. Uppercase."
+      },
+      "price": {
+        "displayName": "Price",
+        "purpose": "Plain prices, tabular, right-aligned in columns."
+      },
+      "price-tag": {
+        "displayName": "Price Tag",
+        "purpose": "Price inside the 30px zip-tie tag (22px in the 42px tag)."
+      },
+      "price-tag-xl": {
+        "displayName": "Price Tag Xl",
+        "purpose": "Lowest price on the Product page, in the 64px tag."
+      },
+      "model": {
+        "displayName": "Model",
+        "purpose": "Model numbers, specs and check times, in muted."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out-stockroom",
+        "value": "cubic-bezier(.22,1,.36,1)",
+        "purpose": "The only easing in the build: every transition and the tag swing."
+      },
+      {
+        "name": "tag-swing",
+        "value": "600ms cubic-bezier(.22,1,.36,1); keyframes rotate(-12deg) 0%, rotate(4deg) 45%, rotate(-1.5deg) 75%, rotate(0) 100%; transform-origin at the tag hole",
+        "purpose": "Signature motion. The lowest-price tag swings once on appear and again on row hover. Only under prefers-reduced-motion: no-preference."
+      },
+      {
+        "name": "tag-swing-stagger",
+        "value": "300ms + 70ms per row",
+        "purpose": "Appear delay down a comparison board."
+      },
+      {
+        "name": "row-hover",
+        "value": "background-color 160ms cubic-bezier(.22,1,.36,1)",
+        "purpose": "Rows and list items fill gray on hover."
+      },
+      {
+        "name": "button-hazard-slide",
+        "value": "width 0 to 26px, 180ms cubic-bezier(.22,1,.36,1)",
+        "purpose": "Hazard stripe slides into the right edge of a button on hover."
+      },
+      {
+        "name": "button-press",
+        "value": "translateY(1px), 160ms cubic-bezier(.22,1,.36,1)",
+        "purpose": "Button active state."
+      },
+      {
+        "name": "bar-grow",
+        "value": "width 260ms cubic-bezier(.22,1,.36,1)",
+        "purpose": "Deals change bars. Only under prefers-reduced-motion: no-preference."
+      },
+      {
+        "name": "disclosure-chevron",
+        "value": "transform 160ms cubic-bezier(.22,1,.36,1)",
+        "purpose": "Chevron on the price-change table disclosure."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "720px",
+        "purpose": "max-width: sticky 176px part column on boards, stacked shop lists, single-column offer grids."
+      },
+      {
+        "name": "container",
+        "value": "1280px",
+        "purpose": "Max content width; gutters clamp(16px, 4vw, 48px)."
+      }
+    ],
+    "themes": {
+      "default": "lights-on",
+      "toggle": "data-lights=\"off\" on the .px root swaps only neutral tokens; tag and on-tag are constant."
+    },
+    "textures": [
+      {
+        "name": "hazard-heavy",
+        "value": "repeating-linear-gradient(135deg, ink 0 11px, paper 11px 22px)",
+        "purpose": "22px zone-divider band between 2px ink rules; 88px featured-deal flank; inverted on nylon bands."
+      },
+      {
+        "name": "hazard-button",
+        "value": "repeating-linear-gradient(135deg, currentColor 0 4px, transparent 4px 10px)",
+        "purpose": "26px stripe that slides into buttons on hover."
+      },
+      {
+        "name": "hair-stripe",
+        "value": "repeating-linear-gradient(135deg, hair 0 2px, transparent 2px 9px)",
+        "purpose": "Out-of-stock cells and not-tracked rows; text on it gets a plate backing."
+      },
+      {
+        "name": "screw-dots",
+        "value": "four radial-gradient(circle, ink 1.6px, transparent 2.2px) at 6px, inset 5px from each corner",
+        "purpose": "Label plates (ink dots) and ink buttons (paper dots)."
+      }
+    ],
+    "chart": {
+      "lines": "All ink. Solid 3px, dashed (9 6) 2px, dotted (1 6) 2px, round caps.",
+      "grid": "1px dashed hair; 2px ink baseline.",
+      "hover": "2px ink crosshair, 10px ink markers with plate ring, plate tooltip.",
+      "fallback": "Disclosure with a real table of price changes."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ink label plate with paper screw dots; a hazard stripe slides in on hover.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Go to Villman<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"square\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-7 7 7-7 7\"/></svg></a>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap');.ds-btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 40px 0 22px;box-sizing:border-box;border:2px solid #0a0a0a;border-radius:4px;font-family:'Archivo',sans-serif;font-stretch:75%;font-weight:800;font-size:18px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform 160ms cubic-bezier(.22,1,.36,1);background-color:#0a0a0a;color:#f3f3ef;background-image:radial-gradient(circle,#f3f3ef 1.6px,#0000 2.2px),radial-gradient(circle,#f3f3ef 1.6px,#0000 2.2px),radial-gradient(circle,#f3f3ef 1.6px,#0000 2.2px),radial-gradient(circle,#f3f3ef 1.6px,#0000 2.2px);background-size:6px 6px;background-repeat:no-repeat;background-position:5px 5px,calc(100% - 5px) 5px,5px calc(100% - 5px),calc(100% - 5px) calc(100% - 5px);}.ds-btn::after{content:'';position:absolute;top:0;right:0;bottom:0;width:0;background:repeating-linear-gradient(135deg,currentColor 0 4px,#0000 4px 10px);transition:width 180ms cubic-bezier(.22,1,.36,1);}.ds-btn:hover::after{width:26px}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:3px solid #0a0a0a;outline-offset:3px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Plate-filled button with ink screw dots, for section links.",
+      "html": "<a class=\"ds-btn2\" href=\"#\">All 11 SSDs<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"square\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-7 7 7-7 7\"/></svg></a>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap');.ds-btn2{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 40px 0 22px;box-sizing:border-box;border:2px solid #0a0a0a;border-radius:4px;font-family:'Archivo',sans-serif;font-stretch:75%;font-weight:800;font-size:18px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform 160ms cubic-bezier(.22,1,.36,1);background-color:#ffffff;color:#0a0a0a;background-image:radial-gradient(circle,#0a0a0a 1.6px,#0000 2.2px),radial-gradient(circle,#0a0a0a 1.6px,#0000 2.2px),radial-gradient(circle,#0a0a0a 1.6px,#0000 2.2px),radial-gradient(circle,#0a0a0a 1.6px,#0000 2.2px);background-size:6px 6px;background-repeat:no-repeat;background-position:5px 5px,calc(100% - 5px) 5px,5px calc(100% - 5px),calc(100% - 5px) calc(100% - 5px);}.ds-btn2::after{content:'';position:absolute;top:0;right:0;bottom:0;width:0;background:repeating-linear-gradient(135deg,currentColor 0 4px,#0000 4px 10px);transition:width 180ms cubic-bezier(.22,1,.36,1);}.ds-btn2:hover::after{width:26px}.ds-btn2:active{transform:translateY(1px)}.ds-btn2:focus-visible{outline:3px solid #0a0a0a;outline-offset:3px}"
+    },
+    {
+      "name": "Zip-Tie Price Tag",
+      "kind": "custom",
+      "refersTo": "tag-lowest",
+      "description": "The only orange in the system: the lowest in-stock price. Swings once on appear and on hover.",
+      "html": "<span class=\"ds-tag\">₱35,750<span class=\"ds-sr\">, lowest in-stock price</span></span>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap');.ds-tag{display:inline-flex;align-items:center;height:30px;padding:0 10px 0 22px;box-sizing:border-box;background:#ff5a00;color:#0a0a0a;font-family:'Martian Mono',ui-monospace,monospace;font-stretch:87.5%;font-size:15px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;clip-path:polygon(9px 0,100% 0,100% 100%,9px 100%,0 50%);-webkit-mask:radial-gradient(circle 3px at 13px 50%,#0000 96%,#000);mask:radial-gradient(circle 3px at 13px 50%,#0000 96%,#000);transform-origin:13px 50%;}.ds-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}@keyframes ds-swing{0%{transform:rotate(-12deg)}45%{transform:rotate(4deg)}75%{transform:rotate(-1.5deg)}100%{transform:rotate(0)}}@media (prefers-reduced-motion:no-preference){.ds-tag{animation:ds-swing 600ms cubic-bezier(.22,1,.36,1) both}.ds-tag:hover{animation:ds-swing 600ms cubic-bezier(.22,1,.36,1)}}"
+    },
+    {
+      "name": "Manifest Plate",
+      "kind": "card",
+      "refersTo": "label-plate",
+      "description": "Label plate with four screw dots holding an uppercase mono manifest.",
+      "html": "<dl class=\"ds-plate\"><dt>Object:</dt><dd>SSD</dd><dt>Shops:</dt><dd>Datablitz, Villman, Game Xtreme</dd><dt>Checked:</dt><dd>Dec 4, 6:00 AM</dd></dl>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap');.ds-plate{margin:0;max-width:340px;padding:26px 28px;background-color:#ffffff;color:#0a0a0a;border:2px solid #0a0a0a;border-radius:4px;background-image:radial-gradient(circle,#0a0a0a 1.6px,#0000 2.2px),radial-gradient(circle,#0a0a0a 1.6px,#0000 2.2px),radial-gradient(circle,#0a0a0a 1.6px,#0000 2.2px),radial-gradient(circle,#0a0a0a 1.6px,#0000 2.2px);background-size:6px 6px;background-repeat:no-repeat;background-position:5px 5px,calc(100% - 5px) 5px,5px calc(100% - 5px),calc(100% - 5px) calc(100% - 5px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;font-family:'Martian Mono',ui-monospace,monospace;font-stretch:87.5%;font-size:13px;line-height:20px;text-transform:uppercase}.ds-plate dt{color:#55554f}.ds-plate dd{margin:0;font-weight:600}"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "A 70px label plate with mono input; the whole plate takes the focus outline.",
+      "html": "<label class=\"ds-lbl\" for=\"ds-q\">Search by part name or model number</label><div class=\"ds-field\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"square\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m21 21-5-5\"/></svg><input id=\"ds-q\" type=\"search\" placeholder=\"990 PRO, SN7100, SNV3S/1000G\"></div>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap');.ds-lbl{display:block;margin-bottom:8px;color:#55554f;font-family:'Martian Mono',ui-monospace,monospace;font-stretch:87.5%;font-size:11px;line-height:16px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}.ds-field{display:flex;align-items:center;gap:14px;height:70px;padding:0 24px;box-sizing:border-box;max-width:620px;background-color:#ffffff;color:#0a0a0a;border:2px solid #0a0a0a;border-radius:4px;background-image:radial-gradient(circle,#0a0a0a 1.6px,#0000 2.2px),radial-gradient(circle,#0a0a0a 1.6px,#0000 2.2px),radial-gradient(circle,#0a0a0a 1.6px,#0000 2.2px),radial-gradient(circle,#0a0a0a 1.6px,#0000 2.2px);background-size:6px 6px;background-repeat:no-repeat;background-position:5px 5px,calc(100% - 5px) 5px,5px calc(100% - 5px),calc(100% - 5px) calc(100% - 5px);}.ds-field:focus-within{outline:3px solid #0a0a0a;outline-offset:3px}.ds-field input{flex:1;min-width:0;padding:0;border:0;outline:none;background:transparent;color:#0a0a0a;font-family:'Martian Mono',ui-monospace,monospace;font-stretch:87.5%;font-size:17px}.ds-field input::placeholder{color:#55554f;opacity:1}"
+    },
+    {
+      "name": "Main Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Quoted condensed caps links; hover gray, current page ink.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main\"><a href=\"#\" aria-current=\"page\">Search</a><a href=\"#\">Deals</a><a href=\"#\">Shops</a></nav>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap');.ds-nav{display:flex;gap:4px;background:#f3f3ef;padding:8px}.ds-nav a{display:inline-flex;align-items:center;height:44px;padding:0 12px;border-radius:3px;color:#0a0a0a;font-family:'Archivo',sans-serif;font-stretch:75%;font-weight:800;font-size:17px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none}.ds-nav a::before,.ds-nav a::after{content:'\"'}.ds-nav a:hover{background:#e4e4df}.ds-nav a[aria-current]{background:#0a0a0a;color:#f3f3ef}.ds-nav a:focus-visible{outline:3px solid #0a0a0a;outline-offset:3px}"
+    },
+    {
+      "name": "Lights Toggle",
+      "kind": "custom",
+      "refersTo": "segment",
+      "description": "Segmented ON/OFF control; quoted states, pressed state in ink.",
+      "html": "<div class=\"ds-lights\" role=\"group\" aria-label=\"Lights\"><span class=\"ds-q\">Lights</span><span class=\"ds-segs\"><button type=\"button\" aria-pressed=\"true\">ON</button><button type=\"button\" aria-pressed=\"false\">OFF</button></span></div>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap');.ds-lights{display:flex;align-items:center;gap:10px;color:#0a0a0a}.ds-q{font-family:'Martian Mono',ui-monospace,monospace;font-stretch:87.5%;font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}.ds-q::before,.ds-q::after,.ds-segs button::before,.ds-segs button::after{content:'\"'}.ds-segs{display:inline-flex;border:2px solid #0a0a0a;border-radius:4px;overflow:hidden;background:#ffffff}.ds-segs button{height:44px;min-width:60px;padding:0 12px;border:0;background:transparent;color:#0a0a0a;font-family:'Martian Mono',ui-monospace,monospace;font-stretch:87.5%;font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}.ds-segs button+button{border-left:2px solid #0a0a0a}.ds-segs button:hover{background:#e4e4df}.ds-segs button[aria-pressed=\"true\"]{background:#0a0a0a;color:#f3f3ef}.ds-segs button:focus-visible{outline:3px solid #0a0a0a;outline-offset:-5px}"
+    },
+    {
+      "name": "Example Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Bordered mono chip for example searches.",
+      "html": "<a class=\"ds-chip\" href=\"#\">990 PRO</a> <a class=\"ds-chip\" href=\"#\">SNV3S/1000G</a>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap');.ds-chip{display:inline-flex;align-items:center;height:32px;padding:0 10px;border:2px solid #0a0a0a;border-radius:3px;background:#ffffff;color:#0a0a0a;font-family:'Martian Mono',ui-monospace,monospace;font-stretch:87.5%;font-size:12px;font-weight:600;text-decoration:none}.ds-chip:hover{background:#e4e4df}.ds-chip:focus-visible{outline:3px solid #0a0a0a;outline-offset:3px}"
+    },
+    {
+      "name": "Comparison Board",
+      "kind": "custom",
+      "refersTo": "board-header",
+      "description": "Bordered plate table: lowest in-stock price tagged, out of stock on hair stripes, drawn-triangle price change.",
+      "html": "<table class=\"ds-board\"><thead><tr><th scope=\"col\">Part</th><th scope=\"col\" class=\"r\">Datablitz</th><th scope=\"col\" class=\"r\">Villman</th><th scope=\"col\" class=\"r\">Lowest, 7 days</th></tr></thead><tbody><tr><th scope=\"row\"><a href=\"#\">WD Black SN7100 1TB</a><span>WDS100T4X0E · M.2 NVMe</span></th><td class=\"r oos\"><span class=\"oosl\"><s>₱11,450</s><b>Out of stock</b></span></td><td class=\"r\"><span class=\"ds-tag\">₱11,990</span></td><td class=\"r\"><span class=\"dlt\" aria-label=\"Price up 330 pesos, 2.9 percent\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 18h18L12 5z\" fill=\"currentColor\"/></svg>₱330 (+2.9%)</span></td></tr></tbody></table>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap');.ds-board{width:100%;border-collapse:collapse;border:2px solid #0a0a0a;background:#ffffff;color:#0a0a0a;font-family:'Archivo',sans-serif;font-size:16px}.ds-board thead tr{background:#e4e4df}.ds-board thead th{padding:12px 20px;text-align:left;border-bottom:2px solid #0a0a0a;font-family:'Martian Mono',ui-monospace,monospace;font-stretch:87.5%;font-size:11px;line-height:16px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}.ds-board tbody tr{transition:background-color 160ms cubic-bezier(.22,1,.36,1)}.ds-board tbody tr:hover{background:#e4e4df}.ds-board tbody>tr>*{border-top:1px solid #0a0a0a}.ds-board tbody th{height:72px;padding:10px 20px;text-align:left;font-weight:400}.ds-board tbody th a{display:block;color:#0a0a0a;font-weight:650;font-size:17px;line-height:24px;text-decoration:none}.ds-board tbody th a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}.ds-board tbody th span{display:block;margin-top:2px;font-family:'Martian Mono',ui-monospace,monospace;font-stretch:87.5%;font-size:12px;line-height:18px;color:#55554f}.ds-board td{padding:0 20px;white-space:nowrap}.ds-board .r{text-align:right}.ds-board .oos{background:repeating-linear-gradient(135deg,#b9b9b1 0 2px,#0000 2px 9px)}.ds-board .oosl{display:inline-flex;flex-direction:column;align-items:flex-end;gap:2px;padding:4px 8px;background:#ffffff;border-radius:2px}.ds-board .oosl s{color:#55554f;font-family:'Martian Mono',ui-monospace,monospace;font-stretch:87.5%;font-weight:600;font-size:15px}.ds-board .oosl b{font-family:'Martian Mono',ui-monospace,monospace;font-stretch:87.5%;font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}.ds-board .ds-tag{display:inline-flex;align-items:center;height:30px;padding:0 10px 0 22px;box-sizing:border-box;background:#ff5a00;color:#0a0a0a;font-family:'Martian Mono',ui-monospace,monospace;font-stretch:87.5%;font-size:15px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;clip-path:polygon(9px 0,100% 0,100% 100%,9px 100%,0 50%);-webkit-mask:radial-gradient(circle 3px at 13px 50%,#0000 96%,#000);mask:radial-gradient(circle 3px at 13px 50%,#0000 96%,#000);transform-origin:13px 50%;}.ds-board .dlt{display:inline-flex;align-items:center;gap:6px;font-family:'Martian Mono',ui-monospace,monospace;font-stretch:87.5%;font-size:13px;font-weight:600}@keyframes ds-swing{0%{transform:rotate(-12deg)}45%{transform:rotate(4deg)}75%{transform:rotate(-1.5deg)}100%{transform:rotate(0)}}@media (prefers-reduced-motion:no-preference){.ds-board tbody tr:hover .ds-tag{animation:ds-swing 600ms cubic-bezier(.22,1,.36,1)}}"
+    },
+    {
+      "name": "Shop Mark",
+      "kind": "custom",
+      "description": "Partdex-made monochrome crate plates with two-letter stencil codes; never the shops' own logos.",
+      "html": "<span class=\"ds-marks\"><svg width=\"60\" height=\"60\" viewBox=\"0 0 48 48\" role=\"img\" aria-label=\"Datablitz shop mark\"><rect width=\"48\" height=\"48\" rx=\"4\" fill=\"#0a0a0a\"/><text x=\"24\" y=\"30\" text-anchor=\"middle\" fill=\"#f3f3ef\" font-family=\"Archivo, sans-serif\" font-weight=\"900\" font-size=\"24\" style=\"font-stretch:62%\">DB</text><rect x=\"9\" y=\"36\" width=\"30\" height=\"3\" fill=\"#f3f3ef\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 48 48\" role=\"img\" aria-label=\"Villman shop mark\"><rect x=\"1.5\" y=\"1.5\" width=\"45\" height=\"45\" rx=\"3\" stroke-width=\"3\" fill=\"#ffffff\" stroke=\"#0a0a0a\"/><g fill=\"#0a0a0a\"><circle cx=\"7.5\" cy=\"7.5\" r=\"1.8\"/><circle cx=\"40.5\" cy=\"7.5\" r=\"1.8\"/><circle cx=\"7.5\" cy=\"40.5\" r=\"1.8\"/><circle cx=\"40.5\" cy=\"40.5\" r=\"1.8\"/></g><text x=\"24\" y=\"32\" text-anchor=\"middle\" fill=\"#0a0a0a\" font-family=\"Archivo, sans-serif\" font-weight=\"900\" font-size=\"24\" style=\"font-stretch:62%\">VM</text></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 48 48\" role=\"img\" aria-label=\"Game Xtreme shop mark\"><defs><pattern id=\"ds-gx-haz\" width=\"7\" height=\"7\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><rect width=\"3.5\" height=\"7\" fill=\"#f3f3ef\"/></pattern></defs><rect width=\"48\" height=\"48\" rx=\"4\" fill=\"#0a0a0a\"/><path d=\"M48 20v24a4 4 0 0 1-4 4H20z\" fill=\"url(#ds-gx-haz)\"/><text x=\"6\" y=\"27\" fill=\"#f3f3ef\" font-family=\"Archivo, sans-serif\" font-weight=\"900\" font-size=\"24\" style=\"font-stretch:62%\">GX</text></svg></span>",
+      "css": "@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap');.ds-marks{display:inline-flex;gap:16px;padding:16px;background:#f3f3ef}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Stockroom",
+    "overview": "Partdex is a stockroom where every part hangs with its price tag on. The ground is white cotton paper, everything is drawn in black nylon ink, and information sits on label plates: 2px ink borders, small square corners and four screw dots, set square on the page like stenciled crate labels. Zones are named literally, in narrow heavy caps between straight double quotes (\"SSD PRICES\", \"PRICE HISTORY\", \"LIGHTS\"). Diagonal hazard stripes run between zones, and a lighter hair stripe runs across anything you cannot buy.\n\nThere is exactly one color. A safety-orange zip-tie tag hangs on the lowest in-stock price of each part, and the same tag hangs off the logo. Everything else (selection, focus, current page, hover, charts) is done in ink and gray, so the orange always means one thing. The tag swings once from its hole when it appears and again when its row is hovered.\n\nLight (\"LIGHTS ON\") is the default. \"LIGHTS OFF\" is a toggle that swaps the neutrals for a near-black room; the tag keeps its exact color. Density is calm: generous section gaps, large type, tables with 72px rows, and data always printed with its check time.",
+    "keyCharacteristics": [
+      "Paper ground, ink everything, one orange tag per part.",
+      "Label plates with four screw dots instead of cards with shadows.",
+      "Quoted, ultra-condensed uppercase names for pages, sections, nav and toggles.",
+      "Martian Mono for every fact: prices, model numbers, labels, timestamps.",
+      "Heavy 135deg hazard stripes divide zones; hair stripes mark unavailable.",
+      "One signature motion: the tag swings, and only when motion is allowed."
+    ],
+    "rules": [
+      {
+        "name": "The One Zip Tie Rule",
+        "body": "Orange appears only as the tag behind the lowest in-stock price and as the logo's tag. One tag per part. Never on buttons, links, focus rings, chart lines, hover states, icons or decoration, and never as text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Does Everything Rule",
+        "body": "Every interactive state is ink or gray: focus is a 3px ink outline at 3px offset, current nav and pressed segments are ink fills with paper text, hover is a gray fill. No second accent exists.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lights Rule",
+        "body": "\"LIGHTS ON\" is the default; \"LIGHTS OFF\" (data-lights=\"off\") swaps only the neutral tokens. The tag and on-tag never change.",
+        "section": "colors"
+      },
+      {
+        "name": "The Quoted Name Rule",
+        "body": "Names of pages, sections, nav items, the logo and toggle states wear straight double quotes, drawn by the quote class (::before and ::after). Body copy, prices, model numbers and data never do.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mono Is for Facts Rule",
+        "body": "Anything a buyer might copy or compare (price, model number, date, count) is Martian Mono; prices are always tabular and right-aligned in columns. Prose is never mono.",
+        "section": "typography"
+      },
+      {
+        "name": "The Stencil, Not Shadow Rule",
+        "body": "Separation is always a line or a material change (2px ink border, 1px ink row rule, 2px dashed ink divider inside plates, a hazard band). Never a box-shadow, glow, gradient fill or blur.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Two Stripes Rule",
+        "body": "Heavy hazard stripes mark the edge of a zone. Hair stripes mark something you cannot buy. Never swap them.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do put exactly one zip-tie tag on each part: its lowest in-stock price, tag fill with on-tag text.",
+      "Do build containers as label plates: 2px ink border, 4px radius, four screw dots.",
+      "Do quote page names, section names, nav items and toggle states with the quote class, in display Archivo at width 62%, weight 900, uppercase.",
+      "Do set every price, model number, label and timestamp in Martian Mono at width 87.5%, with tabular figures for prices.",
+      "Do show price change as a drawn triangle plus a signed amount and percent, with a spoken aria-label.",
+      "Do separate major zones with the 22px heavy hazard band, and mark out-of-stock or untracked items with the hair stripe plus a text label.",
+      "Do print when each price was checked, near the data.",
+      "Do distinguish chart series by line style (solid 3px, dashed, dotted), all in ink.",
+      "Do draw shop marks as Partdex-made monochrome plates with two-letter codes.",
+      "Do gate the tag swing and bar growth behind prefers-reduced-motion: no-preference."
+    ],
+    "donts": [
+      "Don't use orange for buttons, links, focus, hover, charts, icons, text or decoration.",
+      "Don't change the tag color in \"LIGHTS OFF\".",
+      "Don't use box-shadows, glows, gradient fills or blur for depth.",
+      "Don't use pill-shaped controls or radii above 4px on controls and plates.",
+      "Don't use the shops' official logos or brand colors.",
+      "Don't color-code chart lines or price changes; color alone never carries meaning.",
+      "Don't use red, or the heavy hazard stripe, for out of stock.",
+      "Don't use text glyph arrows or emoji; icons are inline SVG with square caps.",
+      "Don't put quotes around prices, model numbers, body copy or data.",
+      "Don't say \"Best deal\"; the tag means \"Lowest price\"."
+    ]
+  }
+}

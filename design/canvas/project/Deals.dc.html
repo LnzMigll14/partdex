@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Partdex: Price drops</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.px{--paper:#f3f3ef;--plate:#fff;--rack:#e4e4df;--ink:#0a0a0a;--ink-muted:#55554f;--hair:#b9b9b1;--nylon:#141414;--on-nylon:#f3f3ef;--tag:#ff5a00;--on-tag:#0a0a0a;--d:"Archivo",sans-serif;--m:"Martian Mono",ui-monospace,monospace;--dot:radial-gradient(circle,var(--ink) 1.6px,#0000 2.2px);--dotp:radial-gradient(circle,var(--paper) 1.6px,#0000 2.2px);--haz:repeating-linear-gradient(135deg,var(--ink) 0 11px,var(--paper) 11px 22px);background:var(--paper);color:var(--ink);font-family:var(--d);font-size:16px;line-height:24px;-webkit-font-smoothing:antialiased;scrollbar-color:var(--ink) var(--rack)}
+.px[data-lights="off"]{--paper:#121212;--plate:#1b1b1b;--rack:#2a2a28;--ink:#efefea;--ink-muted:#a6a69e;--hair:#4a4a45;--nylon:#000;--on-nylon:#efefea}
+.px a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}.px ::selection{background:var(--ink);color:var(--paper)}.px :focus-visible{outline:3px solid var(--ink);outline-offset:3px}.px .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.px .wrap{max-width:1280px;margin:0 auto;padding-left:clamp(16px,4vw,48px);padding-right:clamp(16px,4vw,48px);box-sizing:content-box}.px .q::before,.px .q::after{content:'"'}
+.px .dsp{font-family:var(--d);font-stretch:62%;font-weight:900;text-transform:uppercase;line-height:.88;letter-spacing:-.005em}.px .lbl{font-family:var(--m);font-stretch:87.5%;font-size:11px;line-height:16px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}.px .num{font-family:var(--m);font-stretch:87.5%;font-weight:600;font-variant-numeric:tabular-nums}
+.px .plate{background-color:var(--plate);border:2px solid var(--ink);border-radius:4px;background-image:var(--dot),var(--dot),var(--dot),var(--dot);background-size:6px 6px;background-repeat:no-repeat;background-position:5px 5px,calc(100% - 5px) 5px,5px calc(100% - 5px),calc(100% - 5px) calc(100% - 5px)}
+.px .tag{display:inline-flex;align-items:center;height:30px;padding:0 10px 0 22px;box-sizing:border-box;background:var(--tag);color:var(--on-tag);font-family:var(--m);font-stretch:87.5%;font-size:15px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;clip-path:polygon(9px 0,100% 0,100% 100%,9px 100%,0 50%);-webkit-mask:radial-gradient(circle 3px at 13px 50%,#0000 96%,#000);mask:radial-gradient(circle 3px at 13px 50%,#0000 96%,#000);transform-origin:13px 50%}
+@media (prefers-reduced-motion:no-preference){.px .swing{animation:swing 600ms cubic-bezier(.22,1,.36,1) both}.px .row:hover .tag{animation:swing2 600ms cubic-bezier(.22,1,.36,1)}.px .bar{transition:width 260ms cubic-bezier(.22,1,.36,1)}}@keyframes swing{0%{transform:rotate(-12deg)}45%{transform:rotate(4deg)}75%{transform:rotate(-1.5deg)}100%{transform:rotate(0)}}@keyframes swing2{0%{transform:rotate(-12deg)}45%{transform:rotate(4deg)}75%{transform:rotate(-1.5deg)}100%{transform:rotate(0)}}
+.px .pn{display:block;font-weight:650;font-size:17px;line-height:24px;text-decoration:none}.px a.pn:hover,.px .row:hover .pn{text-decoration:underline}.px .mdl{display:block;margin-top:2px;font-family:var(--m);font-stretch:87.5%;font-size:12px;line-height:18px;color:var(--ink-muted)}.px .dlt{display:inline-flex;align-items:center;gap:6px;font-family:var(--m);font-stretch:87.5%;font-size:13px;font-weight:600;white-space:nowrap}
+.px .nav a{display:inline-flex;align-items:center;height:44px;padding:0 12px;border-radius:3px;font-stretch:75%;font-weight:800;font-size:17px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none}.px .nav a:hover{background:var(--rack)}.px .nav a[aria-current]{background:var(--ink);color:var(--paper)}
+.px .seg{height:44px;min-width:60px;padding:0 14px;border:0;background:transparent;color:var(--ink);font-family:var(--m);font-stretch:87.5%;font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}.px .seg[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.px .seg:hover{background:var(--rack)}.px .seg[aria-pressed="true"]:hover{background:var(--ink)}.px .segs .seg+.seg{border-left:2px solid var(--ink)}
+.px .row{transition:background-color 160ms cubic-bezier(.22,1,.36,1)}.px .row:hover{background-color:var(--rack)}.px .board tbody tr>*{border-top:1px solid var(--ink)}.px .fnav a{text-decoration:none}.px .fnav a:hover{text-decoration:underline}
+@media (max-width:720px){.px .part{position:sticky;left:0;z-index:1;background:var(--plate);min-width:176px;max-width:176px}.px thead .part{background:var(--rack)}}
+</style>
+</helmet>
+<div class="px" data-lights="{{lights}}" style="min-height: 100vh">
+
+<header style="background: var(--plate); border-bottom: 2px solid var(--ink)">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; padding-top: 14px; padding-bottom: 14px">
+<a href="Main.dc.html" aria-label="Partdex home" style="display: inline-flex; align-items: center; text-decoration: none">
+<span class="plate dsp q" style="display: inline-flex; align-items: center; height: 46px; padding: 0 18px; font-size: 30px; line-height: 1">PARTDEX</span>
+<svg width="26" height="38" viewBox="0 0 26 38" aria-hidden="true" style="flex: none; margin: -16px 0 0 -6px"><path d="M1 4c6-2 10 0 13 5" fill="none" stroke-width="1.5" style="stroke: var(--ink)"></path><path transform="rotate(-14 14 6)" fill-rule="evenodd" d="M8 11 14 6l6 5v23H8zM14 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6z" style="fill: var(--tag)"></path></svg>
+</a>
+<nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px">
+<a class="q" href="Search.dc.html">Search</a>
+<a class="q" href="Deals.dc.html" aria-current="page">Deals</a>
+<a class="q" href="Shops.dc.html">Shops</a>
+</nav>
+<div role="group" aria-label="Lights" style="margin-left: auto; display: flex; align-items: center; gap: 10px">
+<span class="lbl q" aria-hidden="true">Lights</span>
+<span class="segs" style="display: inline-flex; border: 2px solid var(--ink); border-radius: 4px; overflow: hidden">
+<button class="seg q" type="button" aria-pressed="{{onPressed}}" onClick="{{lightsOn}}">ON</button>
+<button class="seg q" type="button" aria-pressed="{{offPressed}}" onClick="{{lightsOff}}">OFF</button>
+</span>
+</div>
+</div>
+</header>
+<div style="border-bottom: 1px solid var(--ink)">
+<div class="wrap lbl" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding-top: 10px; padding-bottom: 10px; color: var(--ink-muted)"><span>Sample data · Checked Dec 4, 2026, 6:00 AM Manila</span><span>Next check Dec 5, 6:00 AM · 3 shops · 11 SSDs</span></div>
+</div>
+
+<main>
+<section class="wrap" aria-labelledby="drops-t" style="padding-top: 56px; padding-bottom: 48px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 48px">
+<div style="flex: 999 1 560px; min-width: 0">
+<h1 id="drops-t" class="dsp" style="margin: 0; font-size: clamp(64px, 8vw, 96px)"><span class="q">Price drops</span></h1>
+<p style="margin: 20px 0 0; max-width: 58ch; font-size: 19px; line-height: 29px">Bumaba ang presyo. Each part's lowest in-stock price today, compared with {{sinceText}}. Price rises are listed too, below.</p>
+</div>
+<div role="group" aria-label="Compare with" style="display: flex; align-items: center; gap: 10px">
+<span class="lbl" aria-hidden="true">Compare with</span>
+<span class="segs" style="display: inline-flex; border: 2px solid var(--ink); border-radius: 4px; overflow: hidden; background: var(--plate)">
+<sc-for list="{{ranges}}" as="r" hint-placeholder-count="2"><button class="seg q" type="button" aria-pressed="{{r.on}}" onClick="{{r.pick}}">{{r.label}}</button></sc-for>
+</span>
+</div>
+</section>
+
+<div aria-hidden="true" style="height: 22px; background: var(--haz); border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink)"></div>
+
+<section class="wrap" aria-labelledby="down-t" style="padding-top: 56px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 24px">
+<h2 id="down-t" class="dsp q" style="margin: 0; font-size: 60px">Went down</h2>
+<p class="lbl" style="margin: 0; color: var(--ink-muted)">{{downCount}} · biggest drop first</p>
+</div>
+<div class="board" role="region" aria-labelledby="down-t" tabindex="0" style="border: 2px solid var(--ink); border-radius: 4px; background: var(--plate); overflow-x: auto">
+<table style="width: 100%; min-width: 900px; border-collapse: collapse">
+<thead>
+<tr style="background: var(--rack)">
+<th scope="col" class="lbl part" style="width: 30%; padding: 12px 20px; text-align: left; border-bottom: 2px solid var(--ink)">Part</th>
+<th scope="col" class="lbl" style="padding: 12px 20px; text-align: left; border-bottom: 2px solid var(--ink)">Drop</th>
+<th scope="col" class="lbl" style="padding: 12px 20px; text-align: right; border-bottom: 2px solid var(--ink)">Was</th>
+<th scope="col" class="lbl" style="padding: 12px 20px; text-align: right; border-bottom: 2px solid var(--ink)">Now</th>
+<th scope="col" class="lbl" style="padding: 12px 20px; text-align: left; border-bottom: 2px solid var(--ink)">Lowest at</th>
+</tr>
+</thead>
+<tbody>
+<sc-for list="{{down}}" as="d" hint-placeholder-count="5">
+<tr class="row">
+<th scope="row" class="part" style="height: 76px; padding: 10px 20px; text-align: left; font-weight: 400"><a class="pn" href="Product.dc.html">{{d.name}}</a><span class="mdl">{{d.model}}</span></th>
+<td style="padding: 0 20px; min-width: 220px">
+<span class="dlt" aria-label="{{d.aria}}"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18l-9 13z" style="fill: currentColor"></path></svg>{{d.delta}}</span>
+<span aria-hidden="true" style="display: block; height: 8px; margin-top: 8px; background: var(--rack)"><span class="bar" style="display: block; height: 100%; width: {{d.bar}}; background: var(--ink)"></span></span>
+</td>
+<td style="padding: 0 20px; text-align: right"><s class="num" style="font-size: 15px; color: var(--ink-muted)">{{d.was}}</s></td>
+<td style="padding: 0 20px; text-align: right"><span class="tag swing" style="animation-delay: {{d.delay}}">{{d.now}}<span class="sr">, lowest in-stock price</span></span></td>
+<td style="padding: 0 20px"><span style="display: inline-flex; align-items: center; gap: 10px; white-space: nowrap"><dc-import name="ShopMark" shop="{{d.id}}" size="28" hint-size="28px,28px"></dc-import>{{d.shop}}</span></td>
+</tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="wrap" aria-labelledby="up-t" style="padding-top: 88px; padding-bottom: 96px; display: flex; flex-wrap: wrap; gap: 32px 56px">
+<div style="flex: 1 1 300px">
+<h2 id="up-t" class="dsp q" style="margin: 0; font-size: 60px">Went up</h2>
+<p style="margin: 16px 0 0; max-width: 40ch; color: var(--ink-muted)">Same check, other direction. A part can go up when its cheapest shop sells out and the next shop's price becomes the lowest.</p>
+<p class="lbl" style="margin: 16px 0 0">{{flatText}}</p>
+</div>
+<div style="flex: 2 1 560px; min-width: 0; border-top: 2px solid var(--ink)">
+<sc-for list="{{up}}" as="u" hint-placeholder-count="3">
+<a class="row" href="Product.dc.html" style="display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 8px 24px; padding: 18px 8px; border-bottom: 1px solid var(--ink); text-decoration: none">
+<span style="min-width: 0"><span class="pn">{{u.name}}</span><span class="mdl">{{u.model}} · {{u.note}}</span></span>
+<span class="dlt" aria-label="{{u.aria}}"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18L12 5z" style="fill: currentColor"></path></svg>{{u.delta}}</span>
+<span class="tag">{{u.now}}<span class="sr">, lowest in-stock price</span></span>
+</a>
+</sc-for>
+</div>
+</section>
+</main>
+
+<footer style="background: var(--nylon); color: var(--on-nylon)">
+<div aria-hidden="true" style="height: 22px; background: repeating-linear-gradient(135deg, var(--on-nylon) 0 11px, var(--nylon) 11px 22px)"></div>
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; padding-top: 28px; padding-bottom: 44px">
+<p style="margin: 0; max-width: 64ch; font-size: 14px; line-height: 21px">Partdex doesn't sell anything. Prices are checked once a day, so confirm the price at the shop before you buy. Shop marks are drawn by Partdex, not the shops' own logos.</p>
+<nav class="fnav lbl" aria-label="Footer" style="display: flex; gap: 24px"><a class="q" href="Search.dc.html">Search</a><a class="q" href="Deals.dc.html">Deals</a><a class="q" href="Shops.dc.html">Shops</a></nav>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"lights":{"editor":"enum","options":["on","off"],"default":"on"},"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { lights: null, range: '7' };
+  }
+  renderVals() {
+    const lights = this.state.lights ?? this.props.lights ?? 'on';
+    const range = this.state.range;
+    const peso = (n) => '₱' + n.toLocaleString('en-US');
+    const SHOP = { db: 'Datablitz', vm: 'Villman', gx: 'Game Xtreme' };
+    // [name, model, lowest then, lowest now, shop now, note]
+    const data = {
+      '7': [
+        ['ADATA SU650 512GB', 'ASU650SS-512GT-R', 4450, 4295, 'gx'],
+        ['Samsung 990 EVO Plus 1TB', 'MZ-V9S1T0BW', 15495, 14995, 'db'],
+        ['Crucial P310 1TB', 'CT1000P310SSD8', 10750, 10450, 'db'],
+        ['Samsung 990 PRO 2TB', 'MZ-V9P2T0BW', 36590, 35750, 'vm'],
+        ['Samsung 990 EVO Plus 2TB', 'MZ-V9S2T0BW', 25250, 24780, 'gx'],
+        ['WD Black SN7100 1TB', 'WDS100T4X0E', 11450, 11780, 'gx', 'Datablitz sold out'],
+        ['Samsung 990 PRO 4TB', 'MZ-V9P4T0BW', 63000, 63900, 'vm', 'Villman raised its price'],
+        ['ADATA Legend 860 1TB', 'SLEG-860-1000GCS', 12560, 12680, 'vm', 'Villman raised its price']
+      ],
+      '30': [
+        ['Samsung 990 EVO Plus 1TB', 'MZ-V9S1T0BW', 15995, 14995, 'db'],
+        ['Crucial P310 1TB', 'CT1000P310SSD8', 10990, 10450, 'db'],
+        ['ADATA SU650 512GB', 'ASU650SS-512GT-R', 4495, 4295, 'gx'],
+        ['Kingston NV3 1TB', 'SNV3S/1000G', 11250, 10850, 'vm'],
+        ['Samsung 990 PRO 2TB', 'MZ-V9P2T0BW', 36990, 35750, 'vm'],
+        ['Samsung 870 EVO 1TB', 'MZ-77E1T0BW', 9990, 9650, 'vm'],
+        ['WD Black SN7100 1TB', 'WDS100T4X0E', 11450, 11780, 'gx', 'Datablitz sold out'],
+        ['Samsung 990 PRO 4TB', 'MZ-V9P4T0BW', 63000, 63900, 'vm', 'Villman raised its price']
+      ]
+    };
+    const rows = data[range].map(([name, model, was, now, id, note]) => {
+      const diff = Math.abs(was - now);
+      const pct = (diff / was) * 100;
+      const dir = now < was ? 'down' : 'up';
+      return {
+        name, model, id, shop: SHOP[id], note, pct, was: peso(was), now: peso(now),
+        delta: peso(diff) + ' (' + (dir === 'down' ? '−' : '+') + pct.toFixed(1) + '%)',
+        aria: 'Price ' + dir + ' ' + diff + ' pesos, ' + pct.toFixed(1) + ' percent', dir
+      };
+    });
+    const downRows = rows.filter((r) => r.dir === 'down').sort((a, b) => b.pct - a.pct);
+    const maxPct = Math.max(...downRows.map((r) => r.pct));
+    const down = downRows.map((r, i) => ({ ...r, bar: (r.pct / maxPct * 100).toFixed(1) + '%', delay: (200 + i * 70) + 'ms' }));
+    const up = rows.filter((r) => r.dir === 'up').sort((a, b) => b.pct - a.pct);
+    const flat = 11 - down.length - up.length;
+    return {
+      lights,
+      onPressed: lights === 'on',
+      offPressed: lights === 'off',
+      lightsOn: () => this.setState({ lights: 'on' }),
+      lightsOff: () => this.setState({ lights: 'off' }),
+      ranges: [['7', '7 days ago'], ['30', 'First check']].map(([id, label]) => ({ label, on: range === id, pick: () => this.setState({ range: id }) })),
+      sinceText: range === '7' ? '7 days ago (Nov 27)' : 'the first check on Nov 5',
+      downCount: down.length + ' SSDs',
+      down,
+      up,
+      flatText: flat + ' of 11 SSDs didn’t change.'
+    };
+  }
+}
+</script>
+</body>
+</html>

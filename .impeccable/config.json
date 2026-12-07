@@ -1,0 +1,53 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "design/home.html"
+        ],
+        "createdAt": "2026-12-04T09:20:08.854Z",
+        "reason": "Claude, Dec 4 2026: the search input fills the 48px bar by design (text vertically centred), and the 'How the prices work' columns are a ruled layout with 16px top and 24px divider padding; finish reviewer found the craft floor clean"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "design/canvas/project/*.dc.html"
+        ],
+        "createdAt": "2026-12-04T09:48:03.072Z",
+        "reason": "Claude, Dec 4 2026: flagged wrappers are the segmented control (44px buttons fill it by design), table wrappers (cells carry 20px padding), the 30px zip-tie price tag (text centred), and the chart's axis baseline; none put text against an edge"
+      },
+      {
+        "rule": "repeated-container-text",
+        "value": "*",
+        "files": [
+          "design/canvas/project/Search.dc.html"
+        ],
+        "createdAt": "2026-12-04T09:48:03.245Z",
+        "reason": "Claude, Dec 4 2026: {{c.price}} sits in mutually exclusive sc-if branches (lowest / plain / out of stock), so it renders once per shop cell"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "ibm plex sans",
+        "files": [
+          "design/home.html"
+        ],
+        "createdAt": "2026-12-04T09:55:30.641Z",
+        "reason": "Retired spec-sheet look kept as evidence; Stockroom replaced it (Dec 4, 2026)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "ibm plex mono",
+        "files": [
+          "design/home.html"
+        ],
+        "createdAt": "2026-12-04T09:55:30.792Z",
+        "reason": "Retired spec-sheet look kept as evidence; Stockroom replaced it (Dec 4, 2026)"
+      }
+    ]
+  }
+}

@@ -38,3 +38,6 @@ Thumbs.db
 
 # Scraper scratch output (committed data lives in data/)
 scraper/.tmp/
+
+# Web: copy of data/latest.json made by web/scripts/copy-data.js
+web/public/data/

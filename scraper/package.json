@@ -1,0 +1,15 @@
+{
+  "name": "partdex-scraper",
+  "private": true,
+  "description": "Collects PC part prices from Philippine shops and writes data/latest.json",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "scrape": "node run.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0"
+  }
+}

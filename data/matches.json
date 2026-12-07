@@ -1,0 +1,10 @@
+{
+  "_help": "Manual matching fixes. 'listings' is keyed by listing URL and can set modelNumber and/or capacity. 'ignore' lists listing URLs to leave out. 'products' is keyed by product id and can set a cleaner name or brand. See scraper/match.js.",
+  "listings": {
+    "https://villman.com/Product-Detail/samsung_250gb-870-evomz-77e250bw-25in-solid-state-drive-": {
+      "modelNumber": "MZ-77E250BW"
+    }
+  },
+  "ignore": [],
+  "products": {}
+}

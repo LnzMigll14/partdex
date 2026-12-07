@@ -1,0 +1,83 @@
+/* ==========================================================================
+   Partdex design tokens
+   --------------------------------------------------------------------------
+   Variable names match the Tailwind v4 @theme block in CLAUDE.md, so these
+   port 1:1 to web/src/styles/index.css in Phase 3.
+   Dark is the default. [data-theme="light"] on <html> switches themes.
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* Color: dark (default) */
+  --color-bg: #0b0d0c;
+  --color-surface: #121513;
+  --color-surface-raised: #1a1e1b;
+  --color-line: #252a26;         /* decorative hairlines */
+  --color-line-strong: #5f6861;  /* control borders, 3:1 */
+  --color-ink: #e8ece9;
+  --color-ink-muted: #8a938c;
+  --color-signal: #3dff8a;       /* ONLY the lowest price fill + logo */
+  --color-on-signal: #06110a;
+  --color-drop: #3dff8a;         /* price went down */
+  --color-rise: #ff9a4d;         /* price went up */
+  --color-focus: #3dff8a;
+  --color-prompt: var(--color-signal); /* SearchBar ">" prompt */
+
+  /* Type */
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* size / line height / weight, from the CLAUDE.md type table */
+  --text-display: 56px;  --leading-display: 58px;  --tracking-display: -0.02em;
+  --text-title: 28px;    --leading-title: 34px;
+  --text-heading: 18px;  --leading-heading: 24px;
+  --text-body: 15px;     --leading-body: 22px;
+  --text-small: 13px;    --leading-small: 18px;
+  --text-label: 11px;    --leading-label: 16px;    --tracking-label: 0.08em;
+  --text-price-xl: 32px; --leading-price-xl: 36px;
+  --text-price: 15px;    --leading-price: 20px;
+  --text-spec: 12px;     --leading-spec: 16px;
+
+  /* Spacing: 4, 8, 12, 16, 24, 32, 48 */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;   /* card padding */
+  --space-6: 24px;   /* panel padding */
+  --space-8: 32px;   /* between sections */
+  --space-12: 48px;  /* page margins */
+
+  /* Shape: no pills */
+  --radius-sm: 2px;  /* badges, highlights */
+  --radius-md: 4px;  /* controls, cards */
+  --radius-lg: 8px;  /* large panels */
+
+  /* Motion: 150–200ms, ease-out, no bounce */
+  --duration-fast: 150ms;
+  --duration-base: 180ms;
+  --duration-slow: 200ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout */
+  --page-max: 1440px;
+  --control-height: 48px;
+  --dot-pitch: 24px;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --color-bg: #f3f5f3;
+  --color-surface: #ffffff;
+  --color-surface-raised: #e9ece9;
+  --color-line: #d6dbd7;
+  --color-line-strong: #8a938c;
+  --color-ink: #0b0d0c;
+  --color-ink-muted: #5a625c;
+  /* signal + on-signal stay the same: signal is a fill, never text here */
+  --color-drop: #0a7a3e;
+  --color-rise: #b4530f;
+  --color-focus: #0a7a3e;
+  --color-prompt: var(--color-drop);
+}
