@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-09T06:14:30.286Z",
+  "scrapedAt": "2026-12-10T10:01:08.777Z",
   "noModel": [
     {
       "category": "ssd",
@@ -284,16 +284,16 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
-      "title": "Gigabyte Geforce RTX 5070 Windforce SFF 12GB Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-geforce-rtx-5070-windforce-sff-12gb-graphics-card?variant=52493086753139",
+      "title": "PowerColor Reaper AMD Radeon RX 9060 XT 16GB GDDR6 Graphics Card (RX9060XT 16G-A)",
+      "url": "https://ecommerce.datablitz.com.ph/products/powercolor-reaper-amd-radeon-rx-9060-xt-16gb-gddr6-graphics-card-rx9060xt-16g-a?variant=62516401308019",
       "reason": "no model number in title",
       "listedAlone": true
     },
     {
       "category": "gpu",
       "shopId": "datablitz",
-      "title": "PowerColor Reaper AMD Radeon RX 9060 XT 16GB GDDR6 Graphics Card (RX9060XT 16G-A)",
-      "url": "https://ecommerce.datablitz.com.ph/products/powercolor-reaper-amd-radeon-rx-9060-xt-16gb-gddr6-graphics-card-rx9060xt-16g-a?variant=62516401308019",
+      "title": "Gigabyte Geforce RTX 5070 Windforce SFF 12GB Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-geforce-rtx-5070-windforce-sff-12gb-graphics-card?variant=52493086753139",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -364,16 +364,16 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
-      "title": "ASUS Prime Geforce RTX 5060 Ti 16GB GDDR7 OC Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/asus-prime-geforce-rtx-5060-ti-16gb-gddr7-oc-graphics-card?variant=52517147541875",
+      "title": "ASRock AMD Radeon RX 9070 XT Steel Legend 16GB Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/asrock-amd-radeon-rx-9070-xt-steel-legend-16gb-graphics-card?variant=52465476895091",
       "reason": "no model number in title",
       "listedAlone": true
     },
     {
       "category": "gpu",
       "shopId": "datablitz",
-      "title": "ASRock AMD Radeon RX 9070 XT Steel Legend 16GB Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/asrock-amd-radeon-rx-9070-xt-steel-legend-16gb-graphics-card?variant=52465476895091",
+      "title": "ASUS Prime Geforce RTX 5060 Ti 16GB GDDR7 OC Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/asus-prime-geforce-rtx-5060-ti-16gb-gddr7-oc-graphics-card?variant=52517147541875",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -3532,6 +3532,14 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
+      "title": "Colorful iGame GeForce RTX 5080 Ultra W OC 16GB V2-V GDDR7 Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/colorful-igame-geforce-rtx-5080-ultra-w-oc-16gb-v2-v-gddr7-graphics-card?variant=67594261266803",
+      "reason": "no model number in title",
+      "listedAlone": true
+    },
+    {
+      "category": "gpu",
+      "shopId": "datablitz",
       "title": "Asus Prime GeForce RTX 5080 Evo 16GB GDDR7 OC Edition Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/asus-prime-geforce-rtx-5080-evo-16gb-gddr7-oc-edition-graphics-card?variant=67140006216051",
       "reason": "no model number in title",
@@ -4164,8 +4172,8 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
-      "title": "Colorful iGame GeForce RTX 5080 Ultra W OC 16GB V2-V GDDR7 Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/colorful-igame-geforce-rtx-5080-ultra-w-oc-16gb-v2-v-gddr7-graphics-card?variant=67594261266803",
+      "title": "Colorful iGame GeForce RTX 5080 Ultra OC 16GB-V GDDR7 Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/colorful-igame-geforce-rtx-5080-ultra-oc-16gb-v-gddr7-graphics-card?variant=67594292658547",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -4934,14 +4942,6 @@
       "shopId": "datablitz",
       "title": "Asus UGEN Intel ARC PRO B70 32GB GDDR6 ECC AI Accelerator Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/asus-ugen-intel-arc-pro-b70-32gb-gddr6-ecc-ai-accelerator-graphics-card?variant=67716241359219",
-      "reason": "no model number in title",
-      "listedAlone": true
-    },
-    {
-      "category": "gpu",
-      "shopId": "datablitz",
-      "title": "Colorful iGame GeForce RTX 5080 Ultra OC 16GB-V GDDR7 Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/colorful-igame-geforce-rtx-5080-ultra-oc-16gb-v-gddr7-graphics-card?variant=67594292658547",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -8274,14 +8274,14 @@
       "title": "Asus Dual GeForce RTX 5060 Ti OC 16GB GDDR7 Graphics Card"
     },
     {
-      "productId": "gigabyte-geforce-rtx-5070-windforce-sff-12gb-graphics-card",
-      "shopId": "datablitz",
-      "title": "Gigabyte Geforce RTX 5070 Windforce SFF 12GB Graphics Card"
-    },
-    {
       "productId": "powercolor-reaper-amd-radeon-rx-9060-xt-16gb-gddr6-graphics-card-rx9060xt-16g-a",
       "shopId": "datablitz",
       "title": "PowerColor Reaper AMD Radeon RX 9060 XT 16GB GDDR6 Graphics Card (RX9060XT 16G-A)"
+    },
+    {
+      "productId": "gigabyte-geforce-rtx-5070-windforce-sff-12gb-graphics-card",
+      "shopId": "datablitz",
+      "title": "Gigabyte Geforce RTX 5070 Windforce SFF 12GB Graphics Card"
     },
     {
       "productId": "asus-dual-geforce-rtx-4060-v2-oc-edition-8gb-gddr6-graphics-card",
@@ -8334,14 +8334,14 @@
       "title": "Gigabyte GeForce RTX 5060 Aero OC 8GB GDDR7 Graphics Card"
     },
     {
-      "productId": "asus-prime-geforce-rtx-5060-ti-16gb-gddr7-oc-graphics-card",
-      "shopId": "datablitz",
-      "title": "ASUS Prime Geforce RTX 5060 Ti 16GB GDDR7 OC Graphics Card"
-    },
-    {
       "productId": "asrock-amd-radeon-rx-9070-xt-steel-legend-16gb-graphics-card",
       "shopId": "datablitz",
       "title": "ASRock AMD Radeon RX 9070 XT Steel Legend 16GB Graphics Card"
+    },
+    {
+      "productId": "asus-prime-geforce-rtx-5060-ti-16gb-gddr7-oc-graphics-card",
+      "shopId": "datablitz",
+      "title": "ASUS Prime Geforce RTX 5060 Ti 16GB GDDR7 OC Graphics Card"
     },
     {
       "productId": "colorful-geforce-rtx-4070-ti-super-nb-ex-16gb-v-gddr6x-graphics-card",
@@ -8429,6 +8429,11 @@
       "title": "Zotac Gaming GeForce RTX 5070 AMP 12GB GDDR7 Graphics Card (White) (ZT-B50700FQ-10P)"
     },
     {
+      "productId": "zt-b50700h-10p-12gb",
+      "shopId": "datablitz",
+      "title": "Zotac Gaming GeForce RTX 5070 Twin Edge OC 12GB GDDR7 Graphics Card (ZT-B50700H-10P)"
+    },
+    {
       "productId": "zt-b50620q-10m-16gb",
       "shopId": "datablitz",
       "title": "Zotac Gaming GeForce RTX 5060 Ti 16GB Twin Edge OC GDDR7 Graphics Card (White) (ZT-B50620Q-10M)"
@@ -8452,11 +8457,6 @@
       "productId": "gigabyte-geforce-rtx-4060-ti-gaming-oc-16gb-gddr6-graphics-card",
       "shopId": "datablitz",
       "title": "Gigabyte GeForce RTX 4060 Ti Gaming OC 16GB GDDR6 Graphics Card"
-    },
-    {
-      "productId": "zt-b50700h-10p-12gb",
-      "shopId": "datablitz",
-      "title": "Zotac Gaming GeForce RTX 5070 Twin Edge OC 12GB GDDR7 Graphics Card (ZT-B50700H-10P)"
     },
     {
       "productId": "msi-geforce-rtx-5060-ti-16gb-ventus-2x-oc-plus-gddr7-graphics-card",
@@ -10489,6 +10489,11 @@
       "title": "GIGABYTE GeForce GTX 1650 4GB GDDR5 Graphics Card"
     },
     {
+      "productId": "colorful-igame-geforce-rtx-5080-ultra-w-oc-16gb-v2-v-gddr7-graphics-card",
+      "shopId": "datablitz",
+      "title": "Colorful iGame GeForce RTX 5080 Ultra W OC 16GB V2-V GDDR7 Graphics Card"
+    },
+    {
       "productId": "asus-prime-geforce-rtx-5080-evo-16gb-gddr7-oc-edition-graphics-card",
       "shopId": "datablitz",
       "title": "Asus Prime GeForce RTX 5080 Evo 16GB GDDR7 OC Edition Graphics Card"
@@ -10889,9 +10894,9 @@
       "title": "Asus TUF Gaming GeForce GTX 1660 OC 6GB Graphics Card"
     },
     {
-      "productId": "colorful-igame-geforce-rtx-5080-ultra-w-oc-16gb-v2-v-gddr7-graphics-card",
+      "productId": "colorful-igame-geforce-rtx-5080-ultra-oc-16gb-v-gddr7-graphics-card",
       "shopId": "datablitz",
-      "title": "Colorful iGame GeForce RTX 5080 Ultra W OC 16GB V2-V GDDR7 Graphics Card"
+      "title": "Colorful iGame GeForce RTX 5080 Ultra OC 16GB-V GDDR7 Graphics Card"
     },
     {
       "productId": "gigabyte-aorus-geforce-rtx-5060-ari-8gb-gddr7-graphics-card",
@@ -11412,11 +11417,6 @@
       "productId": "asus-ugen-intel-arc-pro-b70-32gb-gddr6-ecc-ai-accelerator-graphics-card",
       "shopId": "datablitz",
       "title": "Asus UGEN Intel ARC PRO B70 32GB GDDR6 ECC AI Accelerator Graphics Card"
-    },
-    {
-      "productId": "colorful-igame-geforce-rtx-5080-ultra-oc-16gb-v-gddr7-graphics-card",
-      "shopId": "datablitz",
-      "title": "Colorful iGame GeForce RTX 5080 Ultra OC 16GB-V GDDR7 Graphics Card"
     },
     {
       "productId": "intel-arc-pro-b70-32gb-gddr6-graphics-card",
