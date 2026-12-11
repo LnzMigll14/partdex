@@ -1,8 +1,55 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "firstDate": "2026-12-04",
   "ranges": {
-    "7": null,
+    "7": {
+      "since": "2026-12-04",
+      "down": [
+        {
+          "productId": "aleg-710-1tcs-1tb",
+          "was": 10150,
+          "now": 9395,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "cut"
+        },
+        {
+          "productId": "colorful-geforce-rtx-5070-ti-battle-ax-sff-16gb-v-gddr7-graphics-card",
+          "was": 87250,
+          "now": 87150,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "cut"
+        }
+      ],
+      "up": [
+        {
+          "productId": "kvr16ls11-8-8gb",
+          "was": 1999,
+          "now": 2499,
+          "shopId": "villman",
+          "wasShopId": "villman",
+          "reason": "raised"
+        },
+        {
+          "productId": "colorful-geforce-rtx-3050-6gb-v4-v-gddr6-graphics-card",
+          "was": 15950,
+          "now": 19495,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "raised"
+        },
+        {
+          "productId": "sapphire-nitro-amd-radeon-rx-9070-gaming-oc-16gb-dual-hdmi-dual-dp-graphics-card",
+          "was": 52550,
+          "now": 56495,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "raised"
+        }
+      ],
+      "same": 485
+    },
     "30": null
   }
 }
