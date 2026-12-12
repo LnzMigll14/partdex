@@ -3,5 +3,6 @@
   {"date":"2026-12-08","shopId":"villman","price":3499,"inStock":true},
   {"date":"2026-12-09","shopId":"villman","price":3499,"inStock":true},
   {"date":"2026-12-10","shopId":"villman","price":3499,"inStock":true},
-  {"date":"2026-12-11","shopId":"villman","price":3499,"inStock":true}
+  {"date":"2026-12-11","shopId":"villman","price":3499,"inStock":true},
+  {"date":"2026-12-12","shopId":"villman","price":3499,"inStock":true}
 ]
