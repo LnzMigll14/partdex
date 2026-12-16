@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-15T15:49:11.135Z",
+  "scrapedAt": "2026-12-16T09:39:38.302Z",
   "noModel": [
     {
       "category": "ssd",
@@ -12135,6 +12135,11 @@
       "productId": "snv2s-2000g-2tb",
       "shopId": "villman",
       "title": "Kingston 2TB NV2 M.2 NVME PCIE4 SNV2S/2000G Solid State Drive"
+    },
+    {
+      "productId": "mz-v8p2t0bw-2tb",
+      "shopId": "villman",
+      "title": "Samsung 2TB 980 Pro Gen4 PCIe M.2 NVMe SSD MZ-V8P2T0BW"
     },
     {
       "productId": "mz-77e1t0bw-1tb",

@@ -1,19 +1,11 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "firstDate": "2026-12-04",
   "ranges": {
     "7": {
-      "since": "2026-12-08",
+      "since": "2026-12-09",
       "down": [],
       "up": [
-        {
-          "productId": "kvr16ls11-8-8gb",
-          "was": 1999,
-          "now": 2499,
-          "shopId": "villman",
-          "wasShopId": "villman",
-          "reason": "raised"
-        },
         {
           "productId": "colorful-geforce-rtx-3050-6gb-v4-v-gddr6-graphics-card",
           "was": 15950,
@@ -47,7 +39,7 @@
           "reason": "raised"
         }
       ],
-      "same": 488
+      "same": 494
     },
     "30": null
   }
