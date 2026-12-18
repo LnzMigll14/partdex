@@ -1,15 +1,64 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "firstDate": "2026-12-04",
   "ranges": {
     "7": {
-      "since": "2026-12-10",
-      "down": [],
+      "since": "2026-12-11",
+      "down": [
+        {
+          "productId": "lnq780x001t-rnnng-1tb",
+          "was": 10850,
+          "now": 9650,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "cut"
+        },
+        {
+          "productId": "lnm620x001t-rnnng-1tb",
+          "was": 10595,
+          "now": 9650,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "cut"
+        },
+        {
+          "productId": "lnm620x256g-rnnng-256gb",
+          "was": 3495,
+          "now": 3250,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "cut"
+        },
+        {
+          "productId": "asus-turbo-radeon-ai-pro-r9700-32gb-gddr6-graphics-card",
+          "was": 180350,
+          "now": 178495,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "cut"
+        }
+      ],
       "up": [
         {
-          "productId": "colorful-geforce-rtx-3050-6gb-v4-v-gddr6-graphics-card",
-          "was": 15950,
-          "now": 19495,
+          "productId": "team-group-elite-32gb-ddr5-5600-sodimm",
+          "was": 26999,
+          "now": 39999,
+          "shopId": "villman",
+          "wasShopId": "villman",
+          "reason": "raised"
+        },
+        {
+          "productId": "team-group-elite-16gb-ddr4-3200-sodimm",
+          "was": 7499,
+          "now": 8999,
+          "shopId": "villman",
+          "wasShopId": "villman",
+          "reason": "raised"
+        },
+        {
+          "productId": "lnm610p002t-rnnng-2tb",
+          "was": 16650,
+          "now": 17995,
           "shopId": "datablitz",
           "wasShopId": "datablitz",
           "reason": "raised"
@@ -21,25 +70,9 @@
           "shopId": "datablitz",
           "wasShopId": "datablitz",
           "reason": "raised"
-        },
-        {
-          "productId": "sapphire-nitro-amd-radeon-rx-9070-gaming-oc-16gb-dual-hdmi-dual-dp-graphics-card",
-          "was": 52550,
-          "now": 56495,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "colorful-igame-geforce-rtx-5060-ti-ultra-oc-16gb-v-graphics-card",
-          "was": 54950,
-          "now": 57250,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
         }
       ],
-      "same": 494
+      "same": 486
     },
     "30": null
   }
