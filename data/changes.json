@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "firstDate": "2026-12-04",
   "ranges": {
     "7": {
-      "since": "2026-12-13",
+      "since": "2026-12-14",
       "down": [
         {
           "productId": "lnq780x001t-rnnng-1tb",
@@ -96,14 +96,6 @@
           "reason": "raised"
         },
         {
-          "productId": "gigabyte-geforce-rtx-5060-windforce-oc-8gb-gddr7-graphics-card",
-          "was": 28995,
-          "now": 34750,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
           "productId": "jm4800asg-8g-8gb",
           "was": 6999,
           "now": 7999,
@@ -128,105 +120,9 @@
           "reason": "raised"
         },
         {
-          "productId": "aleg-710-1tcs-1tb",
-          "was": 9395,
-          "now": 10150,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
           "productId": "gigabyte-geforce-rtx-3050-windforce-oc-v2-6gb-gddr6-graphics-card",
           "was": 16295,
           "now": 17395,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "colorful-igame-geforce-rtx-4070-ti-vulcan-oc-v-12gb-gddr6x-graphics-card",
-          "was": 49162,
-          "now": 51750,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "zt-d40710j-10p-12gb",
-          "was": 50302,
-          "now": 52950,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "vcg4070t12tfwxpb1-12gb",
-          "was": 50872,
-          "now": 53550,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "zt-a30820j-10plhr-12gb",
-          "was": 52772,
-          "now": 55550,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "zt-d40710b-10p-12gb",
-          "was": 54957,
-          "now": 57850,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "colorful-igame-geforce-rtx-4070-ti-neptune-oc-v-12gb-gddr6x-graphics-card",
-          "was": 66357,
-          "now": 69850,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "zt-a30710j-10p-8gb",
-          "was": 34670,
-          "now": 36495,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "msi-radeon-rx-6950-xt-gaming-x-trio-16gb-pcie-4-0-gddr6-graphics-card",
-          "was": 45975,
-          "now": 48395,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "c308tb-126xx-1810003-12gb",
-          "was": 65545,
-          "now": 68995,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "c308t4-126xx-1810va36-12gb",
-          "was": 69345,
-          "now": 72995,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "colorful-igame-geforce-rtx-4080-16gb-advanced-oc-v-gddr6x-graphics-card",
-          "was": 75520,
-          "now": 79495,
           "shopId": "datablitz",
           "wasShopId": "datablitz",
           "reason": "raised"
@@ -256,7 +152,7 @@
           "reason": "raised"
         }
       ],
-      "same": 466
+      "same": 474
     },
     "30": null
   }

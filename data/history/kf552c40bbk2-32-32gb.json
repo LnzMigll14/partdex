@@ -26,5 +26,7 @@
   {"date":"2026-12-19","shopId":"datablitz","price":14695,"inStock":false},
   {"date":"2026-12-19","shopId":"villman","price":27999,"inStock":true},
   {"date":"2026-12-20","shopId":"datablitz","price":14695,"inStock":false},
-  {"date":"2026-12-20","shopId":"villman","price":27999,"inStock":true}
+  {"date":"2026-12-20","shopId":"villman","price":27999,"inStock":true},
+  {"date":"2026-12-21","shopId":"datablitz","price":14695,"inStock":false},
+  {"date":"2026-12-21","shopId":"villman","price":27999,"inStock":true}
 ]

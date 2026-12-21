@@ -12,5 +12,6 @@
   {"date":"2026-12-17","shopId":"datablitz","price":100750,"inStock":true},
   {"date":"2026-12-18","shopId":"datablitz","price":100750,"inStock":true},
   {"date":"2026-12-19","shopId":"datablitz","price":100750,"inStock":false},
-  {"date":"2026-12-20","shopId":"datablitz","price":100750,"inStock":false}
+  {"date":"2026-12-20","shopId":"datablitz","price":100750,"inStock":false},
+  {"date":"2026-12-21","shopId":"datablitz","price":100750,"inStock":true}
 ]
