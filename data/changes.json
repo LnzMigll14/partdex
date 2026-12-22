@@ -1,21 +1,13 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "firstDate": "2026-12-04",
   "ranges": {
     "7": {
-      "since": "2026-12-14",
+      "since": "2026-12-15",
       "down": [
         {
           "productId": "lnq780x001t-rnnng-1tb",
           "was": 10850,
-          "now": 9650,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "cut"
-        },
-        {
-          "productId": "lnm620x001t-rnnng-1tb",
-          "was": 10595,
           "now": 9650,
           "shopId": "datablitz",
           "wasShopId": "datablitz",
@@ -96,6 +88,14 @@
           "reason": "raised"
         },
         {
+          "productId": "f4-3200c22s-16grs-16gb",
+          "was": 7850,
+          "now": 9050,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "raised"
+        },
+        {
           "productId": "jm4800asg-8g-8gb",
           "was": 6999,
           "now": 7999,
@@ -152,7 +152,7 @@
           "reason": "raised"
         }
       ],
-      "same": 474
+      "same": 468
     },
     "30": null
   }

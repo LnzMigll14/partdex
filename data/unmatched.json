@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-21T00:47:33.345Z",
+  "scrapedAt": "2026-12-22T02:55:18.461Z",
   "noModel": [
     {
       "category": "ssd",
@@ -196,16 +196,16 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
-      "title": "MSI GeForce RTX 5070 Ti 16GB Ventus 3X OC GDDR7 Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/msi-geforce-rtx-5070-ti-16gb-ventus-3x-oc-gddr7-graphics-card?variant=52411510063475",
+      "title": "ASUS Prime Radeon RX 9070 XT OC Edition 16GB GDDR6 Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/asus-prime-radeon-rx-9070-xt-oc-edition-16gb-gddr6-graphics-card?variant=52427632279923",
       "reason": "no model number in title",
       "listedAlone": true
     },
     {
       "category": "gpu",
       "shopId": "datablitz",
-      "title": "ASUS Prime Radeon RX 9070 XT OC Edition 16GB GDDR6 Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/asus-prime-radeon-rx-9070-xt-oc-edition-16gb-gddr6-graphics-card?variant=52427632279923",
+      "title": "MSI GeForce RTX 5070 Ti 16GB Ventus 3X OC GDDR7 Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/msi-geforce-rtx-5070-ti-16gb-ventus-3x-oc-gddr7-graphics-card?variant=52411510063475",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -2740,6 +2740,14 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
+      "title": "MSI Geforce RTX 5060 Ti 8GB Ventus 2X OC Plus GDDR7 Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/msi-geforce-rtx-5060-ti-8gb-ventus-2x-oc-plus-gddr7-graphics-card?variant=52531205407091",
+      "reason": "no model number in title",
+      "listedAlone": true
+    },
+    {
+      "category": "gpu",
+      "shopId": "datablitz",
       "title": "Sapphire Pulse AMD Radeon RX 9070 Gaming 16GB Dual HDMI/Dual DP Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/sapphire-pulse-amd-radeon-rx-9070-gaming-16gb-dual-hdmi-dual-dp-graphics-card?variant=52431031927155",
       "reason": "no model number in title",
@@ -3046,14 +3054,6 @@
       "shopId": "datablitz",
       "title": "MSI Geforce RTX 5060 Ti 8GB Inspire 2X OC GDDR7 Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/msi-geforce-rtx-5060-ti-8gb-inspire-2x-oc-gddr7-graphics-card?variant=52531271631219",
-      "reason": "no model number in title",
-      "listedAlone": true
-    },
-    {
-      "category": "gpu",
-      "shopId": "datablitz",
-      "title": "MSI Geforce RTX 5060 Ti 8GB Ventus 2X OC Plus GDDR7 Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/msi-geforce-rtx-5060-ti-8gb-ventus-2x-oc-plus-gddr7-graphics-card?variant=52531205407091",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -8219,14 +8219,14 @@
       "title": "MSI Geforce RTX 4060 Ventus 2X Black 8GB OC GDDR6 Graphics Card"
     },
     {
-      "productId": "msi-geforce-rtx-5070-ti-16gb-ventus-3x-oc-gddr7-graphics-card",
-      "shopId": "datablitz",
-      "title": "MSI GeForce RTX 5070 Ti 16GB Ventus 3X OC GDDR7 Graphics Card"
-    },
-    {
       "productId": "asus-prime-radeon-rx-9070-xt-oc-edition-16gb-gddr6-graphics-card",
       "shopId": "datablitz",
       "title": "ASUS Prime Radeon RX 9070 XT OC Edition 16GB GDDR6 Graphics Card"
+    },
+    {
+      "productId": "msi-geforce-rtx-5070-ti-16gb-ventus-3x-oc-gddr7-graphics-card",
+      "shopId": "datablitz",
+      "title": "MSI GeForce RTX 5070 Ti 16GB Ventus 3X OC GDDR7 Graphics Card"
     },
     {
       "productId": "gigabyte-geforce-rtx-3060-windforce-oc-12gb-gddr6-rev-2-0-graphics-card",
@@ -9929,6 +9929,11 @@
       "title": "MSI GeForce RTX 5070 Shadow 3X OC 12GB GDDR7 Graphics Card"
     },
     {
+      "productId": "msi-geforce-rtx-5060-ti-8gb-ventus-2x-oc-plus-gddr7-graphics-card",
+      "shopId": "datablitz",
+      "title": "MSI Geforce RTX 5060 Ti 8GB Ventus 2X OC Plus GDDR7 Graphics Card"
+    },
+    {
       "productId": "m-n508go-d716g-m3628-16gb",
       "shopId": "datablitz",
       "title": "Manli Gallardo GeForce RTX 5080 OC 16GB GDDR7 Triple Cooler RGB Graphics Card (M-N508GO/D716G-M3628)"
@@ -10152,11 +10157,6 @@
       "productId": "msi-geforce-rtx-5060-ti-8gb-inspire-2x-oc-gddr7-graphics-card",
       "shopId": "datablitz",
       "title": "MSI Geforce RTX 5060 Ti 8GB Inspire 2X OC GDDR7 Graphics Card"
-    },
-    {
-      "productId": "msi-geforce-rtx-5060-ti-8gb-ventus-2x-oc-plus-gddr7-graphics-card",
-      "shopId": "datablitz",
-      "title": "MSI Geforce RTX 5060 Ti 8GB Ventus 2X OC Plus GDDR7 Graphics Card"
     },
     {
       "productId": "msi-geforce-rtx-5060-ti-8gb-gaming-oc-gddr7-graphics-card",
