@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "firstDate": "2026-12-04",
   "ranges": {
     "7": {
-      "since": "2026-12-15",
+      "since": "2026-12-16",
       "down": [
         {
           "productId": "lnq780x001t-rnnng-1tb",
@@ -33,6 +33,14 @@
           "productId": "msi-geforce-rtx-5060-ti-8gb-gddr7-shadow-2x-oc-plus-graphics-card",
           "was": 35995,
           "now": 34950,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "cut"
+        },
+        {
+          "productId": "gigabyte-geforce-rtx-5070-ti-gaming-oc-16gb-gddr7-graphics-card",
+          "was": 95850,
+          "now": 93195,
           "shopId": "datablitz",
           "wasShopId": "datablitz",
           "reason": "cut"
@@ -152,7 +160,7 @@
           "reason": "raised"
         }
       ],
-      "same": 468
+      "same": 470
     },
     "30": null
   }
