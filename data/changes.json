@@ -1,13 +1,21 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "firstDate": "2026-12-04",
   "ranges": {
     "7": {
-      "since": "2026-12-16",
+      "since": "2026-12-17",
       "down": [
         {
           "productId": "lnq780x001t-rnnng-1tb",
           "was": 10850,
+          "now": 9650,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "cut"
+        },
+        {
+          "productId": "lnm620x001t-rnnng-1tb",
+          "was": 10595,
           "now": 9650,
           "shopId": "datablitz",
           "wasShopId": "datablitz",
@@ -41,6 +49,14 @@
           "productId": "gigabyte-geforce-rtx-5070-ti-gaming-oc-16gb-gddr7-graphics-card",
           "was": 95850,
           "now": 93195,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "cut"
+        },
+        {
+          "productId": "asus-turbo-radeon-ai-pro-r9700-32gb-gddr6-graphics-card",
+          "was": 178495,
+          "now": 175995,
           "shopId": "datablitz",
           "wasShopId": "datablitz",
           "reason": "cut"
@@ -160,7 +176,7 @@
           "reason": "raised"
         }
       ],
-      "same": 470
+      "same": 475
     },
     "30": null
   }
