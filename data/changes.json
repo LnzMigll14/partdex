@@ -1,34 +1,10 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "firstDate": "2026-12-04",
   "ranges": {
     "7": {
-      "since": "2026-12-17",
+      "since": "2026-12-18",
       "down": [
-        {
-          "productId": "lnq780x001t-rnnng-1tb",
-          "was": 10850,
-          "now": 9650,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "cut"
-        },
-        {
-          "productId": "lnm620x001t-rnnng-1tb",
-          "was": 10595,
-          "now": 9650,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "cut"
-        },
-        {
-          "productId": "lnm620x256g-rnnng-256gb",
-          "was": 3495,
-          "now": 3250,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "cut"
-        },
         {
           "productId": "msi-geforce-rtx-3060-lhr-ventus-2x-12gb-gddr6-oc-edition-graphics-card",
           "was": 27995,
@@ -80,14 +56,6 @@
           "reason": "raised"
         },
         {
-          "productId": "team-group-elite-32gb-ddr5-5600-sodimm",
-          "was": 26999,
-          "now": 39999,
-          "shopId": "villman",
-          "wasShopId": "villman",
-          "reason": "raised"
-        },
-        {
           "productId": "jm4800ase-16g-16gb",
           "was": 13999,
           "now": 17999,
@@ -96,19 +64,11 @@
           "reason": "raised"
         },
         {
-          "productId": "colorful-geforce-rtx-5060-ti-gaming-duo-16gb-v-gddr7-graphics-card",
-          "was": 46195,
-          "now": 56195,
+          "productId": "gigabyte-geforce-rtx-5060-windforce-oc-8gb-gddr7-graphics-card",
+          "was": 28995,
+          "now": 34750,
           "shopId": "datablitz",
           "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "team-group-elite-16gb-ddr4-3200-sodimm",
-          "was": 7499,
-          "now": 8999,
-          "shopId": "villman",
-          "wasShopId": "villman",
           "reason": "raised"
         },
         {
@@ -131,14 +91,6 @@
           "productId": "rx-96ts316b7-16gb",
           "was": 37695,
           "now": 41495,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "lnm610p002t-rnnng-2tb",
-          "was": 16650,
-          "now": 17995,
           "shopId": "datablitz",
           "wasShopId": "datablitz",
           "reason": "raised"
@@ -176,7 +128,7 @@
           "reason": "raised"
         }
       ],
-      "same": 475
+      "same": 479
     },
     "30": null
   }
