@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-25T01:56:56.324Z",
+  "scrapedAt": "2026-12-26T01:52:10.345Z",
   "noModel": [
     {
       "category": "ssd",
@@ -100,16 +100,16 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
-      "title": "Gigabyte AMD Radeon RX 7700 XT Gaming OC 12GB GDDR6 Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-amd-radeon-rx-7700-xt-gaming-oc-12gb-gddr6-graphics-card-1?variant=44512942096543",
+      "title": "Sapphire Pulse AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6 Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/sapphire-pulse-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-graphics-card?variant=52632792990067",
       "reason": "no model number in title",
       "listedAlone": true
     },
     {
       "category": "gpu",
       "shopId": "datablitz",
-      "title": "Sapphire Pulse AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6 Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/sapphire-pulse-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-graphics-card?variant=52632792990067",
+      "title": "Gigabyte AMD Radeon RX 7700 XT Gaming OC 12GB GDDR6 Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-amd-radeon-rx-7700-xt-gaming-oc-12gb-gddr6-graphics-card-1?variant=44512942096543",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -268,16 +268,16 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
-      "title": "Colorful iGame GeForce RTX 5070 Ti Ultra W OC 16GB-V GDDR7 Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/colorful-igame-geforce-rtx-5070-ti-ultra-w-oc-16gb-v-gddr7-graphics-card?variant=52414307172723",
+      "title": "ASRock AMD Radeon RX 9060 XT Steel Legend 16GB GDDR6 OC Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/asrock-amd-radeon-rx-9060-xt-steel-legend-16gb-gddr6-oc-graphics-card?variant=52697486819699",
       "reason": "no model number in title",
       "listedAlone": true
     },
     {
       "category": "gpu",
       "shopId": "datablitz",
-      "title": "ASRock AMD Radeon RX 9060 XT Steel Legend 16GB GDDR6 OC Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/asrock-amd-radeon-rx-9060-xt-steel-legend-16gb-gddr6-oc-graphics-card?variant=52697486819699",
+      "title": "Colorful iGame GeForce RTX 5070 Ti Ultra W OC 16GB-V GDDR7 Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/colorful-igame-geforce-rtx-5070-ti-ultra-w-oc-16gb-v-gddr7-graphics-card?variant=52414307172723",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -524,6 +524,14 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
+      "title": "ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6 Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/asrock-amd-radeon-rx-9070-xt-challenger-16gb-gddr6-graphics-card?variant=62827232919923",
+      "reason": "no model number in title",
+      "listedAlone": true
+    },
+    {
+      "category": "gpu",
+      "shopId": "datablitz",
       "title": "Gigabyte GeForce RTX 5060 Windforce OC 8GB GDDR7 Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-geforce-rtx-5060-windforce-oc-8gb-gddr7-graphics-card?variant=52590078034291",
       "reason": "no model number in title",
@@ -544,14 +552,6 @@
       "url": "https://ecommerce.datablitz.com.ph/products/msi-geforce-rtx-4060-ventus-2x-8g-oc-gddr6-graphics-card-white?variant=44523250319519",
       "reason": "no model number in title",
       "listedAlone": false
-    },
-    {
-      "category": "gpu",
-      "shopId": "datablitz",
-      "title": "ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6 Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/asrock-amd-radeon-rx-9070-xt-challenger-16gb-gddr6-graphics-card?variant=62827232919923",
-      "reason": "no model number in title",
-      "listedAlone": true
     },
     {
       "category": "gpu",
@@ -980,6 +980,14 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
+      "title": "Gigabyte GeForce RTX 5070 Eagle OC Ice SFF 12GB GDDR7 Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-geforce-rtx-5070-eagle-oc-ice-sff-12gb-gddr7-graphics-card?variant=52432503669107",
+      "reason": "no model number in title",
+      "listedAlone": true
+    },
+    {
+      "category": "gpu",
+      "shopId": "datablitz",
       "title": "Gigabyte GeForce RTX 4060 Eagle OC Edition ICE 8G GDDR6 Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-geforce-rtx-4060-eagle-oc-edition-ice-8g-gddr6-graphics-card?variant=45097581609119",
       "reason": "no model number in title",
@@ -1030,14 +1038,6 @@
       "shopId": "datablitz",
       "title": "Gigabyte Geforce RTX 5070 Eagle OC SFF 12GB Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-geforce-rtx-5070-eagle-oc-sff-12gb-graphics-card?variant=52441698304371",
-      "reason": "no model number in title",
-      "listedAlone": true
-    },
-    {
-      "category": "gpu",
-      "shopId": "datablitz",
-      "title": "Gigabyte GeForce RTX 5070 Eagle OC Ice SFF 12GB GDDR7 Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-geforce-rtx-5070-eagle-oc-ice-sff-12gb-gddr7-graphics-card?variant=52432503669107",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -1644,6 +1644,14 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
+      "title": "PowerColor Reaper AMD Radeon RX 9070 GRE 12GB GDDR6 Graphics Card (RX9070GRE 12G-A)",
+      "url": "https://ecommerce.datablitz.com.ph/products/powercolor-reaper-amd-radeon-rx-9070-gre-12gb-gddr6-graphics-card-rx9070gre-12g-a?variant=63108890624371",
+      "reason": "no model number in title",
+      "listedAlone": true
+    },
+    {
+      "category": "gpu",
+      "shopId": "datablitz",
       "title": "Asus TUF GeForce RTX 5080 16GB GDDR7 OC Edition Gaming Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/asus-tuf-gaming-geforce-rtx-5080-16gb-gddr7-oc-edition?variant=52372122403187",
       "reason": "no model number in title",
@@ -1740,14 +1748,6 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
-      "title": "PowerColor Reaper AMD Radeon RX 9070 GRE 12GB GDDR6 Graphics Card (RX9070GRE 12G-A)",
-      "url": "https://ecommerce.datablitz.com.ph/products/powercolor-reaper-amd-radeon-rx-9070-gre-12gb-gddr6-graphics-card-rx9070gre-12g-a?variant=63108890624371",
-      "reason": "no model number in title",
-      "listedAlone": true
-    },
-    {
-      "category": "gpu",
-      "shopId": "datablitz",
       "title": "Gigabyte GeForce RTX 5060 Ti Eagle OC Ice 16GB GDDR7 Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-graphics-card?variant=52525323944307",
       "reason": "no model number in title",
@@ -1758,6 +1758,14 @@
       "shopId": "datablitz",
       "title": "Palit GeForce RTX 3060 TI Dual 8GB GDDR6 Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/palit-geforce-rtx-3060-ti-dual-8gb-gddr6-graphics-card?variant=42856516747423",
+      "reason": "no model number in title",
+      "listedAlone": true
+    },
+    {
+      "category": "gpu",
+      "shopId": "datablitz",
+      "title": "Gigabyte Radeon RX 9060 XT Gaming OC Ice 16GB GDDR6 Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-radeon-rx-9060-xt-gaming-oc-ice-16gb-gddr6-graphics-card?variant=62386927993203",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -1936,14 +1944,6 @@
       "url": "https://ecommerce.datablitz.com.ph/products/msi-geforce-rtx-4070-ti-super-16g-shadow-3x-oc-graphics-card?variant=52343981867379",
       "reason": "no model number in title",
       "listedAlone": false
-    },
-    {
-      "category": "gpu",
-      "shopId": "datablitz",
-      "title": "Gigabyte Radeon RX 9060 XT Gaming OC Ice 16GB GDDR6 Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-radeon-rx-9060-xt-gaming-oc-ice-16gb-gddr6-graphics-card?variant=62386927993203",
-      "reason": "no model number in title",
-      "listedAlone": true
     },
     {
       "category": "gpu",
@@ -3100,6 +3100,14 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
+      "title": "Colorful iGame GeForce RTX 4070 Vulcan OC-V 12GB GDDR6X Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/colorful-igame-geforce-rtx-4070-vulcan-oc-v-12gb-gddr6x-graphics-card?variant=45115951939743",
+      "reason": "no model number in title",
+      "listedAlone": true
+    },
+    {
+      "category": "gpu",
+      "shopId": "datablitz",
       "title": "Asus TUF Gaming AMD Radeon RX 7900 XT OC Edition 20GB GDDR6 Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/asus-tuf-gaming-amd-radeon-rx-7900-xt-oc-edition-20gb-gddr6-graphics-card?variant=45022546296991",
       "reason": "no model number in title",
@@ -3358,14 +3366,6 @@
       "shopId": "datablitz",
       "title": "MSI GeForce RTX 4070 TI Super 16GB Ventus 2X OC GDDR6X Graphics Card (White)",
       "url": "https://ecommerce.datablitz.com.ph/products/msi-geforce-rtx-4070-ti-super-16gb-ventus-2x-oc-gddr6x-graphics-card-white-1?variant=45441714782367",
-      "reason": "no model number in title",
-      "listedAlone": true
-    },
-    {
-      "category": "gpu",
-      "shopId": "datablitz",
-      "title": "Colorful iGame GeForce RTX 4070 Vulcan OC-V 12GB GDDR6X Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/colorful-igame-geforce-rtx-4070-vulcan-oc-v-12gb-gddr6x-graphics-card?variant=45115951939743",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -6749,6 +6749,11 @@
       "title": "Teamgroup T-Force Vulcan TUF Gaming Alliance 32GB Kit (2X16GB) DDR4 3600MHZ CL18-22-22-42 1.35V Memory (TLTYD432G3600HC18JDC01)"
     },
     {
+      "productId": "ld4bu008g-r3600gswg-8gb",
+      "shopId": "datablitz",
+      "title": "Lexar Thor 8GB DDR4 3600MHz CL18 Intel XMP 2.0 Gaming Desktop Memory (White) (LD4BU008G-R3600GSWG)"
+    },
+    {
       "productId": "f5-6400j3039g16gx2-tz5nr-32gb",
       "shopId": "datablitz",
       "title": "G.Skill Trident Z5 Neo RGB 32GB (2x16GB) DDR5-6400 MT/s CL30-39-39-102 1.40V AMD EXPO Desktop Memory (Black, White) (F5-6400J3039G16GX2-TZ5NR, F5-6400J3039G16GX2-TZ5NRW) - Black (F5-6400J3039G16GX2-TZ5NR)"
@@ -6772,11 +6777,6 @@
       "productId": "f4-3200c16d-16gtzn-16gb",
       "shopId": "datablitz",
       "title": "G.Skill Trident Z Neo RGB 16GB DDR4 3200MHZ Memory (F4-3200C16D-16GTZN)"
-    },
-    {
-      "productId": "ld4bu008g-r3600gswg-8gb",
-      "shopId": "datablitz",
-      "title": "Lexar Thor 8GB DDR4 3600MHz CL18 Intel XMP 2.0 Gaming Desktop Memory (White) (LD4BU008G-R3600GSWG)"
     },
     {
       "productId": "kvr56s46bs8-16-16gb",
@@ -6889,14 +6889,14 @@
       "title": "Kingston 16GB 3200MHZ DDR4 Non-ECC CL22 Memory (KVR32S22S8/16)"
     },
     {
-      "productId": "ld5u16g60c38bg-rgd-32gb",
-      "shopId": "datablitz",
-      "title": "Lexar Thor RGB 32GB Kit (2x16GB) DDR5 6000MT/s CL38 AMD Expo & Intel XMP 3.0 Gaming Desktop Memory (Black) (LD5U16G60C38BG-RGD)"
-    },
-    {
       "productId": "ad5s48008g-s-8gb",
       "shopId": "datablitz",
       "title": "Adata 8GB DDR5 4800Mhz SO-DIMM Memory Module AD5S48008G-S"
+    },
+    {
+      "productId": "ld5u16g60c38bg-rgd-32gb",
+      "shopId": "datablitz",
+      "title": "Lexar Thor RGB 32GB Kit (2x16GB) DDR5 6000MT/s CL38 AMD Expo & Intel XMP 3.0 Gaming Desktop Memory (Black) (LD5U16G60C38BG-RGD)"
     },
     {
       "productId": "kf560c40bbk2-16-16gb",
@@ -8139,14 +8139,14 @@
       "title": "XFX Swift AMD Radeon RX 9060 XT OC Triple Fan Gaming Ed. 16GB GDDR6 Graphics Card (White) (RX-96TS316W7)"
     },
     {
-      "productId": "gigabyte-amd-radeon-rx-7700-xt-gaming-oc-12gb-gddr6-graphics-card",
-      "shopId": "datablitz",
-      "title": "Gigabyte AMD Radeon RX 7700 XT Gaming OC 12GB GDDR6 Graphics Card"
-    },
-    {
       "productId": "sapphire-pulse-amd-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-graphics-card",
       "shopId": "datablitz",
       "title": "Sapphire Pulse AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6 Graphics Card"
+    },
+    {
+      "productId": "gigabyte-amd-radeon-rx-7700-xt-gaming-oc-12gb-gddr6-graphics-card",
+      "shopId": "datablitz",
+      "title": "Gigabyte AMD Radeon RX 7700 XT Gaming OC 12GB GDDR6 Graphics Card"
     },
     {
       "productId": "sapphire-pure-amd-radeon-rx-9070-xt-gaming-oc-16gb-dual-hdmi-dual-dp-graphics-card",
@@ -8259,6 +8259,11 @@
       "title": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB Graphics Card"
     },
     {
+      "productId": "asrock-amd-radeon-rx-9060-xt-steel-legend-16gb-gddr6-oc-graphics-card",
+      "shopId": "datablitz",
+      "title": "ASRock AMD Radeon RX 9060 XT Steel Legend 16GB GDDR6 OC Graphics Card"
+    },
+    {
       "productId": "zt-b50620h-10m-16gb",
       "shopId": "datablitz",
       "title": "Zotac Gaming Geforce RTX 5060 Ti 16GB Twin Edge OC GDDR7 Graphics Card (ZT-B50620H-10M)"
@@ -8267,11 +8272,6 @@
       "productId": "colorful-igame-geforce-rtx-5070-ti-ultra-w-oc-16gb-v-gddr7-graphics-card",
       "shopId": "datablitz",
       "title": "Colorful iGame GeForce RTX 5070 Ti Ultra W OC 16GB-V GDDR7 Graphics Card"
-    },
-    {
-      "productId": "asrock-amd-radeon-rx-9060-xt-steel-legend-16gb-gddr6-oc-graphics-card",
-      "shopId": "datablitz",
-      "title": "ASRock AMD Radeon RX 9060 XT Steel Legend 16GB GDDR6 OC Graphics Card"
     },
     {
       "productId": "asus-dual-geforce-rtx-5060-ti-oc-16gb-gddr7-graphics-card",
@@ -8469,6 +8469,11 @@
       "title": "Gigabyte GeForce RTX 4060 Ti Gaming OC 16GB GDDR6 Graphics Card"
     },
     {
+      "productId": "asrock-amd-radeon-rx-9070-xt-challenger-16gb-gddr6-graphics-card",
+      "shopId": "datablitz",
+      "title": "ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6 Graphics Card"
+    },
+    {
       "productId": "rx-97tswf3w9-16gb",
       "shopId": "datablitz",
       "title": "XFX Swift AMD Radeon RX 9070 XT Triple Fan 16GB GDDR6 Gaming Ed. Graphics Card (White) (RX-97TSWF3W9)"
@@ -8482,11 +8487,6 @@
       "productId": "asrock-amd-radeon-rx-7800-xt-steel-legend-16gb-oc-graphics-card",
       "shopId": "datablitz",
       "title": "ASRock AMD Radeon RX 7800 XT Steel Legend 16GB OC Graphics Card"
-    },
-    {
-      "productId": "asrock-amd-radeon-rx-9070-xt-challenger-16gb-gddr6-graphics-card",
-      "shopId": "datablitz",
-      "title": "ASRock AMD Radeon RX 9070 XT Challenger 16GB GDDR6 Graphics Card"
     },
     {
       "productId": "gigabyte-geforce-rtx-5070-ti-gaming-oc-16gb-gddr7-graphics-card",
@@ -8784,6 +8784,11 @@
       "title": "INNO3D GeForce RTX 5070 Ti X3 16GB GDDR7 Graphics Card (N507T3-16D7-176068N)"
     },
     {
+      "productId": "gigabyte-geforce-rtx-5070-eagle-oc-ice-sff-12gb-gddr7-graphics-card",
+      "shopId": "datablitz",
+      "title": "Gigabyte GeForce RTX 5070 Eagle OC Ice SFF 12GB GDDR7 Graphics Card"
+    },
+    {
       "productId": "gigabyte-geforce-rtx-4060-ti-aero-oc-8gb-gddr6-graphics-card",
       "shopId": "datablitz",
       "title": "Gigabyte Geforce RTX 4060 Ti Aero OC 8GB GDDR6 Graphics Card"
@@ -8817,11 +8822,6 @@
       "productId": "n50702-12d7-195064n-12gb",
       "shopId": "datablitz",
       "title": "INNO3D GeForce RTX 5070 Twin X2 12GB GDDR7 Graphics Card (N50702-12D7-195064N)"
-    },
-    {
-      "productId": "gigabyte-geforce-rtx-5070-eagle-oc-ice-sff-12gb-gddr7-graphics-card",
-      "shopId": "datablitz",
-      "title": "Gigabyte GeForce RTX 5070 Eagle OC Ice SFF 12GB GDDR7 Graphics Card"
     },
     {
       "productId": "asus-tuf-gaming-radeon-rx-9070-xt-oc-edition-16gb-gddr6-graphics-card",
@@ -9199,6 +9199,11 @@
       "title": "MSI GeForce RTX 5060 Ti 8GB Ventus 2X Plus GDDR7 Graphics Card (White)"
     },
     {
+      "productId": "powercolor-reaper-amd-radeon-rx-9070-gre-12gb-gddr6-graphics-card-rx9070gre-12g-a",
+      "shopId": "datablitz",
+      "title": "PowerColor Reaper AMD Radeon RX 9070 GRE 12GB GDDR6 Graphics Card (RX9070GRE 12G-A)"
+    },
+    {
       "productId": "asus-tuf-geforce-rtx-5080-16gb-gddr7-oc-edition-gaming-graphics-card",
       "shopId": "datablitz",
       "title": "Asus TUF GeForce RTX 5080 16GB GDDR7 OC Edition Gaming Graphics Card"
@@ -9249,11 +9254,6 @@
       "title": "Palit GeForce RTX 3050 Dual 8GB GDDR6 Graphics Card"
     },
     {
-      "productId": "powercolor-reaper-amd-radeon-rx-9070-gre-12gb-gddr6-graphics-card-rx9070gre-12g-a",
-      "shopId": "datablitz",
-      "title": "PowerColor Reaper AMD Radeon RX 9070 GRE 12GB GDDR6 Graphics Card (RX9070GRE 12G-A)"
-    },
-    {
       "productId": "gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-graphics-card",
       "shopId": "datablitz",
       "title": "Gigabyte GeForce RTX 5060 Ti Eagle OC Ice 16GB GDDR7 Graphics Card"
@@ -9267,6 +9267,11 @@
       "productId": "palit-geforce-rtx-3060-ti-dual-8gb-gddr6-graphics-card",
       "shopId": "datablitz",
       "title": "Palit GeForce RTX 3060 TI Dual 8GB GDDR6 Graphics Card"
+    },
+    {
+      "productId": "gigabyte-radeon-rx-9060-xt-gaming-oc-ice-16gb-gddr6-graphics-card",
+      "shopId": "datablitz",
+      "title": "Gigabyte Radeon RX 9060 XT Gaming OC Ice 16GB GDDR6 Graphics Card"
     },
     {
       "productId": "palit-geforce-rtx-5070-ti-gamingpro-s-16gb-gddr7-graphics-card",
@@ -9402,11 +9407,6 @@
       "productId": "n50803-16d7-176068n-16gb",
       "shopId": "datablitz",
       "title": "Inno3D GeForce RTX 5080 X3 16GB GDDR7 Graphics Card (N50803-16D7-176068N)"
-    },
-    {
-      "productId": "gigabyte-radeon-rx-9060-xt-gaming-oc-ice-16gb-gddr6-graphics-card",
-      "shopId": "datablitz",
-      "title": "Gigabyte Radeon RX 9060 XT Gaming OC Ice 16GB GDDR6 Graphics Card"
     },
     {
       "productId": "galax-geforce-rtx-5070-ti-ex-gamer-16gb-gddr7-gaming-graphics-card-black",
@@ -10194,6 +10194,11 @@
       "title": "INNO3D GeForce RTX 3050 Twin X2 OC 8GB GDDR6 Graphics Card (Black) (N30502-08D6X-1711VA41)"
     },
     {
+      "productId": "colorful-igame-geforce-rtx-4070-vulcan-oc-v-12gb-gddr6x-graphics-card",
+      "shopId": "datablitz",
+      "title": "Colorful iGame GeForce RTX 4070 Vulcan OC-V 12GB GDDR6X Graphics Card"
+    },
+    {
       "productId": "asus-tuf-gaming-amd-radeon-rx-7900-xt-oc-edition-20gb-gddr6-graphics-card",
       "shopId": "datablitz",
       "title": "Asus TUF Gaming AMD Radeon RX 7900 XT OC Edition 20GB GDDR6 Graphics Card"
@@ -10392,11 +10397,6 @@
       "productId": "msi-geforce-rtx-4070-ti-super-16gb-ventus-2x-oc-gddr6x-graphics-card-white",
       "shopId": "datablitz",
       "title": "MSI GeForce RTX 4070 TI Super 16GB Ventus 2X OC GDDR6X Graphics Card (White)"
-    },
-    {
-      "productId": "colorful-igame-geforce-rtx-4070-vulcan-oc-v-12gb-gddr6x-graphics-card",
-      "shopId": "datablitz",
-      "title": "Colorful iGame GeForce RTX 4070 Vulcan OC-V 12GB GDDR6X Graphics Card"
     },
     {
       "productId": "msi-geforce-rtx-4060-gaming-x-8gb-mlg-gddr6-graphics-card",

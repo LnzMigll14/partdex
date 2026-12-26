@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "firstDate": "2026-12-04",
   "ranges": {
     "7": {
-      "since": "2026-12-18",
+      "since": "2026-12-19",
       "down": [
         {
           "productId": "msi-geforce-rtx-3060-lhr-ventus-2x-12gb-gddr6-oc-edition-graphics-card",
@@ -64,71 +64,15 @@
           "reason": "raised"
         },
         {
-          "productId": "gigabyte-geforce-rtx-5060-windforce-oc-8gb-gddr7-graphics-card",
-          "was": 28995,
-          "now": 34750,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "f4-3200c22s-16grs-16gb",
-          "was": 7850,
-          "now": 9050,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
           "productId": "jm4800asg-8g-8gb",
           "was": 6999,
           "now": 7999,
           "shopId": "villman",
           "wasShopId": "villman",
           "reason": "raised"
-        },
-        {
-          "productId": "rx-96ts316b7-16gb",
-          "was": 37695,
-          "now": 41495,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "gigabyte-geforce-rtx-3050-windforce-oc-v2-6gb-gddr6-graphics-card",
-          "was": 16295,
-          "now": 17395,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "gigabyte-geforce-rtx-5060-eagle-oc-8gb-gddr7-graphics-card",
-          "was": 29495,
-          "now": 30650,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "gigabyte-geforce-rtx-5070-eagle-oc-ice-sff-12gb-gddr7-graphics-card",
-          "was": 59750,
-          "now": 60550,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
-        },
-        {
-          "productId": "msi-geforce-rtx-5050-8gb-gddr6-shadow-2x-oc-graphics-card",
-          "was": 21495,
-          "now": 21750,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "raised"
         }
       ],
-      "same": 479
+      "same": 483
     },
     "30": null
   }
