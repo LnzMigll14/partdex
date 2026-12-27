@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-26T01:52:10.345Z",
+  "scrapedAt": "2026-12-27T01:03:33.452Z",
   "noModel": [
     {
       "category": "ssd",
@@ -756,6 +756,14 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
+      "title": "Gigabyte GeForce RTX 5070 Ti Eagle OC Ice SFF 16GB GDDR7 Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-graphics-card?variant=52422769607027",
+      "reason": "no model number in title",
+      "listedAlone": true
+    },
+    {
+      "category": "gpu",
+      "shopId": "datablitz",
       "title": "Colorful Geforce RTX 4070 NB EX-V 12GB GDDR6X Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/colorful-geforce-rtx-4070-nb-ex-v-12gb-gddr6x-graphics-card?variant=45121404403871",
       "reason": "no model number in title",
@@ -798,14 +806,6 @@
       "shopId": "datablitz",
       "title": "Gigabyte GeForce RTX 5070 Windforce OC SFF 12GB Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-graphics-card?variant=52441701450099",
-      "reason": "no model number in title",
-      "listedAlone": true
-    },
-    {
-      "category": "gpu",
-      "shopId": "datablitz",
-      "title": "Gigabyte GeForce RTX 5070 Ti Eagle OC Ice SFF 16GB GDDR7 Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-graphics-card?variant=52422769607027",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -900,6 +900,14 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
+      "title": "ColorFul iGame GeForce RTX 5070 Mini W OC 12GB-V GDDR7 Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/colorful-igame-geforce-rtx-5070-mini-w-oc-12gb-v-gddr7-graphics-card?variant=62848127009139",
+      "reason": "no model number in title",
+      "listedAlone": true
+    },
+    {
+      "category": "gpu",
+      "shopId": "datablitz",
       "title": "Gigabyte GeForce RTX 3050 Windforce OC V2 6GB GDDR6 Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-geforce-rtx-3050-6gb?variant=52580435493235",
       "reason": "no model number in title",
@@ -952,14 +960,6 @@
       "url": "https://ecommerce.datablitz.com.ph/products/colorful-igame-geforce-rtx-3060-ultra-w-oc-12g-l-v-gddr6-graphics-card?variant=42552313479327",
       "reason": "no model number in title",
       "listedAlone": false
-    },
-    {
-      "category": "gpu",
-      "shopId": "datablitz",
-      "title": "ColorFul iGame GeForce RTX 5070 Mini W OC 12GB-V GDDR7 Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/colorful-igame-geforce-rtx-5070-mini-w-oc-12gb-v-gddr7-graphics-card?variant=62848127009139",
-      "reason": "no model number in title",
-      "listedAlone": true
     },
     {
       "category": "gpu",
@@ -1460,6 +1460,14 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
+      "title": "MSI GeForce RTX 5060 Ti 8GB Ventus 2X Plus GDDR7 Graphics Card (White)",
+      "url": "https://ecommerce.datablitz.com.ph/products/msi-geforce-rtx-5060-ti-8gb-ventus-2x-plus-gddr7-graphics-card-white?variant=63962967572851",
+      "reason": "no model number in title",
+      "listedAlone": true
+    },
+    {
+      "category": "gpu",
+      "shopId": "datablitz",
       "title": "Palit GeForce RTX 5080 GamingPro 16GB GDDR7 Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/palit-geforce-rtx-5080-gamingpro-16gb-gddr7-graphics-card?variant=52536563270003",
       "reason": "no model number in title",
@@ -1632,14 +1640,6 @@
       "url": "https://ecommerce.datablitz.com.ph/products/asus-tuf-geforce-rtx-3060-ti-8g-oc-gddr6x-gaming-graphics-card?variant=44450623848607",
       "reason": "no model number in title",
       "listedAlone": false
-    },
-    {
-      "category": "gpu",
-      "shopId": "datablitz",
-      "title": "MSI GeForce RTX 5060 Ti 8GB Ventus 2X Plus GDDR7 Graphics Card (White)",
-      "url": "https://ecommerce.datablitz.com.ph/products/msi-geforce-rtx-5060-ti-8gb-ventus-2x-plus-gddr7-graphics-card-white?variant=63962967572851",
-      "reason": "no model number in title",
-      "listedAlone": true
     },
     {
       "category": "gpu",
@@ -6444,6 +6444,11 @@
       "title": "Patriot Viper PV563 Series 1TB PCIe Gen5 x4 M.2 2280 14000MB/s Read/ 11000MB/s Write SSD (PV563P1TBM28H)"
     },
     {
+      "productId": "t253x2001t0c101-1tb",
+      "shopId": "datablitz",
+      "title": "TeamGroup GX2 1TB 2.5\" 3D NAND SATA III 6GB/s Internal SSD (T253X2001T0C101)"
+    },
+    {
       "productId": "ts512gmte310s-512gb",
       "shopId": "datablitz",
       "title": "Transcend 310S M.2 2230 PCIe Gen4 x4 Internal SSD (512GB, 1TB, 2TB), (TS512GMTE310S, TS1TMTE310S, TS2TMTE310S) - 512GB (TS512GMTE310S)"
@@ -6452,11 +6457,6 @@
       "productId": "ts2tmte310s-2tb",
       "shopId": "datablitz",
       "title": "Transcend 310S M.2 2230 PCIe Gen4 x4 Internal SSD (512GB, 1TB, 2TB), (TS512GMTE310S, TS1TMTE310S, TS2TMTE310S) - 2TB (TS2TMTE310S)"
-    },
-    {
-      "productId": "t253x2001t0c101-1tb",
-      "shopId": "datablitz",
-      "title": "TeamGroup GX2 1TB 2.5\" 3D NAND SATA III 6GB/s Internal SSD (T253X2001T0C101)"
     },
     {
       "productId": "bnv740001tb-rgx-1tb",
@@ -8299,6 +8299,11 @@
       "title": "Asus Dual GeForce RTX 4060 V2 OC Edition 8GB GDDR6 Graphics Card"
     },
     {
+      "productId": "sapphire-nitro-amd-radeon-rx-9060-xt-gaming-oc-16gb-dual-hdmi-graphics-card",
+      "shopId": "datablitz",
+      "title": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB Dual HDMI Graphics Card"
+    },
+    {
       "productId": "rx-97trgbbb9-16gb",
       "shopId": "datablitz",
       "title": "XFX Mercury AMD Radeon RX 9070 XT OC Gaming Ed. with RGB 16GB GDDR6 Graphics Card (RX-97TRGBBB9)"
@@ -8312,11 +8317,6 @@
       "productId": "rx9060xt-16g-l-oc-16gb",
       "shopId": "datablitz",
       "title": "PowerColor Hellhound AMD Radeon RX 9060 XT 16GB GDDR6 Graphics Card (RX9060XT 16G-L/OC)"
-    },
-    {
-      "productId": "sapphire-nitro-amd-radeon-rx-9060-xt-gaming-oc-16gb-dual-hdmi-graphics-card",
-      "shopId": "datablitz",
-      "title": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB Dual HDMI Graphics Card"
     },
     {
       "productId": "msi-geforce-rtx-5070-ti-shadow-3x-oc-16gb-gddr7-graphics-card",
@@ -8629,6 +8629,11 @@
       "title": "MSI GeForce RTX 5060 8GB GDDR7 Ventus 2X OC Graphics Card White"
     },
     {
+      "productId": "gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-graphics-card",
+      "shopId": "datablitz",
+      "title": "Gigabyte GeForce RTX 5070 Ti Eagle OC Ice SFF 16GB GDDR7 Graphics Card"
+    },
+    {
       "productId": "colorful-geforce-rtx-4070-nb-ex-v-12gb-gddr6x-graphics-card",
       "shopId": "datablitz",
       "title": "Colorful Geforce RTX 4070 NB EX-V 12GB GDDR6X Graphics Card"
@@ -8657,11 +8662,6 @@
       "productId": "gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-graphics-card",
       "shopId": "datablitz",
       "title": "Gigabyte GeForce RTX 5070 Windforce OC SFF 12GB Graphics Card"
-    },
-    {
-      "productId": "gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-graphics-card",
-      "shopId": "datablitz",
-      "title": "Gigabyte GeForce RTX 5070 Ti Eagle OC Ice SFF 16GB GDDR7 Graphics Card"
     },
     {
       "productId": "palit-geforce-rtx-4070-ti-super-jetstream-oc-16gb-gddr6x-graphics-card",
@@ -8734,6 +8734,11 @@
       "title": "Asus Dual GeForce RTX 4070 OC 12GB GDDR6X Graphics Card"
     },
     {
+      "productId": "colorful-igame-geforce-rtx-5070-mini-w-oc-12gb-v-gddr7-graphics-card",
+      "shopId": "datablitz",
+      "title": "ColorFul iGame GeForce RTX 5070 Mini W OC 12GB-V GDDR7 Graphics Card"
+    },
+    {
       "productId": "gigabyte-geforce-rtx-3050-windforce-oc-v2-6gb-gddr6-graphics-card",
       "shopId": "datablitz",
       "title": "Gigabyte GeForce RTX 3050 Windforce OC V2 6GB GDDR6 Graphics Card"
@@ -8762,11 +8767,6 @@
       "productId": "gigabyte-geforce-rtx-4060-ti-eagle-8gb-gddr6-graphics-card",
       "shopId": "datablitz",
       "title": "Gigabyte Geforce RTX 4060 Ti Eagle 8GB GDDR6 Graphics Card"
-    },
-    {
-      "productId": "colorful-igame-geforce-rtx-5070-mini-w-oc-12gb-v-gddr7-graphics-card",
-      "shopId": "datablitz",
-      "title": "ColorFul iGame GeForce RTX 5070 Mini W OC 12GB-V GDDR7 Graphics Card"
     },
     {
       "productId": "gigabyte-geforce-rtx-5080-windforce-oc-sff-16gb-gddr7-graphics-card",
@@ -9074,6 +9074,11 @@
       "title": "MSI Geforce RTX 4070 Gaming X Trio 12GB GDDR6X Graphics Card"
     },
     {
+      "productId": "msi-geforce-rtx-5060-ti-8gb-ventus-2x-plus-gddr7-graphics-card-white",
+      "shopId": "datablitz",
+      "title": "MSI GeForce RTX 5060 Ti 8GB Ventus 2X Plus GDDR7 Graphics Card (White)"
+    },
+    {
       "productId": "zt-b50500q-10m-8gb",
       "shopId": "datablitz",
       "title": "Zotac Gaming GeForce RTX 5050 8GB Twin Edge OC GDDR6 Graphics Card (White) (ZT-B50500Q-10M)"
@@ -9192,11 +9197,6 @@
       "productId": "zt-a30610h-10mlhr-8gb",
       "shopId": "datablitz",
       "title": "Zotac Gaming GeForce RTX 3060 Ti Twin Edge OC LHR 8GB GDDR6 Graphics Card (ZT-A30610H-10MLHR)"
-    },
-    {
-      "productId": "msi-geforce-rtx-5060-ti-8gb-ventus-2x-plus-gddr7-graphics-card-white",
-      "shopId": "datablitz",
-      "title": "MSI GeForce RTX 5060 Ti 8GB Ventus 2X Plus GDDR7 Graphics Card (White)"
     },
     {
       "productId": "powercolor-reaper-amd-radeon-rx-9070-gre-12gb-gddr6-graphics-card-rx9070gre-12g-a",

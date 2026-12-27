@@ -1,26 +1,10 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "firstDate": "2026-12-04",
   "ranges": {
     "7": {
-      "since": "2026-12-19",
+      "since": "2026-12-20",
       "down": [
-        {
-          "productId": "msi-geforce-rtx-3060-lhr-ventus-2x-12gb-gddr6-oc-edition-graphics-card",
-          "was": 27995,
-          "now": 26350,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "cut"
-        },
-        {
-          "productId": "msi-geforce-rtx-5060-ti-8gb-gddr7-shadow-2x-oc-plus-graphics-card",
-          "was": 35995,
-          "now": 34950,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "cut"
-        },
         {
           "productId": "gigabyte-geforce-rtx-5070-ti-gaming-oc-16gb-gddr7-graphics-card",
           "was": 95850,
@@ -36,43 +20,10 @@
           "shopId": "datablitz",
           "wasShopId": "datablitz",
           "reason": "cut"
-        },
-        {
-          "productId": "msi-geforce-rtx-5060-ti-16gb-ventus-2x-oc-plus-gddr7-graphics-card",
-          "was": 54950,
-          "now": 54750,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "cut"
         }
       ],
-      "up": [
-        {
-          "productId": "jm4800ase-32gb",
-          "was": 26999,
-          "now": 39999,
-          "shopId": "villman",
-          "wasShopId": "villman",
-          "reason": "raised"
-        },
-        {
-          "productId": "jm4800ase-16g-16gb",
-          "was": 13999,
-          "now": 17999,
-          "shopId": "villman",
-          "wasShopId": "villman",
-          "reason": "raised"
-        },
-        {
-          "productId": "jm4800asg-8g-8gb",
-          "was": 6999,
-          "now": 7999,
-          "shopId": "villman",
-          "wasShopId": "villman",
-          "reason": "raised"
-        }
-      ],
-      "same": 483
+      "up": [],
+      "same": 499
     },
     "30": null
   }
