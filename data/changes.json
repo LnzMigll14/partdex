@@ -1,10 +1,18 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "firstDate": "2026-12-04",
   "ranges": {
     "7": {
-      "since": "2026-12-20",
+      "since": "2026-12-21",
       "down": [
+        {
+          "productId": "lnm610p001t-rnnng-1tb",
+          "was": 10350,
+          "now": 9450,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "cut"
+        },
         {
           "productId": "gigabyte-geforce-rtx-5070-ti-gaming-oc-16gb-gddr7-graphics-card",
           "was": 95850,
@@ -20,10 +28,35 @@
           "shopId": "datablitz",
           "wasShopId": "datablitz",
           "reason": "cut"
+        },
+        {
+          "productId": "msi-geforce-rtx-5070-12gb-shadow-2x-oc-graphics-card",
+          "was": 59595,
+          "now": 58795,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "cut"
         }
       ],
-      "up": [],
-      "same": 499
+      "up": [
+        {
+          "productId": "lnm620x001t-rnnng-1tb",
+          "was": 9650,
+          "now": 10750,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "raised"
+        },
+        {
+          "productId": "lnq780x001t-rnnng-1tb",
+          "was": 9650,
+          "now": 10195,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "raised"
+        }
+      ],
+      "same": 489
     },
     "30": null
   }

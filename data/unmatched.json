@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-27T01:03:33.452Z",
+  "scrapedAt": "2026-12-28T01:45:09.878Z",
   "noModel": [
     {
       "category": "ssd",
@@ -1084,6 +1084,14 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
+      "title": "Colorful iGame GeForce RTX 5060 Ultra W DUO OC 8GB-V GDDR7 Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/colorful-igame-geforce-rtx-5060-ultra-w-duo-oc-8gb-v-gddr7-graphics-card-1?variant=52592937107827",
+      "reason": "no model number in title",
+      "listedAlone": true
+    },
+    {
+      "category": "gpu",
+      "shopId": "datablitz",
       "title": "Gigabyte Aorus GeForce RTX 5070 Ti Master 16GB GDDR7 Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-aorus-geforce-rtx-5070-ti-master-16gb-gddr7-graphics-card?variant=52411295039859",
       "reason": "no model number in title",
@@ -1144,14 +1152,6 @@
       "url": "https://ecommerce.datablitz.com.ph/products/palit-geforce-rtx-4070-ti-gamingpro-12g-gddr6x-graphics-card?variant=42888847098015",
       "reason": "no model number in title",
       "listedAlone": false
-    },
-    {
-      "category": "gpu",
-      "shopId": "datablitz",
-      "title": "Colorful iGame GeForce RTX 5060 Ultra W DUO OC 8GB-V GDDR7 Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/colorful-igame-geforce-rtx-5060-ultra-w-duo-oc-8gb-v-gddr7-graphics-card-1?variant=52592937107827",
-      "reason": "no model number in title",
-      "listedAlone": true
     },
     {
       "category": "gpu",
@@ -1372,6 +1372,14 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
+      "title": "MSI GeForce RTX 5060 Ti 8GB Ventus 2X Plus GDDR7 Graphics Card (White)",
+      "url": "https://ecommerce.datablitz.com.ph/products/msi-geforce-rtx-5060-ti-8gb-ventus-2x-plus-gddr7-graphics-card-white?variant=63962967572851",
+      "reason": "no model number in title",
+      "listedAlone": true
+    },
+    {
+      "category": "gpu",
+      "shopId": "datablitz",
       "title": "Gigabyte GeForce RTX 5060 Ti Gaming OC 16GB GDDR7 Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-geforce-rtx-5060-ti-gaming-oc-16gb-gddr7-graphics-card?variant=52502206284147",
       "reason": "no model number in title",
@@ -1454,14 +1462,6 @@
       "shopId": "datablitz",
       "title": "MSI Geforce RTX 4070 Gaming X Trio 12GB GDDR6X Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/msi-geforce-rtx-4070-gaming-x-trio-12gb-gddr6x-graphics-card?variant=43123119718559",
-      "reason": "no model number in title",
-      "listedAlone": true
-    },
-    {
-      "category": "gpu",
-      "shopId": "datablitz",
-      "title": "MSI GeForce RTX 5060 Ti 8GB Ventus 2X Plus GDDR7 Graphics Card (White)",
-      "url": "https://ecommerce.datablitz.com.ph/products/msi-geforce-rtx-5060-ti-8gb-ventus-2x-plus-gddr7-graphics-card-white?variant=63962967572851",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -8839,6 +8839,11 @@
       "title": "Gigabyte GeForce RTX 4070 Aero OC 12GB GDDR6X Graphics Card"
     },
     {
+      "productId": "colorful-igame-geforce-rtx-5060-ultra-w-duo-oc-8gb-v-gddr7-graphics-card",
+      "shopId": "datablitz",
+      "title": "Colorful iGame GeForce RTX 5060 Ultra W DUO OC 8GB-V GDDR7 Graphics Card"
+    },
+    {
       "productId": "zt-b50800j2-10p-16gb",
       "shopId": "datablitz",
       "title": "Zotac Gaming GeForce RTX 5080 Solid Core OC 16GB GDDR7 Graphics Card (ZT-B50800J2-10P)"
@@ -8882,11 +8887,6 @@
       "productId": "msi-geforce-rtx-4060-ti-ventus-2x-black-8gb-oc-gddr6-graphics-card",
       "shopId": "datablitz",
       "title": "MSI GeForce RTX 4060 Ti Ventus 2X Black 8GB OC GDDR6 Graphics Card"
-    },
-    {
-      "productId": "colorful-igame-geforce-rtx-5060-ultra-w-duo-oc-8gb-v-gddr7-graphics-card",
-      "shopId": "datablitz",
-      "title": "Colorful iGame GeForce RTX 5060 Ultra W DUO OC 8GB-V GDDR7 Graphics Card"
     },
     {
       "productId": "msi-geforce-rtx-5070-12gb-gddr7-gaming-trio-oc-graphics-card-white",
@@ -9014,6 +9014,11 @@
       "title": "Asus ROG Strix GeForce RTX 4090 24GB OC Edition Gaming Graphics Card (White)"
     },
     {
+      "productId": "msi-geforce-rtx-5060-ti-8gb-ventus-2x-plus-gddr7-graphics-card-white",
+      "shopId": "datablitz",
+      "title": "MSI GeForce RTX 5060 Ti 8GB Ventus 2X Plus GDDR7 Graphics Card (White)"
+    },
+    {
       "productId": "gigabyte-geforce-rtx-5060-ti-gaming-oc-16gb-gddr7-graphics-card",
       "shopId": "datablitz",
       "title": "Gigabyte GeForce RTX 5060 Ti Gaming OC 16GB GDDR7 Graphics Card"
@@ -9072,11 +9077,6 @@
       "productId": "msi-geforce-rtx-4070-gaming-x-trio-12gb-gddr6x-graphics-card",
       "shopId": "datablitz",
       "title": "MSI Geforce RTX 4070 Gaming X Trio 12GB GDDR6X Graphics Card"
-    },
-    {
-      "productId": "msi-geforce-rtx-5060-ti-8gb-ventus-2x-plus-gddr7-graphics-card-white",
-      "shopId": "datablitz",
-      "title": "MSI GeForce RTX 5060 Ti 8GB Ventus 2X Plus GDDR7 Graphics Card (White)"
     },
     {
       "productId": "zt-b50500q-10m-8gb",
