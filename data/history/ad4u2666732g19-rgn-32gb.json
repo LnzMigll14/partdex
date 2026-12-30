@@ -21,5 +21,6 @@
   {"date":"2026-12-26","shopId":"villman","price":16999,"inStock":true},
   {"date":"2026-12-27","shopId":"villman","price":16999,"inStock":true},
   {"date":"2026-12-28","shopId":"villman","price":16999,"inStock":true},
-  {"date":"2026-12-29","shopId":"villman","price":16999,"inStock":true}
+  {"date":"2026-12-29","shopId":"villman","price":16999,"inStock":true},
+  {"date":"2026-12-30","shopId":"villman","price":16999,"inStock":true}
 ]

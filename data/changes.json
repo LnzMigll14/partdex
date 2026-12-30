@@ -1,22 +1,14 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "firstDate": "2026-12-04",
   "ranges": {
     "7": {
-      "since": "2026-12-22",
+      "since": "2026-12-23",
       "down": [
         {
           "productId": "lnm610p001t-rnnng-1tb",
           "was": 10350,
           "now": 9450,
-          "shopId": "datablitz",
-          "wasShopId": "datablitz",
-          "reason": "cut"
-        },
-        {
-          "productId": "gigabyte-geforce-rtx-5070-ti-gaming-oc-16gb-gddr7-graphics-card",
-          "was": 95850,
-          "now": 93195,
           "shopId": "datablitz",
           "wasShopId": "datablitz",
           "reason": "cut"
@@ -64,7 +56,7 @@
           "reason": "raised"
         }
       ],
-      "same": 481
+      "same": 482
     },
     "30": null
   }
