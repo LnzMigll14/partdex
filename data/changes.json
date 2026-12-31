@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "firstDate": "2026-12-04",
   "ranges": {
     "7": {
-      "since": "2026-12-23",
+      "since": "2026-12-24",
       "down": [
         {
           "productId": "lnm610p001t-rnnng-1tb",
@@ -22,17 +22,17 @@
           "reason": "cut"
         },
         {
-          "productId": "asus-turbo-radeon-ai-pro-r9700-32gb-gddr6-graphics-card",
-          "was": 178495,
-          "now": 175995,
+          "productId": "msi-geforce-rtx-5070-12gb-shadow-2x-oc-graphics-card",
+          "was": 59595,
+          "now": 58795,
           "shopId": "datablitz",
           "wasShopId": "datablitz",
           "reason": "cut"
         },
         {
-          "productId": "msi-geforce-rtx-5070-12gb-shadow-2x-oc-graphics-card",
-          "was": 59595,
-          "now": 58795,
+          "productId": "sdsp71100tan-000e0-1tb",
+          "was": 20050,
+          "now": 19995,
           "shopId": "datablitz",
           "wasShopId": "datablitz",
           "reason": "cut"
@@ -48,6 +48,14 @@
           "reason": "raised"
         },
         {
+          "productId": "lnm620x001t-rnnng-1tb",
+          "was": 9650,
+          "now": 10750,
+          "shopId": "datablitz",
+          "wasShopId": "datablitz",
+          "reason": "raised"
+        },
+        {
           "productId": "lnq780x001t-rnnng-1tb",
           "was": 9650,
           "now": 10195,
@@ -56,7 +64,7 @@
           "reason": "raised"
         }
       ],
-      "same": 482
+      "same": 489
     },
     "30": null
   }
