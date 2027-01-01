@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "firstDate": "2026-12-04",
   "ranges": {
     "7": {
-      "since": "2026-12-24",
+      "since": "2026-12-25",
       "down": [
         {
           "productId": "lnm610p001t-rnnng-1tb",
@@ -64,7 +64,7 @@
           "reason": "raised"
         }
       ],
-      "same": 489
+      "same": 491
     },
     "30": null
   }

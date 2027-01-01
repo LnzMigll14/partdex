@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-31T01:59:50.092Z",
+  "scrapedAt": "2027-01-01T02:15:26.306Z",
   "noModel": [
     {
       "category": "ssd",
@@ -252,16 +252,16 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
-      "title": "Palit GeForce RTX 4060 Infinity 2 8GB GDDR6 Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/palit-geforce-rtx-4060-infinity-2-8gb-gddr6-graphics-card?variant=45334616637599",
+      "title": "ASRock AMD Radeon RX 9060 XT Steel Legend 16GB GDDR6 OC Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/asrock-amd-radeon-rx-9060-xt-steel-legend-16gb-gddr6-oc-graphics-card?variant=52697486819699",
       "reason": "no model number in title",
       "listedAlone": true
     },
     {
       "category": "gpu",
       "shopId": "datablitz",
-      "title": "ASRock AMD Radeon RX 9060 XT Steel Legend 16GB GDDR6 OC Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/asrock-amd-radeon-rx-9060-xt-steel-legend-16gb-gddr6-oc-graphics-card?variant=52697486819699",
+      "title": "Palit GeForce RTX 4060 Infinity 2 8GB GDDR6 Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/palit-geforce-rtx-4060-infinity-2-8gb-gddr6-graphics-card?variant=45334616637599",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -308,6 +308,14 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
+      "title": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB Dual HDMI Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/sapphire-nitro-amd-radeon-rx-9060-xt-gaming-oc-16gb-dual-hdmi-graphics-card?variant=52737612808563",
+      "reason": "no model number in title",
+      "listedAlone": true
+    },
+    {
+      "category": "gpu",
+      "shopId": "datablitz",
       "title": "ASRock AMD Radeon RX 9070 XT Steel Legend 16GB Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/asrock-amd-radeon-rx-9070-xt-steel-legend-16gb-graphics-card?variant=52465476895091",
       "reason": "no model number in title",
@@ -318,14 +326,6 @@
       "shopId": "datablitz",
       "title": "Asus Dual GeForce RTX 4060 V2 OC Edition 8GB GDDR6 Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/asus-dual-geforce-rtx-4060-v2-oc-edition-8gb-gddr6-graphics-card?variant=46602992943263",
-      "reason": "no model number in title",
-      "listedAlone": true
-    },
-    {
-      "category": "gpu",
-      "shopId": "datablitz",
-      "title": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB Dual HDMI Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/sapphire-nitro-amd-radeon-rx-9060-xt-gaming-oc-16gb-dual-hdmi-graphics-card?variant=52737612808563",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -980,6 +980,14 @@
     {
       "category": "gpu",
       "shopId": "datablitz",
+      "title": "MSI GeForce RTX 5050 8GB GDDR6 Shadow 2X OC Graphics Card",
+      "url": "https://ecommerce.datablitz.com.ph/products/msi-geforce-rtx-5050-8gb-gddr6-shadow-2x-oc-graphics-card?variant=52735627166067",
+      "reason": "no model number in title",
+      "listedAlone": true
+    },
+    {
+      "category": "gpu",
+      "shopId": "datablitz",
       "title": "Gigabyte GeForce RTX 5070 Eagle OC Ice SFF 12GB GDDR7 Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-geforce-rtx-5070-eagle-oc-ice-sff-12gb-gddr7-graphics-card?variant=52432503669107",
       "reason": "no model number in title",
@@ -1022,14 +1030,6 @@
       "shopId": "datablitz",
       "title": "Gigabyte GeForce RTX 5060 Eagle Max OC 8GB GDDR7 Graphics Card",
       "url": "https://ecommerce.datablitz.com.ph/products/gigabyte-geforce-rtx-5060-eagle-max-oc-8gb-gddr7-graphics-card?variant=62381285638515",
-      "reason": "no model number in title",
-      "listedAlone": true
-    },
-    {
-      "category": "gpu",
-      "shopId": "datablitz",
-      "title": "MSI GeForce RTX 5050 8GB GDDR6 Shadow 2X OC Graphics Card",
-      "url": "https://ecommerce.datablitz.com.ph/products/msi-geforce-rtx-5050-8gb-gddr6-shadow-2x-oc-graphics-card?variant=52735627166067",
       "reason": "no model number in title",
       "listedAlone": true
     },
@@ -8244,14 +8244,14 @@
       "title": "ASRock AMD Radeon RX 6600 Challenger 8GB GDDR6 Graphics Card (White)"
     },
     {
-      "productId": "palit-geforce-rtx-4060-infinity-2-8gb-gddr6-graphics-card",
-      "shopId": "datablitz",
-      "title": "Palit GeForce RTX 4060 Infinity 2 8GB GDDR6 Graphics Card"
-    },
-    {
       "productId": "asrock-amd-radeon-rx-9060-xt-steel-legend-16gb-gddr6-oc-graphics-card",
       "shopId": "datablitz",
       "title": "ASRock AMD Radeon RX 9060 XT Steel Legend 16GB GDDR6 OC Graphics Card"
+    },
+    {
+      "productId": "palit-geforce-rtx-4060-infinity-2-8gb-gddr6-graphics-card",
+      "shopId": "datablitz",
+      "title": "Palit GeForce RTX 4060 Infinity 2 8GB GDDR6 Graphics Card"
     },
     {
       "productId": "gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-graphics-card",
@@ -8284,6 +8284,11 @@
       "title": "Gigabyte Geforce RTX 5070 Windforce SFF 12GB Graphics Card"
     },
     {
+      "productId": "sapphire-nitro-amd-radeon-rx-9060-xt-gaming-oc-16gb-dual-hdmi-graphics-card",
+      "shopId": "datablitz",
+      "title": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB Dual HDMI Graphics Card"
+    },
+    {
       "productId": "rx-97trgbbb9-16gb",
       "shopId": "datablitz",
       "title": "XFX Mercury AMD Radeon RX 9070 XT OC Gaming Ed. with RGB 16GB GDDR6 Graphics Card (RX-97TRGBBB9)"
@@ -8297,11 +8302,6 @@
       "productId": "asus-dual-geforce-rtx-4060-v2-oc-edition-8gb-gddr6-graphics-card",
       "shopId": "datablitz",
       "title": "Asus Dual GeForce RTX 4060 V2 OC Edition 8GB GDDR6 Graphics Card"
-    },
-    {
-      "productId": "sapphire-nitro-amd-radeon-rx-9060-xt-gaming-oc-16gb-dual-hdmi-graphics-card",
-      "shopId": "datablitz",
-      "title": "Sapphire Nitro+ AMD Radeon RX 9060 XT Gaming OC 16GB Dual HDMI Graphics Card"
     },
     {
       "productId": "zt-d40600p-10smp-8gb",
@@ -8779,6 +8779,11 @@
       "title": "MSI GeForce RTX 5070 Ti 16GB GDDR7 Gaming Trio OC Graphics Card (White)"
     },
     {
+      "productId": "msi-geforce-rtx-5050-8gb-gddr6-shadow-2x-oc-graphics-card",
+      "shopId": "datablitz",
+      "title": "MSI GeForce RTX 5050 8GB GDDR6 Shadow 2X OC Graphics Card"
+    },
+    {
       "productId": "n507t3-16d7-176068n-16gb",
       "shopId": "datablitz",
       "title": "INNO3D GeForce RTX 5070 Ti X3 16GB GDDR7 Graphics Card (N507T3-16D7-176068N)"
@@ -8807,11 +8812,6 @@
       "productId": "gigabyte-geforce-rtx-5060-eagle-max-oc-8gb-gddr7-graphics-card",
       "shopId": "datablitz",
       "title": "Gigabyte GeForce RTX 5060 Eagle Max OC 8GB GDDR7 Graphics Card"
-    },
-    {
-      "productId": "msi-geforce-rtx-5050-8gb-gddr6-shadow-2x-oc-graphics-card",
-      "shopId": "datablitz",
-      "title": "MSI GeForce RTX 5050 8GB GDDR6 Shadow 2X OC Graphics Card"
     },
     {
       "productId": "msi-geforce-rtx-5070-12gb-ventus-2x-oc-graphics-card-white",
